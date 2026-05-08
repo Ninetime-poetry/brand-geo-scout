@@ -1,0 +1,1382 @@
+{
+  "brand": "LMNT",
+  "category": "hydration powder",
+  "top_competitor": "Ultima Replenisher",
+  "timestamp": "2026-05-07T09:15:39.946855",
+  "prompts": [
+    {
+      "type": "base",
+      "prompt_text": "best hydration powder",
+      "present": true,
+      "position": 8,
+      "brand_count": 10,
+      "all_brands": [
+        "Nuun",
+        "Sports Research",
+        "Bare Performance Nutrition",
+        "Skratch Labs",
+        "Kaged",
+        "Liquid I.V.",
+        "Transparent Labs",
+        "LMNT",
+        "Ultima Replenisher",
+        "Protekt"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPYIW9xYxayaFdjuWgGhAcIcTXRxpDcmT-pB1EHWtMvZH-et-4ZPoYX4ctgEmhYkjhE9XEbulNfFxOg66piZdZ8OFqg653nEPb0vze8qu54JdcW-E2uaUb9f82rkExRASjn0ozIU4zPBvokGR4J_iWk3rUwdJSlzgYctu89UioyTc4viWWxX6zvsIy9xImxD8ohkasyqBlZc7KqzPLmdfg6rHvGgpTuwwTU4uAHbKf3xLa",
+          "title": "blkgrn.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFueKXGu3oTX59-KvSECtD2j1tWhFnYtt1W6o3hkbM25wXRXA9jdMYfAquIyedsaGFu7AsfNiurpA8bZnSV-gIt_WHlxYDmN-hduYT1SKCnFprUWkmJ0i8FYz5Ow6mkctYlDlbgtkdx3TVZ2BrytoEC_7X5OUo03d-edLfwZEEKlagJQRNAQBiBV0TG7oyk8nEPgNlwQn5mcU2sggc=",
+          "title": "dripdrop.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhhf-_F29VztZIR1rJAb6AgbIrDoRYoWmSKgPr0TZh1gpp36MPHhR97FC2bJFYcshjTYdHXYzyzo1YiqXT84OQ5MM5mK8NPXZ-W8HXY8qETxN1yRC-TdvyKuTQ6E1X9q2gVIE259JIieKIlikXD1pvSGFw0qEBzWjVknJle5JNCLvsOWkeGdg_gQwBPwywvFAv0ixhTvG-ybPkziUfyLq4I3pfX8Qkhkl8a3u2Wg==",
+          "title": "livingstone.com.au"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOv6_q0K_mG4WAt2nc0WCyc_sAQrZDaAsJcqJ3lUn2hK2X-voY8IEqjlViOv_qPOvPMODa8NiIdDQmoMb8Z8pdxdS3qcFHuW1b48voQO8y_xY9J4C5UecmuCCc6ecXJM5oYdMOLX0MHdKAbEU604VCCv-JDNtgnnPLROZAZXwtVj5z6e7boEZ0IHU0vovbMaRJ",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxmsIjyLRA5HMyoDLM0aNse3wXNgY9j2_b5CtUa-gYI_sbO5af4R4xD9uvAHR_Y_pbVozghrMhErbymV-D_ieL8dhm22cFeLwxkRH65wrkT8cb21wW-0rkrfTHrXw_WagHrF-dtqG0YeABDZ_KmjHRvIgsxJIXb9VbylMkGIvGDtmyqEhXkRlvxxrdG_o04Bi5K6udVuLD8OZPaWHpFHJaStGdKuRQ-KH98QriI4BrhqF_V4y9",
+          "title": "hunterandgatherfoods.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0lUeEJ1WzvS4a9pkfhp7AaIyHjrI_k4hlkMa3aE1Ll2rKjxY2I37FyL56Zac9bDfzfW90QfsnI0z1SQFLvPCEE3LQatgs4MgNgVNggpkgRaby-aAH0K2Z6e7NZAgHiVz8Q3IGh-GTwGVLo6T80ppoJPvlqOhIlE2skdp5",
+          "title": "sacbee.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGrKczdFRny7xGPQxZQmLXwZk-3De77qY8BeQOc15YY08FkfabTNy1ixFAZ5wca2orG-5SSV_gwNj4wH_4GcNm-Klgp-eCLATL_LIqoWCkWR9bAKRGLGia9E1zf6uNYMhmHZyzAocfNC2e67k51nn_gTdnzw==",
+          "title": "tailwindnutrition.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdm7j5jzg2JIMDeA7I3-i7xDkEPjTyBte61nMDumVb9RPRvVbdnVA6MGwuh7pM76OWKWVeHwYZe0MMY8VtZttyA6NDJNJnmM-SKAaJqPEmXWhHkiT4D0gAlfWrPzQm5FF7eMESSqiEiedJ98I7L8bVIKtchyiz_5zAwbwbk_h73iaiqXLMPrmgVpTjKKD6kLlD7JR-Ha34h14DdCoVFcMA-x93xw==",
+          "title": "nuunlife.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXdJEu6EJm6jGdpnif1lzavi6Zz8NS6nkqyZcPiulhIAaqeXhq2JNKnc-DydEi8_s3gO6ODeqDj7D_omW7tWrKYDqihHzgNJHtNcbLmSS1fnEjyXOAFM78lhm-GI_UjE-Jshh9n9-hqa2jnMZSZEY_nzJDGuO7esk=",
+          "title": "uhc.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3keGh-dIdV058Axa5WJ4H5cPJM3-izrTOSDmB0RY40QjRck-0LsYyvbepnJcBcsD_kZyMQnPJ-_a8JCX27h4hkO2G1qygyTf637JCzp_VtPRuEX7WXuTyxRlvxnpyH0Bq082qeEHO-eRloop_5ZlBJdyatArdH5-wjcsomPdxrn6KEpspXwFzknvPZLjFoY2VkxKZErK90uxsJ1if",
+          "title": "rocque.co"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyHXfHnRaGsbAPC0hZ-a8IxPG2HjZODm9-T_d8FJxLDaRJsWDHFlKtI0JpQDhyNIiXcTFV9txQv8vkxTCqlrJXwoDDNDhOl8i3EWwvWc87MslUG9o0spqiyezaAkv6G0kETPsmON2TdfpHgmyMAi4xtPPfkowATg==",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHMyHpeEGpd0UNMko9M-4Gf7ACaO9pbGK7eQNcrExqWGCf-I8j3iD86qENCxXivB6QJ53WmVolgmpVJXK4BrHyRPYRNU4__E641WkGWc4O-3n_V7nvweTXf4XXtP48I8qsABc=",
+          "title": "inonaround.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC0A2Bf63QlQOVmXkavuhaBxkCC2-QSmREf5JxtVQ5gFpdPe0M2QfJi_oB3BrpDTdMY4GEV6ZuEcdTXl7S1ZLA9p8qQKTDqCLQTumYZw_L8ZTJdhZDqMMtlJw2o7p0sTEtSeQWAscNAMsYP8EIZNNSUo3jk3-P-9l_z98jPZ94qiV1p-8Y7A6fXmqUod49YQWmUZSF",
+          "title": "beginhealth.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-vjrVEzo7WZnbe7v4JUQ5gNVFv6TCwwn0MlROng5uo8kEi5xuT5dsjIWcoL1AOoYGTK3UBjjGIilm67ZzdsTm9_K7dh0vsm9pXgk5SG-ijiREyOAL22IEJyLjLFWPjkfsUf0Yh2QBXzreoSy8Tdu7dgTa6p5e4YAdnj0CzBec-4tjcuMw3JuR5paGsw==",
+          "title": "lytes.uk"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9LpxjDDxMWfB_U-U8xuV93UQigMAm9rLSkNY_4bVnH8AhHZG8uU83ZQz3Wx9fTnzGcSfOBmdoH9FzvP6qqMZpe74WrinRbvlx-8vgHCO--f-6oLEHE-TBmUu1Eo8zAD8ft4a3VR_wD684IGMfUnIL5STytJ3HPXngmSVneNdmRkrGvLFE3vGjbWOOZGH7Z1x2OgFTZP53Mw569pdrbR5pcLy7",
+          "title": "mamavation.com"
+        }
+      ],
+      "source_titles": [
+        "blkgrn.com",
+        "dripdrop.com",
+        "livingstone.com.au",
+        "forbes.com",
+        "hunterandgatherfoods.com",
+        "sacbee.com",
+        "tailwindnutrition.com",
+        "nuunlife.com",
+        "uhc.com",
+        "rocque.co",
+        "healthline.com",
+        "inonaround.org",
+        "beginhealth.com",
+        "lytes.uk",
+        "mamavation.com"
+      ],
+      "raw_response": "Choosing the \"best\" hydration powder depends largely on individual needs, activity levels, and dietary preferences. However, several products consistently receive high ratings for their effectiveness, ingredient quality, and taste.\n\n**Top Recommended Hydration Powders:**\n\nBased on expert reviews and product testing, some of the top hydration powders across various categories include:\n\n*   **Best Overall:** Nuun Vitamins Electrolyte Tablets and Sports Research Hydrate Electrolytes. Bare Performance Nutrition Electrolytes is also highly recommended for its simple, effective ingredient list and \"Safe for Sport\" certification.\n*   **Best for Athletes:** Skratch Labs Hydration Sport Drink Mix is praised for providing both electrolytes and sugar for sustained energy during intense workouts, with around 400mg of sodium, 50mg of potassium, and 19g of sugar per serving. Kaged Hydration is another strong contender.\n*   **Best-Tasting:** Liquid I.V. Hydration Multiplier is frequently cited for its taste. Transparent Labs Hydrate V3 also receives accolades for its flavor.\n*   **Best Sugar-Free:** Transparent Labs Hydrate stands out with 500mg of sodium, 250mg of potassium, and 50mg of magnesium per serving, without artificial sweeteners or fillers. LMNT Electrolyte Drink Mix is another popular sugar-free option, particularly for those on keto, low-carb, or paleo diets, offering 1,000mg of sodium per pack.\n*   **Best for Everyday Use:** Ultima Replenisher Electrolyte Drink Mix and Protekt Hydration are recommended for daily hydration needs.\n*   **Best On-the-Go:** Liquid I.V. Hydration Multiplier's single-serving packets make it convenient for travel and quick hydration boosts.\n\n**What Makes an Effective Hydration Powder?**\n\nEffective hydration powders are designed to replenish essential minerals (electrolytes) lost through sweat, improve fluid absorption, and support various bodily functions. Key factors that contribute to their effectiveness include:\n\n*   **Electrolyte Profile:** The most important components are electrolytes like sodium, potassium, magnesium, calcium, chloride, phosphate, and bicarbonate.\n    *   **Sodium** is crucial as it's the primary electrolyte lost in sweat and plays a critical role in fluid balance and nerve impulses.\n    *   **Potassium** works with sodium to regulate fluid balance and support muscle and nerve function.\n    *   **Magnesium** is important for muscle relaxation, nerve function, and energy production, and can help prevent cramps.\n    *   **Calcium** supports muscle and nerve impulses, and bone health.\n*   **Sodium-Glucose Cotransport System:** For optimal absorption, a precise ratio of sodium and glucose (sugar) is often utilized. Glucose helps sodium enter cells more easily, which in turn aids in fluid absorption.\n*   **Clean Ingredients:** High-quality powders prioritize bioavailable minerals and avoid unnecessary additives.\n*   **Targeted Formulas:** Different needs call for different formulations. Endurance athletes may benefit from powders with higher sodium and some carbohydrates, while those recovering from illness might prefer sugar-free options with a clinical mineral balance.\n\n**Ingredients to Look For:**\n\n*   **Essential Electrolytes:** Sodium, potassium, magnesium, calcium, and chloride are the primary ones to look for.\n*   **Natural Sweeteners (Optional):** Stevia and monk fruit are often used as no-calorie natural sweeteners. Some blends use cane sugar, which can be beneficial for energy during prolonged workouts.\n*   **Coconut Water Powder:** A natural source of electrolytes, particularly potassium, and natural sugars.\n*   **Other Beneficial Natural Ingredients:** Aloe vera extract and pink Himalayan sea salt can offer additional benefits for skin hydration and electrolyte balance.\n*   **Third-Party Testing:** Products that are third-party tested, like those with \"Safe for Sport\" certification, ensure quality and safety.\n\n**Ingredients to Avoid:**\n\nTo ensure you're getting an effective and healthy hydration product, it's best to steer clear of:\n\n*   **Excess Added Sugar:** Many traditional sports drinks contain high levels of sugar, sometimes more than what's needed for hydration, and can be comparable to soda. Look for products with 5g or less of sugar per serving for general hydration.\n*   **Artificial Sweeteners:** Sucralose, aspartame, acesulfame K, and saccharin may cause digestive discomfort, disrupt gut health, and could have other adverse effects.\n*   **Artificial Colors/Dyes:** These offer no nutritional value and have been linked to negative health effects, including hyperactivity in children.\n*   **Unnecessary Fillers and Additives:** Ingredients like maltodextrin (a bulking agent that adds calories without meaningful nutrition), inulin, and preservatives (e.g., sodium benzoate, potassium sorbate) do not contribute to hydration and can sometimes be detrimental.\n*   **Vague \"Proprietary Blends\":** These can hide the actual amounts of ingredients, making it difficult to assess effectiveness.\n*   **PFAS \"Forever Chemicals\":** Some electrolyte products have been found to contain indications of PFAS, which are linked to serious health effects.\n\nIn conclusion, while many hydration powders exist, the best ones prioritize a balanced electrolyte profile, use clean and high-quality ingredients, and avoid artificial additives and excessive sugars. Always check the nutrition label to make an informed choice that aligns with your specific hydration goals and health preferences."
+    },
+    {
+      "type": "base",
+      "prompt_text": "top rated electrolyte powder",
+      "present": true,
+      "position": 7,
+      "brand_count": 11,
+      "all_brands": [
+        "Nuun Vitamins",
+        "Ultima Replenisher",
+        "Bare Performance Nutrition",
+        "Sports Research",
+        "Live it Up",
+        "Skratch Labs",
+        "LMNT",
+        "Momentous",
+        "Kaged",
+        "Tailwind Nutrition"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIpcTcwIU5oX-vOBOzlVEB2fmQsxT4wYfTTAuwN9j_alJ5L6A3Rg77KaxyTWnASgenyD8-Q6EZ0PWBGdz-8bs84AJRC3UBeC-JPzAJUomjQLmWkESqna-RlOEWGtX3VUhKgAnbnRoXy3h_qzz2KMJrRoiSn2hZ0R6WZoDMzH0DNfod1DFwzYVfjjn-vRLigYFk",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGRvBDvjcoC9pMZOQDGDmtIdmehSvY0xzg-d_k4sy7l5brA9OrZZYP2dIWMpfENi1lvgrTWPR7wO95tm50OXm1Pi9vG3tt3vTw4fLnRgLYQWgHPGvCFQn4lDhTRUwrFIOgDQKH4fdhMaWgKZ9QmoA=",
+          "title": "bbcgoodfood.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF42XBXKZMLMt4e0IMkY08bFsrNj-tlsbKPlMQ3PHrjU-ObRfCNNAbHJW7Li-TN1aT0qGr4jXFT0iz_n0Ypv3jgLXGNujrp7ggs8p6fwFkAZB51G9MtLi984_jQDr0ILWwzZvPefIVPpXgIc7k=",
+          "title": "innerbody.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA-b1sgOzeZSrtSe-lxZdwEOH2-Q3saw96vqOU_tP0Ij6dsjaxNUQ0i34Din0K5_Fu-k7879WmzXbvQrix1vyVqcVDPh5eE5Qzm0Dw6WDbr837B0b1Fh-qjA5VI0EVPTVs0-YRIxKtUgCXGqEYCQpIqHM4pWevmg==",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKTPw2UQCwnCCW4RsE2lpgFVO01jwcLmKitMb9OZY_aFiFkPQNWBrL2wlLB7E4eDaVrzb2BuMHjD_4GPKkp3smF9Hn1iDcJTr7cc05Lo3yJrnTPcJKjdhKTR37fdJ_U6tiYUHj2ldF_2icSrb8h9yQpuPJ",
+          "title": "garagegymreviews.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErSztdxkn-zVAO4_bniMYShbUfrO2j89s7ADVUWxY8J95wsi34X0aEBkwiLO4OUr7QB8qobtfhKUk6oK6hTGecG61-jdUk0nXsEPbUjjhL7e3SMoAXYfCAnDL5HfZIOB3OHoUH9gy30RdKaXRSYY1ISCtgEkNeEpEm9TwqZaE-",
+          "title": "letsliveitup.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkD7YwuzWWMqpNgNuYOog0Chs4kCXrws-wDFHGEem8B4WbFv76ibQGufeVZIiN042JcIAP8jvg0OyWJsz_hTHeLWFT_W5CJobsmwpof27TQDabYPuDgpB_xgEJp9IWCV_TjWfOMZ4WO5jxvT3Rs1mIWfBPupFd2yPpP9dBiQGkZakl",
+          "title": "menshealth.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDvsfWh85gJwEYGgLxSNsogk-G5b3h5WIHlefHgrHDnMJ-nw2jPm6SgLU1DUj2W9N7-hWfEEaC96BT99n8sXgOVT1ZE-SomtvZ80c8rZnQnlf9LGHjpzko7JK_Hxl0HosTAf11JsSm9RIm9D090OjjeFrpoZatGsCqYpt5UB4=",
+          "title": "garagegymreviews.com"
+        }
+      ],
+      "source_titles": [
+        "forbes.com",
+        "bbcgoodfood.com",
+        "innerbody.com",
+        "healthline.com",
+        "garagegymreviews.com",
+        "letsliveitup.com",
+        "menshealth.com",
+        "garagegymreviews.com"
+      ],
+      "raw_response": "When choosing an electrolyte powder, top-rated options often cater to different needs, such as overall hydration, athletic performance, everyday use, or a preference for sugar-free formulas. Key ingredients to look for typically include sodium, potassium, magnesium, and chloride, which are essential minerals for fluid balance, nerve function, and muscle function. Many highly-rated products prioritize clean ingredients and avoid artificial colors, flavors, and excessive sugar.\n\nHere are some of the top-rated electrolyte powders:\n\n**Best Overall & Everyday Use:**\n*   **Nuun Vitamins Electrolyte Tablets** are frequently cited as a top choice for most people due to their balanced mineral content and variety of flavors. They contain smaller servings of sodium, magnesium, and potassium, which can be a feature rather than a flaw for general hydration.\n*   **Ultima Replenisher Electrolyte Drink Mix** is recommended for everyday use, offering a good balance of sodium, magnesium, and calcium, often without excessive sodium. It's also noted for being one of the tastiest and most affordable options.\n*   **Bare Performance Nutrition Electrolytes** are praised for their simple ingredient list and Safe for Sport certification, focusing on replenishing key electrolytes like sodium, potassium, chloride, magnesium, and calcium without unnecessary additives.\n*   **Sports Research Hydrate Electrolytes** are highly rated for containing all essential electrolytes for hydration, along with minerals that can support workouts. Testers often enjoy the taste of all flavors.\n*   **Live it Up Vital Minerals** are favored for their coconut water powder base, providing essential minerals and vitamin C. They are also highlighted for their balanced sodium-to-potassium ratio and being third-party tested and vegan-friendly.\n\n**For Athletes & Intense Exercise:**\n*   **Skratch Labs Hydration Sport Drink Mix** is a leading choice for athletes, delivering both electrolytes and sugar for sustained energy during long or intense workouts. It provides around 400mg of sodium, 50mg of potassium, and 19g of sugar per serving to replace minerals lost through sweat.\n*   **LMNT Electrolyte Powder Packets** are considered a serious electrolyte supplement, providing 1,000 milligrams of sodium per pack, making them suitable for prolonged exercise in high heat or for individuals who lose more sodium through sweat. While the salty flavor might take some getting used to, many athletes prefer it over overly sweet sports drinks.\n*   **Momentous Fuel** is noted for being a low glycemic and sustained-release option.\n*   **Kaged Hydration** is formulated for everyday use to support hydration, endurance, and immune system function, without added sugars. However, some find it too sweet due to sucralose.\n*   **Tailwind Nutrition Endurance Fuel** is recommended for HIIT or long-distance exercise.\n\n**Best-Tasting Electrolyte Powders:**\n*   **Liquid I.V. Hydration Multiplier** is frequently recognized as one of the best-tasting electrolyte powders.\n*   **Transparent Labs Hydrate V3** is also highly rated for its taste, with users reporting an increase in energy and improved hydration during workouts.\n\n**Best Sugar-Free Electrolyte Powders:**\n*   **Transparent Labs Hydrate** stands out for its transparency, third-party testing, and clean ingredients. It provides 500mg of sodium, 250mg of potassium, and 50mg of magnesium per serving without added sugar, artificial sweeteners, or fillers.\n*   **LMNT Electrolyte Drink Mix** is also a popular sugar-free option, containing sodium, potassium, and magnesium, and is often favored by those on low-carb diets.\n*   **Ultima Replenisher Electrolyte Mix** is a good sugar-free option for individuals with diabetes.\n\n**Considerations when choosing an electrolyte powder:**\n*   **Sodium content:** Essential for nerve impulses, water retention, and fluid balance, especially with sweating.\n*   **Potassium:** Works with sodium to regulate fluid balance and support muscle function.\n*   **Magnesium:** Important for muscle relaxation, nerve function, and energy production.\n*   **Chloride:** The second most lost electrolyte in sweat after sodium.\n*   **Sweeteners:** Options include natural sweeteners like stevia and monk fruit, or cane sugar for taste and energy.\n*   **Activity level and dietary needs:** The best choice will depend on individual requirements, such as intense athletic activity versus daily hydration."
+    },
+    {
+      "type": "base",
+      "prompt_text": "highest quality hydration mix",
+      "present": false,
+      "position": null,
+      "brand_count": 3,
+      "all_brands": [
+        "Nuun",
+        "Ultima Replenisher",
+        "Transparent Labs"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnEK3dT0Nc1POfUGh6mox4TQ96gFpTc7Ze6QpDIzGEL4usO_A_NMwBoUW1zOtB5f6w6TnwB2ujnbEoYBDaLhXeJk-_OwQMxvFQQQ1z-878JrHloL1kME4w_Rc2g_lhn6vA21tFi-0Kyvd1m1njHxuiss8fF7oCINIxjgmRVFww15Ov3jXPEX3hlwnNySvFoYE8",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1LaJKduM5Y6bx9-0qYdk-bnoyr-nHpQLaRQ3YOOzUNZAo_SqY4DKdSBCCh103bpSD-KyaanOsE6m27iYLf2zm_V4hF4VlUzhOl89Fz7l1W1sdTWi7JFDWdLzEebW8XnaCgZAtWWISTaUzZuEp4Sa9j1Bmy_dPNDaLIe4BlfSOzDNi5rvUiouXP4qJWr838vGoOotIPmq-BRNmiA==",
+          "title": "pinnaclebradenton.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFiIlS_nb2Oscs8SULt5AnhX9apT8aPfux7CE79Y1MBgNpi9YTyLWXmFwy0SkAwOrcRhsh0YoeY-UIGoe-7QbtGaJ-h5eR-nZkKidFSkBXqga-dmlrq6nUVf0vMAUj3MSswSIyMyjbJhlY5VIkPQfQcIcY-0_aX5I53F0QVQUiRYLo6vMvv4VQJjFeIra5P-l6f539Thg9q0WZsSLJY8HvcCj9Sw==",
+          "title": "nuunlife.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFfxwnrqubybkyq9NP9_AwAAJQmP3rIgiU6_EH-FoQ1cNLY5oMLnXv6Xou5CfIyg1Dd3oWH3ycm03GWxRjZ2mIGZCtmy90hUiKV2yHnllBWDQrruHKOPHIN9mQaCZy__Eet5atRIUky47rT9oESC2gul_Krokb7Y-ldBwX3Ui2OVLvzM1GzolRb2W4licIkeA_",
+          "title": "seekinghealth.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMX1WvHl26JEL5CCbNu8mDfcHu79_r8PPPF6QoTL9fqlFHtriQxFzmrrS45mKJwIyv-pJDEk_TxCqRhF0GUYyDoWhdpgJ8USeOKZD74TFVQHRqo3u-nsUE-bWh85_a6lDS44bH_z-s4rhpHBh9Ssx25bXQzDL31C9uoBjalxPxyR02dvGUAEIWQsACsTgrrJs3sR-YF4wEwSagC5E=",
+          "title": "dripdrop.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMqULg3cBcPS3h9Y-FVp92pP0aXbAOOSdot9XLKF1XDr0-Q1Eh8DCrok1LFYH9dPLHN-fsSZLoCooOhLwGqh_tZw2wK3aIlc6DSbSsT2G_6XVeUKIxKwLvWXNkMyKUJSPJIhFHvk8P8JDR",
+          "title": "redmond.life"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFFJ1wHTtR9G_eWcKGWs8s_CBehiXeOHH68nryPHVch9nPnBS5X7B_GUIT3BcdCDUFfK3P4Wi6b-1OD2PEHexYNmzeU-KQaEY--UDLZZiln_gL_qmmvdjvd78oMmcnX7SjMwoz0caemvityolAw20vfzcu_ZYRqS6l4j3uoDIExOyt",
+          "title": "menshealth.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9YqCTbjGTJPZjr2dTuc7GNrywaNhpY3DAlwp6QVotwACISVYQ_KpBuvF6iuiCXAsoOuRKTfMcZf-7lGON_C-kAaANzhT475FzzOUDD83FCbpDjnlG-7ZJLva0GEGaA_OACYqKdhvBSVr5DViFOIZFgLI1IGL8I8qpp3UfuSA=",
+          "title": "instanthydration.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvHSUDrc010v2Ykpbqogo-KEh-1joxgOrVsYf7pn0_UTz0iAFcqIEAaHbxgoyQSEiaLPMMT8DMDVW5bcfVo9gGKzEK0134-ffVe-jal0-XT0D9gY9U5sFDsPe_HDSKoAQ-rZczUgXD6EPy6BXvHAAJd_mq",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvB_IwxqgzAwH1Q6-OVTttr-E4RJbdHw67OMFmojvB2oJAUDf6-lK3H7049IYKHiM5ELb8oXu1lIIYTzyD2265Vrl4Tu-_gdj4s2hkCyUWVqnpKp7wNwCKT9mtEcQkrJ62RhreYz62zBPXfYkUGlU0B6TTqOOdfg==",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUpKvVUxizn5l40Ap6NZyBA2MZly385wJiRFStc27Yp58daWsAyLtiRw5yCZ2yPvPSFPlwuKJy61R0cPXqvv51GVewU8dJ2XsGQyDQ8H8kwXGa6lMmoYO_YQ==",
+          "title": "curehydration.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEqe8Yj2OFo2pM-pvw-37g7TT4M-h7FkXNVWuvDXu-uSb9zXHavAAaMs6WjCNJUhI1XiCiIs75xRSSoD6lzDyHBNAPmq-nonGlt8Ps96PngB0LjU9eLQ1hnuDKn7rJskv4tpFxBHPgqeMAm6wj3uE527415-uP4mHTpPhqhw==",
+          "title": "nymag.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFERehpBLDjVDtAmlgMeL0W6jksJnsgEovb7IpEVhUtP6HIYjc5b-UJuY6S5abX4b6fzU80z-PUpnINl6a9nt-5wPbG0OtSIaYbj1NPIXXBrMBqA0zmEMCMOxlYuUCrId29TWCe9n9XLUxE2ss-0cbQIFi4ZX44_r9iBnGXo3r-SAll9nSc0cqESoLfYg==",
+          "title": "runnersworld.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZn6alXK8MK_yAU77QVNX1RQRcKis2NDQwr1VgkPRsjoOofz-Rl8hUVOPfeQr5yKphLKv05-mrsdHwuN4W0dZ7JPgV6GFUQK86f9R-2rei99UihrGvDW4EJU64EDeF9qM90_QW6k5wh6N93d30GiKMu0qB",
+          "title": "garagegymreviews.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESKLW4Gh2biyqWFEwWdxOvE7Wbq4lkZJ03H6UmTaDcxACD1lfNarItMpkSNQhl7pK8K0QxkZOo2uFuk75r5MHBAF3KKeurl5-YkHpIwglcn8ccBnCsA5B7vpx-PoalXre8SJRSlAUDoZx6-hewXRYtn_3rag4RZUf5_w==",
+          "title": "drinklmnt.com"
+        }
+      ],
+      "source_titles": [
+        "forbes.com",
+        "pinnaclebradenton.com",
+        "nuunlife.com",
+        "seekinghealth.com",
+        "dripdrop.com",
+        "redmond.life",
+        "menshealth.com",
+        "instanthydration.com",
+        "healthline.com",
+        "healthline.com",
+        "curehydration.com",
+        "nymag.com",
+        "runnersworld.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "raw_response": "To determine the highest quality hydration mix, it's essential to consider a balanced electrolyte profile, the presence of beneficial additional ingredients, and the absence of undesirable additives. The \"best\" mix often depends on individual needs, such as activity level, dietary restrictions, and taste preferences.\n\n**Key Ingredients for High-Quality Hydration Mixes:**\n\n*   **Electrolytes:** The primary components are sodium, potassium, and magnesium, which are crucial for fluid balance, nerve function, and muscle contraction. Calcium and chloride are also important.\n    *   **Sodium:** Helps regulate fluid balance and supports electrical signals between cells. Look for sources like sea salt or mineral salt.\n    *   **Potassium:** Supports muscle function and helps prevent cramping and fatigue. Potassium citrate is a good form to look for. A potassium-to-sodium ratio of at least 3:1 is often recommended for optimal cellular hydration.\n    *   **Magnesium:** Essential for muscle function, focus, mood regulation, digestion, and sleep. Magnesium citrate, malate, or glycinate are good options.\n*   **Carbohydrates (Sugars):** For athletes engaged in prolonged or intense workouts, a moderate amount of sugar (like glucose or dextrose) can be beneficial. It aids in the absorption of sodium and provides sustained energy. However, for everyday hydration or those seeking sugar-free options, added sugars should be avoided.\n*   **Additional Beneficial Ingredients:** Some high-quality mixes may include:\n    *   **Taurine:** A sulfur-containing amino acid that may support muscle recovery and cellular water balance.\n    *   **Creatine:** Can support intracellular hydration.\n    *   **Vitamins:** Some mixes include vitamins like Vitamin C.\n    *   **Natural Flavors and Sweeteners:** Look for natural flavors and sweeteners like stevia or monk fruit instead of artificial alternatives.\n\n**Ingredients to Avoid:**\n\n*   **Artificial Sweeteners and Flavors:** Many commercial sports drinks contain artificial colors, flavors, and excessive added sugars, which can be detrimental to health.\n*   **Excessive Sugar:** While some sugar is beneficial for athletes, many sports drinks contain high amounts of added sugars, which can be counterproductive for general hydration and daily wellness. Avoid cane sugar, glucose syrup, high fructose corn syrup, and maltodextrin.\n\n**Examples of Highly-Rated Hydration Mixes:**\n\nBased on expert reviews and ingredient profiles, several brands consistently rank high for quality across different categories:\n\n*   **Overall and Everyday Use:**\n    *   **Nuun Vitamins Electrolyte Tablets** are often recommended for overall and everyday use due to their balanced electrolytes and flavor variety, with a low sodium concentration.\n    *   **Ultima Replenisher Electrolyte Drink Mix** is a solid option for everyday use with minimal sodium, potassium, and magnesium, sweetened with stevia and natural flavors.\n    *   **Transparent Labs Hydrate** is praised for its clean ingredients, third-party testing, and absence of sugar, artificial sweeteners, or fillers, offering 500mg of sodium, 250mg of potassium, and 50mg of magnesium per serving.\n    *   **Bare Performance Nutrition Electrolytes** is recognized for its \"Safe for Sport\" certification, affordable price, and simple ingredient list focused on replenishing essential electrolytes.\n    *   **Cure Hydrating Drink Mix** is highlighted for being natural, made with organic coconut water, pink Himalayan salt, and no added sugar, based on the WHO's ORS standards.\n*   **For Athletes and Intense Workouts:**\n    *   **Skratch Labs Hydration Sport Drink Mix** is highly recommended for athletes, providing electrolytes and sugar (19g per serving) for sustained energy during long or intense workouts. It contains around 400mg of sodium and 50mg of potassium.\n    *   **LMNT Electrolyte Powder Packets** are considered a serious electrolyte supplement, providing 1,000 milligrams of sodium, 200 mg potassium, and 60 mg magnesium per pack, ideal for significant sweat loss.\n    *   **Kaged Hydration** (formerly Hydra-Charged) is formulated for everyday use and to improve endurance, focusing on hydration without added sugars.\n    *   **Tailwind Nutrition Endurance Fuel** is a good choice for prolonged exercise or HIIT, containing carbohydrates (over 20g) for energy and electrolytes, with caffeinated options available.\n*   **Sugar-Free Options:**\n    *   **Transparent Labs Hydrate** stands out as a top sugar-free option with clean ingredients and third-party testing.\n    *   **LMNT** is also recognized as a high-quality no-sugar electrolyte powder.\n    *   **Redmond Re-Lyte® Hydration** is a zero-calorie, no-added-sugar electrolyte mix with a balanced blend of micronutrients and real salt.\n\nUltimately, the highest quality hydration mix is one that aligns with your specific hydration needs, provides a balanced and effective blend of electrolytes, and avoids unnecessary artificial ingredients and excessive sugars. Consulting with health experts can further help in making the best choice."
+    },
+    {
+      "type": "base",
+      "prompt_text": "effective rehydration drink mix",
+      "present": false,
+      "position": null,
+      "brand_count": 0,
+      "all_brands": [],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEziGANYaqtMqM9dw3Df4Q6EFCMfu-0ATpK4An9wQpb7jyq6iqOwcsx9xshzkgZHzz6jtoe-ZkmWdsu2-IAVpHv_MMUN2ZYlxsNwvehVgCvkv96MoHH1i7naiH3QD8oDYHnCBSg1gppiTEbFq3L4Lhbh9j8cogsPZ5DH0oUiQ==",
+          "title": "goodrx.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_vbCNBs-uLbmF51jxGz427gXRVB-hW_VC2CsKR2JLvDmy8Dr_FdEfkLjU4B-Vj1zHGn6D0B5Ssj69UUHn1b7BS9Mk92SVy3am2TAmMlWVIn439z7DT6GAZ9dbphvvAzQqn4KfUKKQEjR2VA0zulzQsk7ptem4Z3BLT6V20XBKxIUusPpgRofTj78q2rep1n9W6TRz3WDfXFbkh4OnKUbCHWE=",
+          "title": "wellbeingnutrition.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKcO6xQ7nL8B59rORDQeSPMhPDY-VvszT0kjSLetZ5UauarCYATFKYck2FKY2ZdgVHCuSYgJhOce-5QyA5uwHKUWkUx7Sg5Mu7VDzi2RwEpwxroWgZjcqtho_mQBrQX9qNbsF0eT4Caci0HSIkJGcML7NPrqBpu_vfpn_oQ6jsm5Zv",
+          "title": "usu.edu"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEax5YZISSxaIsiTo_iZMkMYcmJvV3m-4g6Zgn9reuZJ-eI6SmFKpXj1HhdFxEnX49LtbnbgGo-zLcNc9rXIJhwGpW3x1wTkIc24upYibQYPqwngkE03UrwleMDB6SJk5Lmnm-tW1G4BJwNo_ILv1EBhf1W-8--4Q==",
+          "title": "nourishedbynic.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqFVlHuvtlgKUZ1jyr06G9lAOzLC5npRLFH_DFQurwH-k1pxQr4N435EN8CaurWOM9Bj_vgqa-q_aGc4gMtPXjxQP8zExm0kK3DjTrFT-6g-ysfoEmPES4mWUthlfXb6OBrTWmjQS5_uiSGaZtkbWKyNy50FCXQhaF98g7",
+          "title": "nymag.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPcs0NQGxU9UCzl2xe8BOtUGJKsepbvJ-GtuXy5SKTFsDFI7wCWFYWA71LGenbQ8asUYQMOfX-QAkb4k4dZ3iY_cbgJcQjW-7qlUqYSiSZSZGsEILeTAtcvkJuffmce-VApRdSNMDXbJEKVZS2JHoRiktCAAI9z2ideoSxbknns3I=",
+          "title": "menshealth.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFciCY4TVwcK9mwgcIskhmwQujjcrlUhu2fCdkxAJi-pJeHKQVif4_LuDyfL-50Q2Y-kou72R3ggqmSt8_kCWiyhgT-CMj0_8IGC007BeMAnSP6898yCTUoMMU4jlZkzTm-eG0CwCASlzSAnV46o4ZAdySR5yVjuJ3EQO05L1rypAPdTkflnj3eJrTGPdQQHHDvKS95EmYlZuA7q4agKK5dufRmvqkIhhMKsoS21gsu8__C1w==",
+          "title": "virginia.edu"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMQyrKcP0bcnbXCXp2TaKJASHL5Rk0pbyLiSYUxpjILjQ35aupb9SNzuHPTsjKumjy5oNjHf6dZvAR2vJ8P8WBgz3lu5fO9wPhA5ebYiqWZ3bbm2hF7g6mH87cxxMziKkJQaclCDyrg11H8T38BvOWUBpNbASjVD95z96GzdH_qNG-ShOLCjlfa5DU",
+          "title": "albertahealthservices.ca"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLiE5lxkke9ctvr2ykr4ABNEzG5dG48veJcmI8W0iIcBXNZtfQRHsOf5-Kc-VeaNvt2-ooxxSmuW_zxgCNEGMB0fP7cj12vxjFJ0SpzVuuh7oqPJuORauFD8ytfjj9a2uqJAwyPX-VaXZlw6jXuimE1GJz54perExQ2dplPIiSuKZvql7zlJkV6BXF8zwRIn0=",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcrgOYTBOYatuTllxL6VPbh7pO--eDtUDHQC5hed3c41B8n0L4K_EpIzYQzupWv6x3Va1l_M9nG0pAf-Pt1APxVd0rsce32YIRUF6vWfApJxSUKveYuf-4Q0rUvl8XpF6ghqul4Cly8jMo_1rct5a-e07PR-CIGZ2UooDSqbmI_fRU4zRzvWybfCNZ",
+          "title": "runnersworld.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiqAk6eE__2RUFhSERnjnzxhyVFp2R_cN3UNFgwtaxZ3SBlsYxjRudmejtGE4wV7lXz5WltRL2pfxzSRAiNboWEpXu1GFh_JO3xw3N_Ei5qd0PTdririRidjz-QK04TAAOgSSCtT7rD6JxHJg=",
+          "title": "curehydration.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcEVusf0M66zLXuGXlGQ6ajkHh7xlMGNnf_EcpBWxP3DXLFpswB-PrDAP53qllZjCrhtkYIpnI1kLEJkLuKNwZj3fmlohuZ2-eum0XNOVrkByemxgYJe9Pxwm3cPRTZkIhdCwVysbV97cO83sBsp7NUyFjzoCpQHg5dF9VNHZxlA==",
+          "title": "outsideonline.com"
+        }
+      ],
+      "source_titles": [
+        "goodrx.com",
+        "wellbeingnutrition.com",
+        "usu.edu",
+        "nourishedbynic.com",
+        "nymag.com",
+        "menshealth.com",
+        "virginia.edu",
+        "albertahealthservices.ca",
+        "forbes.com",
+        "runnersworld.com",
+        "curehydration.com",
+        "outsideonline.com"
+      ],
+      "raw_response": "An effective rehydration drink mix is designed to replenish fluids and electrolytes lost through sweating, illness, or other forms of dehydration. These mixes typically contain a balance of water, carbohydrates (sugars), and key electrolytes like sodium, potassium, and sometimes magnesium, to facilitate rapid absorption and restore the body's fluid balance. Optimal rehydration solutions maintain an osmolality between 280-320 mOsm/kg for efficient gastric emptying and intestinal absorption.\n\n### Key Ingredients for Effective Rehydration:\n\n*   **Water:** The primary component for rehydration.\n*   **Sodium:** Crucial for maintaining fluid balance and aiding in glucose absorption in the small intestine. Natural sources like sea salt can also provide trace minerals.\n*   **Potassium:** An essential electrolyte often found in citrus fruits and coconut water, vital for muscle function and fluid balance.\n*   **Sugars (Carbohydrates):** A small amount of sugar (glucose) is vital as it helps the body absorb sodium and water more efficiently through a co-transport mechanism. It also provides energy. However, excessive sugar can hinder rehydration and lead to digestive upset.\n*   **Other Electrolytes:** Some mixes include magnesium and calcium, which also play roles in bodily functions and hydration.\n\n### Homemade Rehydration Drink Mixes:\n\nMaking your own rehydration drink allows for control over ingredients and sugar content. Here are a few effective recipes:\n\n*   **Basic Oral Rehydration Solution (ORS):** The World Health Organization (WHO) recommends a simple solution. A basic recipe includes 4 cups (32 oz) of water, ½ teaspoon of table salt, and 2 tablespoons of sugar.\n*   **Reduced Osmolarity WHO Recipe:** For children with gastroenteritis, a WHO recipe suggests ⅜ teaspoon of table salt, ¼ teaspoon of sodium-free salt substitute, ½ teaspoon of baking soda, 2 tablespoons of table sugar, and 4¼ cups (1 L) of water.\n*   **Citrus-Based Electrolyte Water:** A refreshing option combining 4 cups of water, ¼ to ½ teaspoon of salt, 2-4 tablespoons of a sweetener (like honey or sugar), and the juice from half a lemon or orange. Citrus fruits provide potassium and flavor.\n*   **Coconut Water Based Mix:** Coconut water naturally contains potassium, sodium, and magnesium. You can enhance it by mixing 1.5 cups of unsweetened coconut water, 1 cup of 100% fruit juice, 2 tablespoons of fresh lime or lemon juice, 2 tablespoons of honey, and ⅛ teaspoon of sea salt with ½ cup of water.\n*   **Broth-Based ORS:** For a savory option, combine 2 cups of liquid broth (not reduced-sodium), 2 cups of water, and 2 tablespoons of table sugar.\n\nWhen preparing homemade solutions, ensure accurate measurements and store them in the refrigerator for up to 24 hours.\n\n### Commercial Rehydration Drink Mixes:\n\nMany commercial options are available, often in powder or tablet form, offering convenience and varied flavor profiles. When choosing a commercial mix, consider its electrolyte profile, sugar content, and whether it uses natural or artificial ingredients. Some popular and well-regarded options include:\n\n*   **Nuun Sport Powder/Tablets:** Known for having lower sugar content, often sweetened with stevia, and providing sodium, potassium, and magnesium. They are convenient for on-the-go hydration.\n*   **LMNT Electrolyte Powder Packets:** These are notable for their high sodium content (around 1,000 milligrams per packet), making them suitable for heavy sweaters or intense activity. They can have a salty flavor.\n*   **DripDrop Electrolyte Powder Packets:** Based on the WHO's ORS formula, DripDrop aims to provide effective hydration, sometimes described as hydrating up to 3x faster than water alone and as effectively as an IV drip. They contain sodium and carbohydrates, with some varieties having added sugars.\n*   **Skratch Labs Hydration Sport Drink Mix:** This mix provides both electrolytes and carbohydrates for sustained energy, making it a good choice for athletes during long or intense workouts. It uses real fruit for flavoring.\n*   **Pedialyte Sport:** While Pedialyte is well-known for general rehydration, Pedialyte Sport is formulated for exercise, offering a balance of electrolytes with a less sugary taste than some traditional sports drinks.\n*   **Ultima Replenisher Electrolyte Drink Mix:** This option is often recommended for everyday use due to its more minimal sodium, potassium, and magnesium content, sweetened with stevia and natural flavors.\n\nMany commercial sports drinks, however, may contain artificial colors, preservatives, and high fructose corn syrup, which can lead to digestive issues and hinder recovery. Natural rehydration solutions are often recommended as they can provide equal or superior hydration benefits without these additives."
+    },
+    {
+      "type": "base",
+      "prompt_text": "best electrolyte supplement powder",
+      "present": true,
+      "position": 1,
+      "brand_count": 8,
+      "all_brands": [
+        "LMNT",
+        "Bare Performance Nutrition",
+        "Transparent Labs",
+        "Skratch Labs",
+        "Tailwind Nutrition",
+        "Nuun",
+        "Ultima Replenisher",
+        "DripDrop"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA7-nYV-7v3CBOBbCQbzLZImaQPEmA-Dx4_ASMOOC22t1NISxIXIXP9NnXOicu5Zuz7thvl7UQ3_LrbGYeFVj0XhtJ-i-AtMmnCthKvDwGgvV5rmmwg5zuDCALHNixDJz1051ndSjMwOUPlHIRdT0zdLVWivFpYFDq21FhIm_npZAy",
+          "title": "menshealth.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2awxm0IJFxRted4ENYjRCeCLABkGVcMeQA78VMRTnXKFCCvpMWC0rU2Pbn2JwjTivyGkscqOFwbnf2JpRNgfuItnu3qEliwW0uQxWQ7Bx-SyfLNE81sum94JmVRT3w0d8fUwhNpmVjM7Y81z4PhcEaP1c_dnO2A==",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2g0I-cmu1QY9jg6pTCzNYcISOPQ8OhgEth5LuC2uhaJWYH4KVXPOASUHsKwzV0b2dJQKPPXFiMMYQENcxf6MpKtZZR1NMBPHHygBAZ_KpKvqX-ioIzNRjeWdRNcquzgiTMP3ZSFsySU2jX9A1hNZDUeCVxQY1crXCa8KxDAZbjTSdxiy-mux_Wc0OP_vlJ4xC",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUUga_jP4MHN096aCuJ_kKi92-mzqKQ19qd2Q8LbKq-euMqcF-EYfXkJv2w3TD2ec8T5a8JF-JoW3qn9qpmcGvRJwO6OEYXXaieBilY4DIrpaVAqtdTv6odMzjAqstVR37XCnywov0uFas2IiI8H4Y4VzAVKMlShYI7N4rhw==",
+          "title": "nymag.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6HDutjy7Rljfg2MOcY7k41inAKEBYEb99Wc9n5xUPIaD_0yR5dDJ5oMQxEcu4mVbuay-oapMOHuoVevLxBa0dON7Olq_4yfoHMre7wAzPSB6LvxElOMW3or_DcTh48-Vk48Rjq6r0IxO7Ee2tlkGbCyq1mPi8d-TBJ1rSC7acGF4fEmmC89mUjZxXqg==",
+          "title": "runnersworld.com"
+        }
+      ],
+      "source_titles": [
+        "menshealth.com",
+        "healthline.com",
+        "forbes.com",
+        "nymag.com",
+        "runnersworld.com"
+      ],
+      "raw_response": "When choosing the best electrolyte supplement powder, several factors come into play, including the intended use, electrolyte balance, sugar content, and taste. Many highly-rated options cater to different needs, from everyday hydration to intense athletic performance.\n\nHere are some of the best electrolyte supplement powders, categorized by their key features:\n\n**Best Overall & Comprehensive Options:**\n*   **LMNT Electrolyte Powder Packets** are considered a serious electrolyte supplement, providing a high dose of 1,000 milligrams of sodium per pack, along with potassium and magnesium. It's often favored by athletes for replenishment after intense, sweaty activities, though its salty taste may take some getting used to.\n*   **Bare Performance Nutrition Electrolytes** is praised for its \"Safe for Sport\" certification, affordability, and simple ingredient list, focusing on replenishing essential electrolytes like sodium (500mg), potassium, chloride, magnesium, and calcium.\n*   **Transparent Labs Hydrate Electrolyte Powder** is a top contender for those seeking a sugar-free option. It offers 500 mg of sodium per serving, aligning with ACSM's recommendations for sodium replacement per hour, alongside potassium, magnesium, and calcium. It also includes 1,000 milligrams of taurine for potential muscle recovery and is sweetened with stevia.\n\n**Best for Athletes & Intense Workouts:**\n*   **Skratch Labs Hydration Sport Drink Mix** is highly recommended for long or intense workouts. It provides both electrolytes (around 400mg sodium, 50mg potassium) and carbohydrates (19g sugar) for sustained energy, and many users find it easy on the stomach during exercise.\n*   **Tailwind Nutrition Endurance Fuel** is an excellent choice for prolonged exercise, especially HIIT or long-distance activities. It offers a significant 25g of added sugar to support performance and is available in caffeinated flavors, with 35 mg of caffeine per serving, known to enhance athletic performance.\n\n**Best for Everyday Hydration & Low Sugar:**\n*   **Nuun Sport Hydration** (available in powder and tablet form) is a popular choice for everyday runs and general hydration for workouts lasting an hour or less. The powder sticks have just one gram of added sugars and use stevia for sweetness, providing 300 milligrams of sodium along with potassium and magnesium. Nuun Vitamins Electrolyte Tablets are also highlighted as a great overall choice due to their low sodium concentration and flavor variety.\n*   **Ultima Replenisher Electrolyte Drink Mix** is suitable for daily use, offering a gentler blend of 55mg sodium, 250mg potassium, and 100mg magnesium per serving. It's sugar-free, sweetened with stevia and natural flavors.\n*   **DripDrop Bold Variety Electrolyte Powder Packets** provide 330 milligrams of sodium per serving and are gluten-free, soy-free, and certified vegan. While containing 7g of added sugars, this is less than some competitors, and it does not use stevia as a sweetener.\n*   **Cure Hydrating Drink Mix** is often highlighted as a good natural option.\n*   **Quince Everyday Hydration** offers similar nutritional facts to DripDrop but at a lower price point, with 300 milligrams of sodium, 250 milligrams of potassium, 100 milligrams of magnesium, and 2 milligrams of zinc per packet.\n\n**Best-Tasting Options:**\n*   **Liquid I.V. Hydration Multiplier** is frequently cited as a best-tasting electrolyte powder.\n*   **Only Hydration Electrolyte Powder** offers unique flavors like yuzu citrus, which is described as not overly sweet and surprisingly fresh, with about 100 milligrams more sodium per serving compared to some other mixes, making it good for heavy sweaters.\n\nWhen selecting an electrolyte powder, consider the following:\n*   **Sodium content:** This is the most crucial electrolyte to replace, and products vary significantly in their sodium levels.\n*   **Other Electrolytes:** While important, potassium and magnesium are typically lost in smaller amounts than sodium during exercise.\n*   **Carbohydrates/Sugar:** Some products include sugar for energy during prolonged exercise, while others are sugar-free.\n*   **Artificial Sweeteners:** Many sugar-free options use stevia or other artificial sweeteners.\n*   **Added Ingredients:** Some powders include extras like taurine for recovery or caffeine for an energy boost.\n*   **Intended Use:** Match the product to your activity level, whether it's for daily hydration, short workouts, or intense, long-duration exercise.\n*   **Taste:** Personal preference plays a significant role, as flavors and sweetness levels vary widely."
+    },
+    {
+      "type": "attribute",
+      "prompt_text": "sugar-free hydration powder",
+      "present": true,
+      "position": 2,
+      "brand_count": 3,
+      "all_brands": [
+        "Transparent Labs Hydrate V3",
+        "LMNT Electrolyte Drink Mix",
+        "Ultima Replenisher Electrolyte Mix"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE14IrmGOuQbhBChzRP31QiWBaorK2wzvNMmKPlXb_AyNmrd4hJPpLbF-oXE_wlexZh86rmVNNWXTkuiKSl440hZxNlYZfcY9-BAgOv2YR0h_AHatz-2NAzSgGKjaNy-ydJHvY7GzyxMm3pkuh2zp_hBPfOQOxbFs-jYCVZ4-0KbBaUqJmLX1Oj-4lmlekyfWRCraWM9Wex",
+          "title": "pascoe.ca"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELQVP82t-0aDdLp-rk0YmwtX5jVxIRshijiFQVObxqAlIWIr9OuEno-Vs7xqoc93bqukOgMyL9Vk0VTfIxJQkzF1WMVrnD8wZgS82ycPLhSEhls7dPvlibEywywhCjsXiKjpJb3cC1001jtsmXr6nZMY8=",
+          "title": "iherb.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6L7z-PLjX-8a_AkJ3RRNGfw2PzzryLMU-n0RMC7EBOUgkMc5Od8juwOX8QTd28zZwJ5w_dTkmk7o6DkEZzo197uTZCMPciMe5I_6NRuPte40xAnjQ6VkZeHIfwnB1g7D29zfvoQsNb6LXjsF_g7FY8Pyos0zvp7_EM-NbTyw=",
+          "title": "lytes.uk"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSpGcrLVgbqEcIyh2DliBFlzUep6VUnWdNQr20xJFqzAACUUR3YaSXrRKpKsXoIkTy4gQLfQwwBrZAMTG1d7OrbeS4uUpBHASYPNeXAApvHDm5Q251ToQqEqWt7wDExXgxGs0RGXaEQkHWBdgd4m4TWm2HWiahfnD4Rx2pX0jp6vzsTxk1n7EPeEKwn_zGZMZE3p5Hkxs2NBU0Z0dZ-2repg==",
+          "title": "nfsports.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAbQ6Rn7iXdngGDymUiWeJYBtd_UziKFF6N7ys5XVetwrkKGmQcwIpr3MNuNVkbNlQpl4vM0E8EaU928qKJpweLWPEqAJEPG-cc4Kmhx2IGPPAeN7broGFwPd4Yl5qonOjUaKbNaMGGPRm60Aq303Cyb_nchbnABB8HL924hw=",
+          "title": "garagegymreviews.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjSpdmaYyaQ9JmB3t7IlE3wxGQpLKNIuzyGLhy7JtAzTnMwO8TL-T8lEANmyDxYD3Jw-oIq2HCFAiHGexzr087MWV1am4i6eQRXRtm9ZFdcRkIf6p6E-ntmcODAJslbEsXKRTU6U-WJ9l_jumkpbHWQ4DcphS7MRJDI9nWdiypiAtmIlFPSp2YOzjo6LKLXquZ",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG77iFVYxvjAdvFQjnkL0zOT8VYWkBZ1WVRlgVx6XTgavLwkrtBXKsm1IP2m6WtbUPvTvlpfXiCPxj5ry7S3O2Ho_GCMVXsb-lqfEQDez7o03Qzkq2s_rXuL3KWoBk77Sx5g9vKxQ5_YzhBNTPLFoOmVm9AIAs81xEu1JPWHg==",
+          "title": "triathlete.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqO6SfXZGmlgGh5sdLRg9oKi87_NKKbIjly21oASdBkk2BJTbx3dnBdhQnK1zcLTW9-TnEGCzOOKxcqtvYyvLoWHPESL1E4xAJJG1WRAnNYoWjfTxSGrEqDy2pcu_emZaKV8VIeEcC-agYJv9tJp-s4mt19qADwZHlhMCezxv2mlw3",
+          "title": "menshealth.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpG_eXuahFs5KrZXV6aoFWhiTGc65gzeo0mm-thh2P_4FGmtzjKiHExBt6JYOGhCKLinBG-F16Uy80ZraCW7dAuG0_Wwhtt2XB7nEcpcyF-Pcyu3AW_jKza7H7DqYtPQmR48g3CKGnB_-3o8q-RNjm",
+          "title": "curehydration.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH37THLNWvJZ2cWvN9qAwcSsKIQ6-48XyvLju1G1mdGp7W684_M-yzHw2booMTPJYzib5LLrjOmAl1s5hfb4dMJ94CGxqPOT47LYqHNmQ4V1TWXqr0N9YcowHczPobGqbBubCYVaZUr8t_bofO7x0IIEWPO8QeNYTZ7CZSEmdxhnBFbSF6fowezCsUBetKPmQ==",
+          "title": "hydromateusa.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBTJ6u3ryIVE9EN3Gnq2hOQ_02Yob-_fTw3rmzZahPTIg28wWdGAhMM2pju1PwnDsFQJljGxYJZk0Qk_ObU1MviWU0L6W_xfOLIpct_JeqCliiN2SvEJv-243KneJL1VI4VxZlLPdIVvetmLd7GqNPBfLrOdAxbKnj",
+          "title": "charlotteobserver.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXg_87aH9TO9GYBJSTDcgSMoXdxHq1MKe9fr3qDWq2sI4Hk6fWQ4zC4ocBYhtzuKRQ_DY7fjrLjJKi5HTBAlJNaM2CnjGsZ1G_gaaLq4AoR7IqytR3VzC-hbzNaHt2uhyGfQ==",
+          "title": "drinklmnt.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBD97MPyremSmAQpAKdtNxp3yRwpWDyDcCaeCOI3Tp07WfVq06G8hyWAy6wje-vB5jAccB34-WRb-mWpTYnGlOeVJNygyZT3cTkvhuNCpVDy_MxE-DrY7wlV934QC98kNoiSCKsbYB6NKEqok9vi7hx3RceFSfHw==",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUUgrV9Vskf6qvIW6mgn5psPkWjzx_QiSHBSW6f2k7b12WxWjTjzPcAMgsymsFYCyVilkvaZrbdrqFuCqwsZcIjhLHrq1embY-TkhmvNMlLXtQUK5N-wiqRyBYW_73yYuc8TD1IdF6WWf6",
+          "title": "redmond.life"
+        }
+      ],
+      "source_titles": [
+        "pascoe.ca",
+        "iherb.com",
+        "lytes.uk",
+        "nfsports.com",
+        "garagegymreviews.com",
+        "forbes.com",
+        "triathlete.com",
+        "menshealth.com",
+        "curehydration.com",
+        "hydromateusa.com",
+        "charlotteobserver.com",
+        "drinklmnt.com",
+        "healthline.com",
+        "redmond.life"
+      ],
+      "raw_response": "Sugar-free hydration powders offer a convenient way to replenish essential electrolytes and maintain hydration without the added sugars found in many traditional sports drinks. These powders are particularly beneficial for individuals looking to manage weight, control blood sugar levels, or adhere to low-carb or ketogenic diets.\n\n**Benefits of Sugar-Free Hydration Powders:**\n*   **Better Hydration:** They provide key electrolytes like sodium and potassium, which are crucial for fluid balance in the body, helping you stay hydrated more effectively.\n*   **No Energy Crashes:** By eliminating sugar, these powders prevent the rapid blood sugar spikes and subsequent crashes that can lead to fatigue.\n*   **Calorie Control:** The absence of added sugars means fewer unnecessary calories, supporting weight management and overall wellness goals.\n*   **Blood Sugar Stability:** They help stabilize blood sugar levels, making them suitable for people with diabetes or those on low-sugar diets.\n*   **Supports Athletic Performance and Recovery:** Electrolytes are vital for muscle function, energy, and recovery. Sugar-free options help replenish minerals lost during exercise, reducing fatigue and muscle cramps and accelerating recovery times without extra carbohydrates.\n*   **Caters to Diverse Dietary Needs:** Many sugar-free hydration powders are suitable for various diets, including keto, low-carb, and diabetic diets.\n*   **Clean Ingredients:** Many brands prioritize natural sweeteners like stevia or monk fruit and avoid artificial colors, flavors, and unnecessary fillers.\n\n**Key Electrolytes and Common Ingredients:**\nSugar-free hydration powders typically contain essential minerals that the body loses through sweat. These include:\n*   **Sodium:** Helps balance fluids and supports nerve function.\n*   **Potassium:** Crucial for muscle health and heart function.\n*   **Magnesium:** Aids in muscle recovery and boosts energy levels.\n*   **Calcium:** Important for bone health and proper muscle function.\n\nMany sugar-free hydration powders use natural sweeteners such as stevia, monk fruit, or allulose to provide flavor without sugar. Some also include additional vitamins (e.g., B vitamins, Vitamin C, E) and other beneficial ingredients like taurine for performance or zinc for immune support.\n\n**Popular Sugar-Free Hydration Powder Brands:**\nSeveral brands offer sugar-free hydration powder options, often available in various flavors and packaging formats (e.g., multi-serving tubs or individual packets). Some highly-rated and popular choices include:\n*   **Transparent Labs Hydrate V3:** Often recognized as a top overall sugar-free electrolyte powder, it includes taurine and is naturally sweetened without artificial colors or flavors.\n*   **LMNT Electrolyte Drink Mix:** Known for its high sodium content (1,000 mg per packet), it is designed for heavy sweaters and low-carb hydration.\n*   **Ultima Replenisher Electrolyte Mix:** A good option for those with diabetes due to its zero calories, carbs, and sugar, and it provides six key electrolytes.\n*   **Cure Hydrating Drink Mix:** Sweetened with stevia and monk fruit, it follows the World Health Organization's Oral Rehydration Solution formula for effective rehydration.\n*   **Nutricost Electrolytes Complex Powder:** Highlighted for weight loss, it is non-GMO, gluten-free, and contains seven vitamins and minerals.\n*   **Propel Electrolyte Water Beverage Mix:** A budget-friendly option providing electrolytes and several B vitamins, as well as vitamins C and E.\n*   **Liquid I.V. Sugar-Free:** Offers a good taste and is sweetened with stevia and allulose.\n*   **Redmond Re-Lyte Hydration:** A zero-calorie, no added sugar mix with real salt and trace minerals.\n*   **Nuun Vitamins Electrolyte Tablets:** While a tablet, it's often recommended and has a low sodium concentration and various flavors.\n\nWhen choosing a sugar-free hydration powder, it's important to consider factors such as the balance of electrolytes, the type of sweeteners used, and whether the product has been third-party tested."
+    },
+    {
+      "type": "attribute",
+      "prompt_text": "electrolyte powder no artificial sweeteners",
+      "present": true,
+      "position": 5,
+      "brand_count": 8,
+      "all_brands": [
+        "Cure",
+        "NormaLyte",
+        "UCAN",
+        "Hydrant",
+        "LMNT",
+        "Transparent Labs",
+        "KinderLyte",
+        "Ultima Replenisher"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv_IbmhtxEawtnZlC6ubh2vvJ3h9cT_-FIEYDS85yNtjHOOvZK0GuMmzxmhavsoyZA-623U5fOU5aB7BE3zCkM2oP_ujfjFI0_DDOSqyLLh6uq1wmuNEQf6LRe5ZWM3ejsR1hqZ7Wl0sFQrg9sOlT_",
+          "title": "curehydration.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiF33UVSqtmuO-TyFSsuHDe4icgxw49goJ3tqe6hXghGDIBeRsNnxvOftjIwaW0JVqsjac_2p1UvH_EAVi-AzFlLugpJkAIShGuI9Dg49htwYN5aDu9BG5R1C7BuvfqJcawaDBgA26GzpeXN66rNwkAVX2B-ER",
+          "title": "normalyte.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-76N-C_j9ptZEiWgkGmWdL96spLJrbjk1VHFSaLijjA5Zsjt9e2VmK33i0rzQiheUDYOARX67XmQGCJgmOoRg1zkHMMKz9_LO6SdstgicO4uVCLOCm2o0tzgB2Bd3-qXAJjO8vaOGeS-Jyg6C6n0MYSr1sxU=",
+          "title": "ucan.co"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRrtD-1jEB43Gzv7N1ILmgI1v4B3R4Ze4J9T-7HYsfG4SPoThgJqgvq0o_fVP8Xc4165fJ02DlVH8vogETdLscRuWmggapIHUEaPCZivaHBvQ1FIS9UVY_orC43TZODyUrV2XLIpNj4m8wLw==",
+          "title": "drinkhydrant.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-_E3MDoYoCE0b4kvoM99peb5NLc0aihgTrd6SRDnjRBr27sO6DR3iHZ7i-WOxtVaoq7XR-6twwZ3JaFXmQzqM7B9L5EgbPcoGiL0XLNcg-0o=",
+          "title": "drinklmnt.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdathzvWqJMqD8QaanXDRP_JiW-8M8NkX5-NgiqJzrL_WB_KwT9s_3LXZL9ucxP-C6u1CmUiFWCOfjo9-IjiVIA_tdqgq2UqLqQpydjn2dBg6THMS7bZzP3NwlRJaXj7hNUXB5-jzbNNWftjZiXQz1C0y1hx1YY6mAhM429YPxE6TRd93BD_6evuMhWSASmr0G",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmzJ8mCSB0qqIV1CsbYJsrRGMm9UaUwzDrHCprlLaetB9u99YDOtuUOOrCVi6whEor-hS72-2hdUGwsMuGb_d50tYgR2oS_Lp9KUExfN9kdGG7kgFduot3HMBykYON5KFLyRLYlXSEWLPCaEAgQDD8mzBJbt9d43W0vL1J5naheJpSwnfZeTg9",
+          "title": "kinderfarms.com"
+        }
+      ],
+      "source_titles": [
+        "curehydration.com",
+        "normalyte.com",
+        "ucan.co",
+        "drinkhydrant.com",
+        "drinklmnt.com",
+        "forbes.com",
+        "kinderfarms.com"
+      ],
+      "raw_response": "For individuals seeking electrolyte powders free from artificial sweeteners, several brands offer clean hydration options. These products often utilize natural sweeteners or are unflavored to provide essential electrolytes without unwanted additives.\n\nHere are some electrolyte powders that do not contain artificial sweeteners:\n\n*   **Cure Hydrating Electrolyte Mix** is a plant-based option that explicitly states no added sugar, artificial sweeteners, or sugar alcohols. It uses real ingredients like coconut water powder, and some flavors may include organic stevia extract and monk fruit extract.\n*   **NormaLyte PURE** is specially formulated without artificial sweeteners, flavors, colors, or dyes, making it suitable for sensitive individuals. It aims to taste like plain water while delivering a substantial amount of electrolytes.\n*   **UCAN Hydrate Electrolyte Powder Packets** are naturally sweetened with stevia and contain no artificial ingredients, offering a subtle sweetness with zero sugar and calories.\n*   **Hydrant Unflavored Electrolyte Powder** is an unsweetened option that contains no stevia, monk fruit, sugar, or natural flavors, making it a straightforward choice for those who want only the electrolytes.\n*   **LMNT Zero Sugar Electrolytes** are designed without sugar, artificial ingredients, or fillers, focusing on a paleo- and keto-friendly hydration solution.\n*   **Transparent Labs Hydrate** is highlighted as a sugar-free electrolyte powder that contains essential minerals without adding sugar, artificial sweeteners, or unnecessary fillers.\n*   **KinderLyte Electrolyte Powder** provides effective hydration with more electrolytes, potassium, and immune-boosting zinc, without artificial sweeteners, colors, flavors, or preservatives.\n*   **Ultima Replenisher Electrolyte Drink Mix** is another option that is sweetened with stevia and natural flavors, avoiding artificial flavors or added sugar.\n\nWhen choosing an electrolyte powder, it's beneficial to review the ingredient list to ensure it aligns with your preferences for natural sweeteners or an unflavored product."
+    },
+    {
+      "type": "attribute",
+      "prompt_text": "hydration mix without artificial colors",
+      "present": false,
+      "position": null,
+      "brand_count": 11,
+      "all_brands": [
+        "Cure Hydrating Electrolyte Mix",
+        "Buoy Hydration Drops",
+        "IQMix",
+        "Thorne Daily Electrolytes",
+        "Promix Electrolyte Drink Mix",
+        "Ultima Replenisher",
+        "Nuun Sport",
+        "NormaLyte PURE",
+        "Instant Hydration",
+        "Skratch Labs Hydration Sport Drink Mix"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBSPFou6ce-c8pdNKnSpfv32cUVIS19XYV8jkTQKkEd5nsmwYM6uEFAosQ2dcVPL9koNIelDQAs66nqGUliuk_Is8vh71qiE19GGmWpz8hFO3Q2tdCkEHbmcwP1Ou8B2jlfeAHGQ==",
+          "title": "drinkagame.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMoBUE-zyRCH3mYdWYkzNkCXKB0x0FhNG781hmw7jH_7MOrL5bb2iX2zPvIzFT5m-XyFB5QsIqgvK4ONf0k7Z-BPyNHtL-CtuBuvdHA8EkZOUY_ly_dGdZAZnPd5JvmvDyunffai4m5Nyrx9Kz-4YE1PYqfXO9dxTn_G6oqXlGIXaKy9gFE_aEZ5HwT_wRyUpUk57Pl-LVRJk=",
+          "title": "xendurance.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEh6n69ZYYxZySPd9Dv6PvEyTwT54QEdepYvq9WZdUNZ8PC8IdnkimgTkDKXeD-vbDACMlG2eFk3P2_uqabkkwzb1bWgA2Ilb-3kmx6RVaGg0wftejkRK_AtB85F1e3RdIkP11RCEgj9U3LY4KOAFtq9sXrioATFi-XLH70qnWOpFo9wNGDumyyR21Vjh3QxuIB6-NVJfG0RpfqwFCentUZ6dvAOo3dEttW7JUdfEwmtUc",
+          "title": "ewg.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRsn5AtLHyf1GBpzoBKRExu9IN7PbS5DxkBfRt5iJEda-FFn7HVdbq52WfYfKvb4uHl6ILm5VXI1K6NsxKoQO1Qyk_g7o6KzpvtuEzu51M6EnYDqNuSsz1K3Hah_UFiym9WLAUMMIrh3ozuWzKt7yBS1oYblme979PS_sVJOrvS-8c",
+          "title": "flavorman.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcP4sHbKDX3EspigC0vIPWLlv51MQkWsbvABcW8nNjf6SXr6PwylzXn4jepK6C3Nrz64S3PjJ1_ZhiChG9qT_ITqYpxOtjZVKEy4fOxqgulRCjVDSbpHe3rwWH4SioAZFtxRZGkPKXsNPT5rzZ9It1",
+          "title": "curehydration.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7Jglx1lndegupY1IwP8OH1edHECKqzEaBLZRRd7bWlI_kDmT5ExiIAxC-9QON0kfs8f5Dbq3u5Wo7AXw-cb2oQHGxLs9uPVYafccX_kD6MwVCx5HhmFi0JKdmIgiLuS2ihQnGDvPdEfvp3TK5XvNO0VquXWI53CW9Je9OLMhumwe4h6s6QxLTJKhXR8Y=",
+          "title": "clinicalgate.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZcGLXs0hbW8cqoYjFjXN90N9KYiklAGsO87NmbtH4Edjj03YGunaVfOO0rEi7_nmuk9iLUaa0Q9WC4jeGRo6pIMdxIcp79bEdKrBvFLIMe_TVlV5HCgcmWH77GZ9HvO3tXiE-XHZYvozPO0ZO4PDBhf7hQJNP1aan9vv7NkY8FtOVCtJhd_4l",
+          "title": "medicalnewsbulletin.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmBfe32W8sK0Q1UA5-LNGSTt_qvpK1lWfT8RAUogSHKXPbL22PL-SNeNVxLqYfekzufO_ME4iRNbT8CnDsZWHPIyWW55OkzMuaflAm1xusVOPBSieY2GDiL14J6ERlE8ATe-SuOZlDRD72EibdnFFmJCg9s__r",
+          "title": "normalyte.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5_WaClTS0uBcMjAne6h7uokJY-qPig0ZHIcEug0fok_5Ljn-cuqfNnvLadqZcsiUSgaE21-tPcEnf4_JYgLYp2gcf6MPiTygPmqCo979ZuKt4uwZW6ADYhJ1pil55osvEGe-sRF4O-8hB5cCwaesNMb5gZexVfbOGo2n-yos=",
+          "title": "instanthydration.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh336PCuatzqMlSY6rjPS3Y9KjWk_2c4kDVzM4q2MqC6302mlBcY9Wl7wZjHT8FGwpSFq6w1XfSVvaxpiLzUiRchWtD4O0rlY7q9KP2aiaVOZT9A16T-TyI8aRGTUWD3AiHOKc3JD7q38Ob3vLR8ULpPIuHDUtUIZC",
+          "title": "skratchlabs.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdIX_Hhjj7W2RfrMbH_cPIwntP8vMTBrrdiXWrC89P-syP_hbKH7_Fx0D8H3J2fuBqXTLScgMwX8nev2Q6eaSE6WGB8Zf1ASGhY3jMG9E-LRilKIBjm32ZlRNF-R9KEuAZami6f1ZMgykPZe4QBVlbtgrjcaFQFEWow57R7xaqBHh22bA=",
+          "title": "raisinggenerationnourished.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqla_eOCLdKG1zFDPBB_2NKT1PKpOJtYtgXWX3hQlv71oFrWLjrkFakk0DzOlOVc8Rtmx8ZRR0PvFsucAm6YoUTks-AbiUwZ5L4cAKZe3eKnvIZOEmXldtP-tuhiVLioUbtnEDn5_d4R6ZlrOXNyNsmQvDSEuFXWQ=",
+          "title": "nourishedbynic.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMZP2bHQfr9L3tIj5mEYgcL3FABeerCUNKrsGYORJwk9x3rJ_EW7i--etT8brcJfqSHm4EYPUVuxgkOKFpeGV1DtdrDh-9zSzwmmAcCSj2NcoN4tFnJMcoZTv3c12z7ZC-_J72MqmEwKhLU9yzdEkgc1Owfi_g",
+          "title": "illinoiscancercare.com"
+        }
+      ],
+      "source_titles": [
+        "drinkagame.com",
+        "xendurance.com",
+        "ewg.org",
+        "flavorman.com",
+        "curehydration.com",
+        "clinicalgate.com",
+        "medicalnewsbulletin.com",
+        "normalyte.com",
+        "instanthydration.com",
+        "skratchlabs.com",
+        "raisinggenerationnourished.com",
+        "nourishedbynic.com",
+        "illinoiscancercare.com"
+      ],
+      "raw_response": "Many hydration mixes are available that do not contain artificial colors, catering to consumers seeking more natural ingredient profiles. These products often use fruit and vegetable extracts for coloring instead of synthetic dyes.\n\nSome of the commonly avoided artificial colors in hydration mixes include:\n*   Red 40 (Allura Red AC)\n*   Yellow 5 (Tartrazine)\n*   Yellow 6 (Sunset Yellow FCF)\n*   Blue 1 (Brilliant Blue FCF)\n\nHydration mixes that generally avoid these synthetic additives and focus on natural ingredients include:\n\n*   **Cure Hydrating Electrolyte Mix** is a plant-based option with no added sugar or artificial ingredients, including artificial flavors, sweeteners, colors, or dyes. It uses ingredients like coconut water powder, pink Himalayan salt, and fruit/vegetable powders (e.g., beet powder for color).\n*   **Buoy Hydration Drops** are unflavored and free from artificial flavors, colors, and sweeteners, making them versatile to add to various beverages without altering the taste.\n*   **IQMix** offers electrolyte powders with naturally derived ingredients and sweetness, often including nootropic elements.\n*   **Thorne Daily Electrolytes** combine electrolyte minerals with natural ingredients and a touch of sweetness.\n*   **Promix Electrolyte Drink Mix** emphasizes a simple ingredient list, avoiding artificial colors and sweeteners while focusing on essential minerals.\n*   **Ultima Replenisher** uses fruit and plant extracts for color and flavor, explicitly avoiding artificial dyes.\n*   **Nuun Sport** hydration tablets are a convenient option that uses stevia for sweetness and avoids artificial flavoring and colors, offering a lightly flavored drink.\n*   **NormaLyte PURE** is formulated without artificial sweeteners, flavors, colors, or dyes, designed for sensitive individuals needing electrolyte supplementation.\n*   **Instant Hydration** offers products made with clean, premium electrolytes, zero sugar, and are free from artificial colors, fillers, or \"junk.\" They use natural colors from ingredients like turmeric, carrot, hibiscus, and beet root extracts.\n*   **Skratch Labs Hydration Sport Drink Mix** focuses on replacing electrolytes lost in sweat with a simple ingredient list that includes real fruit for flavor and avoids artificial colors.\n*   **A-GAME** positions itself as a natural hydration option, free of artificial dyes, flavors, and sweeteners, using sea salt electrolytes and honey in its original formula.\n\nMany of these brands utilize natural sources for coloring, such as beet powder, turmeric, carrot extract, and fruit/vegetable juice concentrates. For those preferring to make their own, homemade electrolyte drinks can be prepared using ingredients like coconut water, fruit juices (orange, lemon, lime), sea salt, and natural sweeteners like honey or maple syrup."
+    },
+    {
+      "type": "attribute",
+      "prompt_text": "heavy metal tested electrolyte drink",
+      "present": true,
+      "position": 2,
+      "brand_count": 3,
+      "all_brands": [
+        "SALTT Electrolyte Drink Mix",
+        "LMNT",
+        "Paleovalley Essential Electrolytes"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6Oz_wLvAzMHyF4kAgf7Sfw1ohHM0ve34Qy8fo1WJ6vqvgaZg2ZfrDq9kI_PL4LZbYps5dGoHJHav5LdMFvaerByX8Z54i-nCBwwu3ZWkuqZGEsVL5CdK-PJc69MjcF_ALxBuJ4_wlUEC3hgNK3UPq0Bq6YW7fZPo=",
+          "title": "saltt.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwe_sj5f00Q2llDv5ONTIkBPWbgrhRkdXNoTr10Vp7jwLKHdighde5tRIPxN7rvgqLtWn4rT-GrpqrIqFK8e_om2UVePxDW3Zfk032Y9ku3Nid7G4RiFuVehGb-lZEqlwpKq8IC25KYsIFGnVvKPNNgLgehZ6VllpIEMhCcvZ3BACN0CXD",
+          "title": "ketochow.xyz"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE7aYhHAKa0g8K3WADRCgepn7B9NTkhQdgZrq1ZZmct_xf3KI23z7ViRQCDZLmq7nmFxT_pDeoI_2vZ2mJqEns1wRjJwxpGAsCswYHALFtDBSO5FADxudMvUPPu36j9SPBqJT6Ko0RW7_xZlBXiU10Q5yOKfzH6ZQ=",
+          "title": "drinklmnt.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpI1xPvQd2YmF-1oZZp3VvJFcjGyadwoDHrDotTkg5JkPZdiCa8sbMp6kKwLwP4utruIqYnYqYR4HDkTrYz7H3_zt2inzAZCJfzgFAEGySUiIjH_PlA-J5Bn2nzJ9TBaP6ZCWjfwSC",
+          "title": "drinklmnt.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8yBxmjEOICVNH4OkqyqfauPglEb3INEvPtlBfXY4nHUWGeWFBKyG8xlqIQddtWKJyzHi_pycsnhLmj7rRH7FP_m6MONzN8tRFB1mbCVFCxZWhaaKHftpL4Luv58XttIn4yT8V7dWo6ee_pU1NpkayWVkv29A=",
+          "title": "tamararubin.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ8zaqV-DZNM5n-Q62FZrcLB-1CgrceNY6qoyk-FlOQm_A8SSZArtR2gBcYf9PIxLUFwiFnm0xRklF4yo6j9zjEUfHyG4QGNCZia4v4RMEifC6GM2Mm-mbH8i4W6ltrYvcLOYfF2KAwijDVHqIXL80zKC6DJQdLw==",
+          "title": "gurlgonegreen.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPM39RSO2k6zGKfT3u1ixoL7BwSfiA_dLC_lJVnFrJMuqL045Io6ELu6rQGGkAbnyg0sDbJFV_3QF1j8eyuuTpSVM6YYKi1hWWQvYzGrgQ-wuEFPCP0RfEO3W1FrLOS9Ll_VEXTozxVr8_9tFN_ulIvGJyTFvFP67AZgeLobCWbvnADd7hpd_Jn40vSAQZSGT-cvSTzLc=",
+          "title": "nsfsport.com"
+        }
+      ],
+      "source_titles": [
+        "saltt.com",
+        "ketochow.xyz",
+        "drinklmnt.com",
+        "drinklmnt.com",
+        "tamararubin.com",
+        "gurlgonegreen.com",
+        "nsfsport.com"
+      ],
+      "raw_response": "When seeking heavy metal-tested electrolyte drinks, several brands emphasize their commitment to product safety through rigorous testing.\n\n**SALTT Electrolyte Drink Mix** states that all tested samples of their drink mix powder have passed heavy metal tests and comply with California Proposition 65. They conduct sensitive tests that can detect heavy metals at levels as low as 1 part per billion. While it's nearly impossible to achieve absolutely zero heavy metals, SALTT reported small levels of lead and arsenic in all samples, with detectible cadmium only in their Cocoa Loco flavor, and no detectible mercury. They assure consumers that their products are below the \"Safe Harbor\" No Significant Risk Levels (NSRLs) and Maximum Allowable Dose Levels (MADLs) for California residents.\n\n**LMNT** also highlights its extensive quality and testing process, including third-party testing for heavy metals, bacterial contamination, and mineral content for every lot. They claim to meet the most stringent safety requirements in the USA and provide Certificates of Analysis (COAs) for recent batches of popular flavors. However, it's important to note a contrasting report from November 2024 by Lead Safe Mama, which indicated that LMNT Raw Unflavored Electrolyte Drink Mix tested positive for lead. This report suggests that some products may contain heavy metal levels that the scientific and medical community consider unsafe for consumption, especially by children.\n\n**Paleovalley Essential Electrolytes** is another brand that focuses on transparency and uses unrefined ancient sea salt, stating it is safe from modern pollutants, though specific heavy metal testing results were not detailed in the provided information.\n\nGenerally, when choosing an electrolyte drink, it is advisable to look for brands that explicitly state they conduct third-party testing for contaminants, including heavy metals, and ideally provide access to their Certificates of Analysis. Certifications like NSF Certified for Sport® can also indicate a commitment to product quality and safety, as these programs involve rigorous testing."
+    },
+    {
+      "type": "attribute",
+      "prompt_text": "non-GMO hydration supplement",
+      "present": true,
+      "position": 14,
+      "brand_count": 17,
+      "all_brands": [
+        "Roar Organic",
+        "Transparent Labs Hydrate V3",
+        "Liquid I.V.",
+        "Ultima Replenisher Electrolyte Mix",
+        "Cure Hydration",
+        "GoodOnya Organic Hydration",
+        "Free Air Life Co.",
+        "Skratch Labs Hydration Sport Drink Mix",
+        "Nuun Sport Hydration",
+        "Perelel Cellular Hydration Powder"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVhshqdpprC5ujiLT3ZvmejTyoYWJnFE_WsdMb9IK6p71E-FNK5cj1cgQp9PE3fBYDFOdUjFiH-sbx2VTufgsoKUKBG_GxMmKH7b_L5EFcW1b8l2UhAuG7lRqt54PUaA8bDRG0Mwau94sTizfKlVYjFEXCPDYfu2zN_cnEyUrCF8MtxhQtHbjcCpnHjyh5Hyge0fiHDuzXr1uFitLZbmb32pGXdjaZyaDo",
+          "title": "kroger.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRlV0f37vNQpyRLpfOH2FR8lKd5Gxs3R_i3yEUkCQ3PRQDDZKjoHWYxj7tJqiogGvJbF36vTarVx-W4MWHw52qUhAIMlxZ-94lltLrEFQhZEST4TRf9ToEeCV-ZYEC0U6NqJXhimY3mqdEc4GoQ6zmKbZeXQUNeGko7PssAqE=",
+          "title": "garagegymreviews.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE36zJQ9ghLYTel-asWxeRaPMPhMQWPySKoeYsbfHB3qDHRBoeROQgmHxLkDv16Wp_KLPXrIQihN7BfQP68I3MAKJJeVE0ZJS71lc-rpWT9-tfvycgq35gaEZTAcPv2pt6gIsqD5ue4VG0YpG3UdHLHwcydymkvUTsA9j-h9NcF3MccDzJgvyEpGhuc-kKOfTnLXZr_lKfYEPYePSd2zjSnpvXULbJzs-ERXjjEVXus",
+          "title": "target.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyKp4Gaujiuv3bx3EDo2BMr4B1KSq8gnQWeiA5Aj7UwoEWQZZxGynofh9C_Oi2O3BEsowFbPsTssK_2TJBLYIKocPuXHjw0_WgWQrbTGygXuqrizXUB6tPZcBxY9jkwyrxFTNVTT9t3kVPPs6S0YOHI7IgyDpD4g==",
+          "title": "vitacost.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPrcj7bSIprmBSEsYhgyH3vqmWrjmtwbqN34lDO9svGWE61LgKZ2TnqvtTrurPgsLPtmolV3eyvkfo3EJkiif3hUecs931EHSqNU6t3RhcPClf0m-Dp_rJUEloRPUgpEYFh_vZ69i2aNjdk8YEBMO7bTX59f73WsSoT8kQ",
+          "title": "thegoodtrade.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF1FNoMfhP014un_yfAT874O6394dlGcOE6vFfaRN7V8-_ewyb9ZuUsLCGOrYeab7_5ohxMcMKfFCgGk9SKvoEc0r-pmTN9wlIryQuufeWXaZI9YzgsXaYlTMX69vhLJ3uzMN12TKFudr4gK_iaAO35Dj87EG7d5giZRv4ig==",
+          "title": "treelinereview.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYbT6PsiNfPqJ55nNjwUnunV7VWsDrDFi2M10LTlZ_HENn09parygUY-bJRpC1RsPxSLX4epS6Vd6JZp8XJn1olLWDQL4aodxbZ9XP8LJyoq7Kwjl4yhvr4BP9jeV-XQRUN5DqTBzPqEI-9fxHFyx8g7gPJMlvUw==",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUqfL9PNkS_H3gSa_JEUb_ETvJSkp6LGI2aBTTFXS_GjIijuZSSnwBwmbK0-wfZnb0qx31zBAcu16XLQ5QpfvuLYIdaFdhr6kieh4a2b4hCHZdLh-1XIcLu1Vv1ITxhrB0llEsrYNI0bc=",
+          "title": "prettyorganicgirl.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfoA-99R3u-w-1FZ_W3WvfZZzeI8dSwUQAsjXI6Tb9rFlKqFyYfaZ7FbQiMoXQkoAOyhEc4Gqh-2cZkZBjEgEKbf2AIr4K567yw28b2LrtfjYhH1fpojLpDjj9J4J73CWbwMhXOsvhAPPWtuv9qfmX",
+          "title": "curehydration.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyqPG50jxxes3bcLs62EAiHrJTuFXUTpFvnAEbjTb9NspKtCmI7OJTal7j5WSkD3Mvt8f2HyR4bLIfl1b8pxDKY5gfDdUnch-uF-1VWsn7pLaEBjtEt4o=",
+          "title": "goodonyaorganic.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvIozldMWSMIUXMsIaMJ-eslv2SmnigjKiY3gdAH-u4amRTgUUIdYSbl6l6Ftao-Hb8Ui08vS8p6R3YhWMYAFFThqNHceKLFrrHtcHRmmiLC07TVgyO5DL_Yq1fX73PTwjGcwfTD-4XAxzLg0H73pfoVGTYPQVas_jDsahmMY=",
+          "title": "freeairlifeco.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsGoayBHIFkwKVoHtXGe1NnBOwEI1oNtP9CMW770fs-xE7Y1HGVFy8uTSHBCB0Y8_YYzuRjl5TPU-CkwvsDxioUvt3PUzzs9NI9n_6Mi46MOeuxypQSDT6nsCDolqpDQ2qZSDkWBJ9po_QscFt_70CyqDIF0xa1H97ulhgJAkR0g==",
+          "title": "ora.organic"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeoB62iqsI9AKwZkBt2Amt7g5OlZaEU1mCTSCuJw-TQPOiQYYfsx6Us0g9ELtu39fjmjUAQNSdr8_6lJSEEkxMNQzeBZLSfNnhHCkJ_fQuBrYO5z2o_hz69Cul7AS_Iuw7H4CGon00LOhdHBDxoyUQpO02iH8gGdJaHwP_3Gk=",
+          "title": "mypossible.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEsHkXLFOHXayDF1Qx95aDS5Bbn2vh-ysCh-Kt-Ur_qgQYoAmPR_CGnaIYcjztvuTWS3W75xAIV1qzUNx_fNRnELOzCLSPkQI28nXHHF-ZyDln-kVOWUPWOmVXIWCPiGSRzYfyLQfMjJnxULQreGCWd-Q6XzwnauHy",
+          "title": "berriorganics.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe47r88CAOImcBpmQUURbN4JZ88gujFax2oN0SoEzBXEsZH537Vm7YGmUY0wR5PSRclkkmNvcL753gViZ4SiKoV-4l0ToL2kktIjGSZTqXoHeEQJsm6mUc2s_cV2a-viyhTtks_sBOgOKC",
+          "title": "redmond.life"
+        }
+      ],
+      "source_titles": [
+        "kroger.com",
+        "garagegymreviews.com",
+        "target.com",
+        "vitacost.com",
+        "thegoodtrade.com",
+        "treelinereview.com",
+        "healthline.com",
+        "prettyorganicgirl.com",
+        "curehydration.com",
+        "goodonyaorganic.com",
+        "freeairlifeco.com",
+        "ora.organic",
+        "mypossible.com",
+        "berriorganics.com",
+        "redmond.life"
+      ],
+      "raw_response": "When seeking a non-GMO hydration supplement, consumers have a variety of options available, ranging from electrolyte powders to ready-to-drink beverages. These products often emphasize natural ingredients, absence of artificial additives, and certifications to assure their non-genetically modified status.\n\nSeveral brands offer non-GMO hydration solutions:\n\n*   **Roar Organic** provides complete hydration organic flavored electrolyte drinks, with varieties such as Strawberry Lemonade and Mango Clementine. These drinks contain organic coconut water from concentrate.\n*   **Transparent Labs Hydrate V3** is a non-GMO, gluten-free electrolyte powder that contains no artificial colors or sweeteners and uses sodium from Himalayan rock salt.\n*   **Liquid I.V.** offers a sugar-free hydration multiplier that is non-GMO, vegan-friendly, and free of artificial sweeteners, utilizing allulose as a natural sweetener.\n*   **Ultima Replenisher Electrolyte Mix** is a zero-calorie, sugar-free electrolyte option available in various flavors. It is vegan, non-GMO, and caffeine-free.\n*   **Cure Hydration** offers drink mixes that are Non-GMO Project Verified, paleo-friendly, kosher, and made without added sugar or artificial ingredients. They use organic coconut water and pink Himalayan salt.\n*   **GoodOnya Organic Hydration** provides certified organic electrolyte drink mixes, emphasizing simple, real fruit ingredients.\n*   **Free Air Life Co.** offers Organic Hydration stick packs, which are certified organic and made with six natural ingredients, providing magnesium and low sodium.\n*   **Skratch Labs Hydration Sport Drink Mix** is Non-GMO Project verified.\n*   **Nuun Sport Hydration** tablets are Non-GMO Project verified, as well as Informed Choice certified, gluten-free, and vegan.\n*   **Perelel Cellular Hydration Powder** is a doctor-backed, sugar-free drink mix combining electrolytes, collagen, and hyaluronic acid, designed to be safe for pregnancy and breastfeeding, and is non-GMO.\n*   **Hiya Kids Daily Hydration** is a gentle, kid-friendly option that is non-GMO, vegan, gluten- and dairy-free, and USDA organic.\n*   **Key Nutrients Electrolyte Recovery Plus** is a non-GMO, sugar-free, keto-friendly, and vegan electrolyte powder.\n*   **Hi Lyte Electrolyte Drops** are flavorless, sugar-free, carb-free, calorie-free, non-GMO, and gluten-free liquid drops.\n*   **LMNT Electrolyte Drink Mix** offers an unflavored raw version that is non-GMO and free of artificial additives or sugars.\n*   **Ora Organic Thirst Aid** is an advanced electrolyte drink mix formulated with clinically studied electrolytes and organic coconut sugar, with natural and clean ingredients.\n*   **POSSIBLE Whole Food Electrolyte** is an organic, vegan, gluten-free, and non-GMO powder made with plant-based electrolytes from ingredients like coconut water, spinach, and fruit powders.\n*   **Berri Fit** provides USDA Certified Organic fitness drinks that include electrolytes and energy from herbs and coconut water.\n\nMany of these non-GMO hydration supplements are also often characterized by being:\n*   **Sugar-free or low in sugar**\n*   **Free from artificial sweeteners, flavors, and colors**\n*   **Vegan or plant-based**\n*   **Gluten-free**\n*   **Keto-friendly**\n*   **Third-party tested** for quality and safety."
+    },
+    {
+      "type": "use_case",
+      "prompt_text": "hydration powder for athletes",
+      "present": false,
+      "position": null,
+      "brand_count": 0,
+      "all_brands": [],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIXuS1bxxHIoTfhqp6HPiu39ze4ZULer3WkTFHbgH4kOGF-dFMF4-VltxbKTDrnsPaPH6GKi2_rhsF-kd37kNRz9OJm5G4anhITmiHdYzBM3d9iaL811iMzZOCCuZRPPYQ9cyD6qjFqorKQKNeayfBCb0d2HcSW8kQ61mQ9JYfYVAHgv9_zLX-Ix66iV1F4Lg=",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL1CT62mFbv-AgUrn4LEuqbyFDsuu40b4tqCP2qoRWqHNEoNB-nrFjzN-4PJvTA1v5iQiBljkG5wQ70tZL9yYADjXh6C-hAXnIzhqrcYQHVhSbdAxmzMhPKji1PWJhr-JgljGdr6NXcKcSQt3wAkfUU7XTkW1CKqJAE-aWBfVBcmTM",
+          "title": "vitaquest.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXovKCAG3OQN8W9vOpB4ejaKkRzFbD84QdgvvvcHCjzWWzLkRutRQ1f7JuaBSrFKlq_Q0oilJ3vEIdVkoI9eDzDJyY-RVDKAQLDu6xV7Cq5m6G55Lyf72OjDMLfsqAS3R54aPm8vZqkxGG3Ep2OE91a-u69unMNv8w_qa9kV6HzrIk",
+          "title": "instanthydration.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFDzyU0DyE8GF_d8zoWb_4mYYnzi6wxCFqqNbA4jnsawXUJqbDXL-g9gPzf6YHNQWmZU66gipMunvCrbDmO4hVGv7NgnDcm2PVIKANSdwNVzLJpYcUHEU4ZAGYeC4UmhV8UtegOxj_UDbVO3---A88QpALI9fu33JGCQlUmYdFwV4L--GAZORZCzPcQjxzzofZ2oiziwIS_hMejBJlauoWju6lINzbhVzwbLrzzAIE6VSoV_D45A==",
+          "title": "texashealth.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaiUefRyyz1hU4Itz9tLhBy-VhVGGJJYhHnqauIa4s-ObAjCTkui0Ic5FniLu2SwWPTlEhekxM-axY3mdyhbYtUQX2i554btzVm19iDReEeQwxW9SG521qwrbVy6SQ_iWBJK6Xsk_YKouEfOgASphyDSzklOyH8IvbvjiZrRAGnWdU7W3boDTAIjWszkKmNLHrV0GqXslt9PUo2QCfnqio",
+          "title": "uhhospitals.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsA2Gk8npNBtXUULWzv7BlwC1a1ltif3tDcu7ISs3ixo7jBb_EJ73AfG2-iL3boq_raaHR0s41HlZq3-oOU5ooQCw-PTUhnEGUrtU0sFzjbGNB7qsd5Mpfx_aXHmmVI8h4aAGy-hz1iGy_Vwi_5F1eC2P_BjvrgI3KLwzhJI0b7oe9zLOwVj6V9LHZNQ==",
+          "title": "hopkinsmedicine.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhdx7Ws8V89usSNfAVp9ClgfN0HCJestMD9Cusm-oOClTrk-uSVfbSQMcR9_iLx_aYico3h-gv7nBsbb5-n_5SYWV3ei-nLoz3B6EtjGNlAz0gaxR60g48QRVytuZTr_FZ4UNOgnUTxkqjaymEuDaGCfUNJWEX",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNok_yAOnewk8A_s2Z3_HMih8_jWKjWAiU4UoGk3xBG43ENIM8guSn9Km3UpsLtF1O-CRVcTfUzb-vhdn-S6B6DFWRe_afqnB-CBZXM-gqKS83N94W5Z2sYCedK8EUClFytIwkwFNZho2oTNJ_mA==",
+          "title": "edgeelectrolytes.com.au"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-HkhjFI5DGivQWMoGo-hTkv_2bhBdk7vaZKsEHmFBHAZngszKp_FKlxzC-v-uzJ7HueIxtxY87MdUPHzWBrmxIOCDAXIjtp0vg-unBgUTkLAPZG4up4omOtNV4l9EtBk1VZcBjm8Y-zp3mYZxqHa_J5Te_36egPfVgj9bnyjbltduDjEMSQ==",
+          "title": "livemomentous.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXHwxq1AlMWh7pu2VLtaSD0XiytbFZRgcfpJKN0WuodoTVhc6WBPtQdS6HNnsaGAgEVoA3y4laLodzPhYvWRpuHijfEoQSVWPVdRKyFEK6oQP-QY4iWqeHkmFyMFNAS_9jEFUkiF0V72ER0eJYoAdQYNG7jZWj5AKE2H10awOCRzjKEe0kaToGvAEtsJIbHKmqpZbWbwH6ZnO0XsW61ptBlpPJnkIBnbbJJogarYhL4m8=",
+          "title": "blkgrn.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJOEaOSYIhQNnyWgHrchpGjUQZwi7FXsgR8zNl3P2WYJotLo1TxKo2it2Q0I3DVWL-6Faie_RC6J7skhynIOJXvgQhnl5T3Iuv0Wq5I_WnrozivtMy6DqcyzYspuT-xLIdAZRaalhdN6weSZBqEdpzQfrFq5gthE0=",
+          "title": "skratchlabs.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPDth9zoFxz43eQ8QcOPOVPhbU042lI78eWcEAjXGn-OouolHwwu8ZjfUdFSqrwavI3hSg1nm5Z0B1MM7b4PlSL7V41uEJ4UKx4iieL681jj9pgfm847S7sFw=",
+          "title": "gatorade.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjon2LduRYKDqiRPRqeOyJHITfILZfRxHcZCqp3Jx92Wx9PhPbbmzmWfVxnWCSUWk-8bTMQ_0-meY8tq9Oyg1xwIe_u-JmQcQjJB_fzRGokRp2nkd19JIslgljDBgEda54cenaCC64ge_Rl4nfrviJUNGGRJhr1v8tsw==",
+          "title": "lytes.com.au"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuY86QioacfXHuHCU2g5zEI_FcI65dr0XErkf6em1oMCb_-qi1vNMssP99scMgVdm0S_xD-f01Rmnlgjx6SR-mJxTXer7rTqbKGJ5D3h-bqKofSGu68mSHJeNmkIG4M8Ag8LgJj3vq4lgGkzRZEX8_CEk5q2MNtZrASZ1SPFoomJYyyp-KPZACNbWy0pplCg==",
+          "title": "discountvitaminsexpress.com.au"
+        }
+      ],
+      "source_titles": [
+        "forbes.com",
+        "vitaquest.com",
+        "instanthydration.com",
+        "texashealth.org",
+        "uhhospitals.org",
+        "hopkinsmedicine.org",
+        "healthline.com",
+        "edgeelectrolytes.com.au",
+        "livemomentous.com",
+        "blkgrn.com",
+        "skratchlabs.com",
+        "gatorade.com",
+        "lytes.com.au",
+        "discountvitaminsexpress.com.au"
+      ],
+      "raw_response": "Hydration powders for athletes are supplements designed to replenish fluids, electrolytes, and often energy lost during intense physical activity or prolonged sweating. They are crucial for maintaining optimal athletic performance, preventing dehydration, and aiding in recovery.\n\n### Why Athletes Need Hydration Powders\n\nWhen athletes sweat, they lose not only water but also essential electrolytes like sodium, potassium, magnesium, and calcium. Simply drinking plain water might not be enough to restore this balance, especially during strenuous or extended exercise, and can even dilute the remaining electrolytes in the body. Hydration powders help address this by:\n\n*   **Maintaining Fluid Balance:** Electrolytes, particularly sodium, play a vital role in regulating the body's water levels, both inside and outside cells.\n*   **Preventing Muscle Cramps and Fatigue:** Sodium and potassium are essential for proper muscle function and nerve impulses. Replenishing them helps prevent muscle cramps and delays the onset of fatigue.\n*   **Enhancing Performance and Endurance:** Proper hydration and electrolyte balance are directly linked to endurance and stamina. Even mild dehydration can significantly impair athletic performance, cognitive function, and mood.\n*   **Aiding in Recovery:** Electrolyte replenishment supports overall bodily function, which is important for post-exercise recovery.\n\n### Key Ingredients\n\nThe most common and important ingredients found in hydration powders for athletes include:\n\n*   **Electrolytes:**\n    *   **Sodium:** The primary electrolyte lost in sweat, crucial for fluid retention and preventing dehydration.\n    *   **Potassium:** Works with sodium to maintain fluid balance and supports muscle contractions and nerve function.\n    *   **Magnesium:** Aids in muscle recovery, energy production, and overall muscle function.\n    *   **Calcium:** Supports muscle and nerve function.\n    *   **Chloride:** Often found alongside sodium, it's also lost in sweat.\n*   **Carbohydrates/Sugar:** Many athlete-focused hydration powders include simple sugars (like glucose and fructose) to provide a quick energy source, fuel muscles, and enhance electrolyte absorption during prolonged activity. The American College of Sports Medicine recommends electrolyte drinks with carbohydrates for exercise lasting over 60 minutes.\n*   **Other Beneficial Ingredients:** Some formulations may include B vitamins for energy metabolism, caffeine for an performance boost, or natural ingredients like coconut water powder for its electrolyte content and antioxidants.\n\n### Types and Considerations\n\nHydration powders come in various formulations to suit different athletic needs:\n\n*   **Isotonic:** These have a concentration similar to blood, allowing for rapid absorption of both fluids and carbohydrates, making them suitable for endurance athletes during long events.\n*   **Hypotonic:** These have a lower concentration than blood, leading to faster fluid absorption but providing fewer carbohydrates. They are often preferred for shorter workouts or for athletes looking to limit sugar intake.\n*   **Sugar-Free Options:** Available for those who need electrolyte replenishment without added calories or sugar, though these are less ideal for high-intensity or endurance activities where carbohydrate fuel is beneficial.\n\nWhen choosing a hydration powder, athletes should consider the intensity and duration of their activity, their individual sweat rate, and dietary preferences. Products with third-party certifications (like Informed Sport or NSF Certified for Sport) are often recommended for competitive athletes to ensure product safety and label accuracy.\n\n### Popular Brands and Examples\n\nSeveral brands offer hydration powders tailored for athletes, often featuring different electrolyte ratios and additional ingredients:\n\n*   **Skratch Labs Hydration Sport Drink Mix:** Praised for delivering both electrolytes and sugar for sustained energy, and generally well-tolerated by athletes.\n*   **Gatorade:** Offers a range of powders, including Gatorlyte for rapid replenishment and Endurance Formula for prolonged activities.\n*   **Transparent Labs Hydrate:** Known for its clean ingredients and a good balance of essential minerals without added sugar or artificial sweeteners.\n*   **Nuun Vitamins Electrolyte Tablets:** A convenient tablet format.\n*   **Liquid I.V. Hydration Multiplier:** Often cited for its taste.\n*   **Ultima Replenisher Electrolyte Drink Mix:** A sugar-free option for daily hydration rather than intense exercise.\n*   **Edge Electrolytes Athlete Hydration Powder:** Features ocean-sourced minerals, sea salt, and potassium chloride, with no sugar or artificial additives.\n*   **Momentous Fuel:** Provides sodium, potassium, and carbohydrates.\n*   **Precision Fuel & Hydration's Carb & Electrolyte Drink Mix:** Designed for high-intensity workouts, offering carbohydrates and sodium.\n*   **Tailwind Nutrition Endurance Fuel:** A popular choice for ultra-runners and triathletes, providing both hydration and fuel.\n*   **LMNT:** Known for a high sodium content, suitable for prolonged exercise in high heat."
+    },
+    {
+      "type": "use_case",
+      "prompt_text": "electrolyte drink for daily wellness",
+      "present": false,
+      "position": null,
+      "brand_count": 0,
+      "all_brands": [],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe7oygxMCXzojc35zWhLW_RzlXmtt1l99JC8hnCg9_ieim7LazhMajOSU1vcOJwtTPM2A9PxGMcjCAKUWdHzkYealHCKbNxCOagAYkljsMrMX5YY-ZxH9kORPeOMQo9R-Kho_b5OGyMxV_37ftEmfS5iy4",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzouEXtxiByPDZ1lctCooh5b5r3dTHRb30U1I7D0mgdK1IUMf_cAZpzX_h6E-xKv32pNucJ2MwP5IU6H0vsaSkizKe5rOWnUnVGD8R43do3i_q9TDzizle6ScoMR2i4Hc-yhNK22L41GMxW1Wx7qXnHRA=",
+          "title": "zoe.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKdBERgYlHb-T-douUersRjeFXTPrTe41vv_Ic9LHa5hwvrVdfApcJL75WX_l0fv6-qvRRie4RAFJWkUz9VGslR7mmQVzgZ-wiTqGnurtHDQ725MAIYcbzRSZxd1Df56-7-i6V9-MhU0lTkreZShBoJbs=",
+          "title": "medlineplus.gov"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwhYo8Xg8bjymNlQnu2BrRRMJiK4ecme7fM0pafYAFvIW-VPvPn_YkRpKHHcX8kw6KwumnotAqGimIVeA2ZNwp8CjcrW2pL_LoVa8mr9Vw7PP2XAa1Sp7gNm8HFPznMEwULfVSpqNrni7fZ-MsgabREBH12nIpnEhCyNyGK-VTcA_jXMx43GcASfrNgpCbCCxxvJtJTpgW0iQeyFbBGQ==",
+          "title": "berriorganics.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiqYZJuqLVI7b79npcaimCtoqRXc_b9JfZY0sCectmnbu4CfsDl4vCIRD1_qSjETd2gDVJYAQgLaYzP_8biew4uTrmcRHqsqR5G5wefPN3SLS2vK1kjqykEIikiLQ1nhXm-4S0up80xtvXWPHXn39RMd7wWznY",
+          "title": "labcorp.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5QE6TesyngVhtFd_lpI06PnbTH0XS9aJOZQRAH3VvzZ9v40KeAvcWqggZzFde7cULLMdiuaIitgbosAfGFFI4JrKg5vQkjQxuqLzKrvYtYlJOKQE89EFqTb776rMIS5o5bOcjE-fKw5-Mz9T6WlAwPb__ALMPwPA=",
+          "title": "uhc.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFnbQKXgaYynANyBkO1yIrmO88oJ8R1F0o9ReF8pvKYM6voXDBCAVsR5KNr7LtCLP0rzOrxOSUZcOs-ctMEtpSe_tuw_iIapucCQtogmKuJxdbCvyURsEL9jhS3y8ZsOwiYx683iB6YSss-bJuShoeE0yF64M8meeTPcYaFl5X0vc-ucQY1FCkupvsFsODUS3zDykwqa0OVKxkrXkSEB5nbzjILV2d4cY8taQz8DBR-ZRDWa8=",
+          "title": "totalbodyworkspersonaltraining.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdZB_FmEVw409aDz8d2uZAb0RsheRfT4yLxyzNDLzXOKBXCl8uiY2vHtuDGzR-Lv8OxDKUc5tNtJNScnxF2hB0P1qn4htce3NE7B-ZBHHc5iBCBZtsoVIqA22VtKtdRxkHJxQ6g777H1K8zrMe3h3Ifffo_9s15Fvb0UmGON3fflLh6CjheuEl5cwlhk3AILI_S-Z2SXf4vQVXy63IFRHTK0bcBYCCwU0=",
+          "title": "bonitaspringschiropractors.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQLaVmDPNB7c0-KbmA0UoTFcDpRZFcwnmdQ6RGu1aEOExzHoNd5MYgmL1tlYTsLLKq7yt20lWZWs4wFtswTwWRFW_3jnJQ1Uac9rdf5EOblp5rPTIsJH_XYlUhC15DsAhx-J04Dgfj7g7dFEzJ6nR94B1nlgOcovClFxo=",
+          "title": "moonjuice.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVd9ElnyxFGEVwWlnBYw3gHf107iFpnprCugmP7lAWWOBW_8jF5tQ2GGByheDqk8U4Kp7I_bnBJITLeh0T_3BPMldzQkmWYOfme45ZqmfVUVTb5oYveCZ9QlF2NNJrc3PLvIaWeaCDm8Yt9Ufq70aKC_M6N4ih8OzWyvk4xdcNzb6R34TajTiVw7GfoIi6DgBWR1ULMRp7GH3yLjvQmA==",
+          "title": "prevention.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI_IQAABRBMLCeYWv6eP0qnekg3Vqpjs4ukvXYi0GTIiqdSPChiIpmOtnhIKvEbyX6ZdZ0l072bgfkWEg41XDbQejivOCQd5YKudoQfRYW3TaBeQMVExxQJLpMVlx4MwNca8cmk0b78M56ylTLLElLomKXha-vx-HNGyA=",
+          "title": "lyteline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeigr0qIWjRG2_A4jiqw3lhkjNrtgRuBbQk9Cx4TzslyaViHYqE-l6JrtbPG0ZpME2533oCE6f9ea1bX-OZe1Lj7czZzYbH-Xs1dzUICcbzx5yvotscsSzJylmDeqIcvpjP0hY4tvP14yYlB7Ri2ciNUMoU5ph1DKQDvzQ",
+          "title": "usecadence.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0yHYtaIZp8PsIXzsEmlp4Zx2fY05FpTUgkgPcdKHzSxPuYAM4E_OlvRTj-lgeO96p5ir3FLgxTSxPMsciqiUWCTcZBdH1QqCPtD_0J5abBqz0N_XsD91B834tPh4sKpHURsk3rUYVDyFo8RKyqaCOkqlmUj3XAv4nlcnvKSc-NDEYV7pJLw==",
+          "title": "parkview.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnwImxuCCQERIFmPB8jFSLFHYr_BSSJ5YiXvKwqLr64JgvWGvXBMOErOkBM0SeHtNoXFpfhetRI86CGmhHx3Jai1s96PV10eJZfNc4IdqdswvApSSRW-cKiHCT9WoVWC1fwRKDyXUAIKaBVcF1lqd4tbQoeoGlEHlcYjFVxK2ytd7JWj0=",
+          "title": "justaddbuoy.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1LSEDs1_bLeqcPE-1s-C6si4UqwJ15kxE3Sxe0fhk49H9HtsrTtCrO2wBqv_K2tZouGHrpG3lOzYQ4ZxVKpf1wtKCC1cOuvc71uZeMgFLVRWrxhOVClEABa1GhNWurRy4eAdDO9q6e3CJwo_TuCPX0qXrLh1_Rva01q46aLJdi-4RA-3vDHmd7EW4Z-KQQOQ=",
+          "title": "mdanderson.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLqa2cUr8Qz9luPd4s8_wOfGyd1X5tfwpxglwMFw7RtbZEP2YspHHtnH6hmGkAWdAb4MgxiNkTsaVWaPgesWw0uUz5QHvFgRjdoa7XxGjaVlvksEeS0f6xKou2DlLzJOXlMZA5Y7CU9cF3bOMAdB5dWNQ3c_9nACYnbbLD5Fy3RXv4-sukMNR2HZO8x2pfCEhKQt_t0Xh45jToPCoF-1gPUQG5shK_G3KCS6n_tnKy",
+          "title": "avancecare.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7NdJ4PMBsf7Imo2TVSZHtLaNwqwK7L9UZSDZV8qgsH5-8ZakbNoOSPcVfdDDIsKtKS04E6VWwpyKC4i7euU8oFsPvG9AmaEiiIGsjhN8TNqoFrjwmKXKzg0B2e4nKYVzIi4yEkddm_sm8Sb3wpKdQfO00W4akD7HZFh3B3EWrjw4HGQEK",
+          "title": "goodrx.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi_hKV4skLL6EXzlpCA5EcbARAAGsfn1h--A5PtmNbCnIBEy687FrFEFUKz-il6eqZasRIRhO_guU2TiEqHUpJh12L0Od19bj8TFQYZenLc0Gnh3-wAVFogNipEEhqfA84EBRcoxjtUtnwH83o0MS7h1h4VtAz2_4yi8XsUUL9A0_Q",
+          "title": "prevention.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGARt-hLiZeR7ruI7W4jhweUELWiHlo0p4KB6h376o2B-Z-ZhCJHhq7WNByuKRpGYBNRnlHsBvS3A2gpEo5N5jDITQSljhNYbr55ZyBDkV0HbBCND2mjy3lzOQwD6bNdJBFF7_8ZHlMWjIWRy5k8BfiN8cfzVzuxWZJQginbJlKr4A60VqV",
+          "title": "thepaleodiet.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSxOqHoYFjtGFh-bHSmmV7wA9xke5kLPmOE-IRmjUwcpTiAi8G4xyXpfpk9vMYU1ceF-wM1C_i8mQkjXWDK-lM4YsCmMfAAPV2lJG7SQtZIxWvNqCFZRJUfEyJdHSmz1FPJamMKDctlcooytbHeqCuTEE8bgbXQjUq6XYniEA=",
+          "title": "moonjuice.com"
+        }
+      ],
+      "source_titles": [
+        "healthline.com",
+        "zoe.com",
+        "medlineplus.gov",
+        "berriorganics.com",
+        "labcorp.com",
+        "uhc.com",
+        "totalbodyworkspersonaltraining.com",
+        "bonitaspringschiropractors.com",
+        "moonjuice.com",
+        "prevention.com",
+        "lyteline.com",
+        "usecadence.com",
+        "parkview.com",
+        "justaddbuoy.com",
+        "mdanderson.org",
+        "avancecare.com",
+        "goodrx.com",
+        "prevention.com",
+        "thepaleodiet.com",
+        "moonjuice.com"
+      ],
+      "raw_response": "Electrolyte drinks can play a supportive role in daily wellness by helping to maintain proper hydration and essential bodily functions. While many individuals obtain sufficient electrolytes from a balanced diet and regular water intake, certain situations may warrant incorporating an electrolyte drink into your routine.\n\n### What Are Electrolytes and Why Are They Important?\nElectrolytes are minerals that carry an electric charge when dissolved in bodily fluids like blood, urine, and sweat. They are crucial for numerous vital functions, including:\n*   **Fluid Balance** Electrolytes help regulate the amount of water inside and outside your cells, preventing dehydration or overhydration.\n*   **Nerve Signaling** They facilitate the transmission of nerve signals throughout the brain and body.\n*   **Muscle Function** Electrolytes are essential for muscle contractions and relaxation, including the heart's rhythm.\n*   **pH Balance** They help maintain the body's acid-base (pH) levels.\n*   **Energy Production** Some electrolytes, like magnesium, are involved in cellular energy production.\n\nKey electrolytes include sodium, potassium, magnesium, calcium, chloride, phosphate, and bicarbonate, each with specific roles in maintaining overall health. For example, sodium and potassium work together to balance cellular fluid, while magnesium aids in energy production and stress reduction.\n\n### Benefits for Daily Wellness\nMaintaining proper electrolyte balance can contribute to several aspects of daily wellness:\n*   **Enhanced Hydration** Electrolytes help cells absorb water more efficiently, especially after fluid loss.\n*   **Improved Energy and Focus** Balanced sodium and potassium support efficient brain cell function, which can reduce fatigue and improve mental clarity.\n*   **Better Muscle Function and Recovery** Replenishing lost minerals helps muscles perform optimally and aids in recovery after physical activity.\n*   **Heart Health** Key minerals regulate heartbeat and muscle performance.\n*   **Stress Regulation** Magnesium helps maintain proper energy production at the cellular level and can contribute to stress regulation.\n*   **Heat Protection** Electrolytes are vital for the body's response to heat and dehydration.\n\n### When to Consider an Electrolyte Drink for Daily Wellness\nWhile a balanced diet typically provides sufficient electrolytes for most people, certain situations can increase electrolyte loss and make an electrolyte drink beneficial:\n*   **First Thing in the Morning** After hours without fluids during sleep, a morning electrolyte drink can help restore balance and improve focus.\n*   **During Busy Days** If you find yourself forgetting to drink water regularly, a pre-mixed electrolyte drink can ensure steady hydration.\n*   **During and After Exercise** Intense or prolonged exercise (over 60 minutes) or exercising in hot conditions leads to significant sweat and electrolyte loss, making replenishment important.\n*   **In Hot Weather** Increased sweating due to high temperatures can deplete electrolytes.\n*   **During Illness** Vomiting or diarrhea can cause rapid fluid and electrolyte loss, necessitating replenishment.\n*   **During Travel** Electrolyte drinks can help with rehydration, particularly when traveling.\n\n### What to Look for in an Electrolyte Drink\nWhen choosing an electrolyte drink for daily wellness, consider the following:\n*   **Low in Added Sugars** Many traditional sports drinks contain high amounts of added sugar, which might not be necessary for daily wellness. Look for options with less than 5 grams of added sugar per serving.\n*   **Natural Ingredients** Opt for drinks with natural sugars and flavors, and avoid artificial colors, sweeteners, and additives.\n*   **Key Electrolytes** Ensure the drink contains essential electrolytes like sodium, potassium, and magnesium. Recommended amounts often include around 200mg of sodium and 45-250mg of potassium per 16-ounce serving.\n*   **Variety of Sources** There are various forms of electrolyte replenishment, including powders, drops, tablets, and ready-to-drink beverages.\n\n### Natural Sources of Electrolytes\nMany natural beverages and foods are rich in electrolytes and can be incorporated into your daily routine:\n*   **Coconut Water** Naturally low in sugar, it provides sodium, potassium, calcium, and magnesium.\n*   **Cow's Milk** A good source of calcium, sodium, and potassium, along with carbohydrates and protein. Unflavored milk is recommended to limit added sugars.\n*   **100% Fruit Juices** Watermelon, orange, and tart cherry juices offer potassium, magnesium, and phosphorus. However, they may be low in sodium.\n*   **Smoothies** Blending fruits and vegetables like leafy greens, lemons, and celery can provide potassium, sodium, calcium, and magnesium.\n*   **Bone Broth** Contains calcium and magnesium.\n*   **Electrolyte-infused Waters** These can be a low-calorie way to replenish electrolytes.\n*   **Lemon or Lime Water** Citrus juices are natural sources of potassium, calcium, and magnesium.\n\nFor most people, a balanced diet and adequate water intake are sufficient to maintain electrolyte levels. However, incorporating healthy electrolyte drinks, especially those with natural ingredients and minimal added sugars, can be beneficial during periods of increased fluid loss or to support overall daily vitality. Always check nutrition labels to ensure the product aligns with your wellness goals."
+    },
+    {
+      "type": "use_case",
+      "prompt_text": "rehydration powder for travel sickness",
+      "present": false,
+      "position": null,
+      "brand_count": 2,
+      "all_brands": [
+        "Pedialyte",
+        "RecoverORS"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcFx9xALlJZCAejMjIZJh1HIeV1HrxgpsySmijUhPK691PaU6R9Ud9k-l0lS3RTwDwp7SFKdjtn39EgGCvubkZhKm4B1pgOzr1FQwojTvIMvQ-x_B0vBVHRB1Z5-ncH9F3e6ZuDXMXa3i4VX3LgvmLZZRXAvkFU0KSTHuNzjjlRe1clEY282NIoexEzVzvwVM9CQ==",
+          "title": "pedialyte.ca"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnWQTOEWJYTEYCdwBZSneXz_V6bpWMUa5EMzLv-vu7H7pRJtiac-c30rYbIENyTVW-8v3FSX6z7PTne3FfCUJtThqOOtuwas-XWhzulZGQCGzQRl_aPH2oSlwWGtCwFFHLrA==",
+          "title": "recoverors.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH41cRaR8BY0cEnb30PW5qpWM0FuDBXbK9qsAbAzNW7U7EB0bPoxLPahYDocp5CoiXla-kjCB9HOgn-Hli20dHfNyXQ8Cs_gTOj0u-z5TfIaRhwtoeT4cRSdlPn5XLX9kJbLfAvCeABsenTpmlJiTxdsHF1pU9ia8jW",
+          "title": "justaddbuoy.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGks6EPEvUYP6wKFNzNnNRTi6vpO2MqO5grtxq931BWMSSxswrmUztsOeDL2EMDQaXASgdLPKgyNVFCrsCul7YLUacY-aig1_v5fO9fRqDZr7S2AYvl00ysQvirhuWaY8ABiqeG073e",
+          "title": "pedialyte.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOoPmmHmIy1iZAoylqO4VpUwbePeej_PDyQyhI8xEVUM3VngSeqaXz9kwheZGCQ_oK0UVNXmWNW--JUQ2cWGehYKPwKdspVLe_T9UofBC5RbmamTythDIHcfeSg43-lxlrw9wBudjHpJP751zEeTdTeXdJk2k7GHIHp3kahg==",
+          "title": "treelinereview.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEroHtPP6cYcZ8LKbkV8B66sSieZEHoRNxD7piykk7rdGIPiU9y_Hs1yrqx-jQrOr-Cbgb2W__9DrJTnjDrJ2iuA5az-HFJoRMNt-MKCz1WEnlvYJXVuD70ErbzjiMKLgnDrridTl1sIZnYN8Xc35emULZbXIaCOg==",
+          "title": "revivemobileivs.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOJL40qNd5KjyFpYRQnK99bIzjw1XFPZvEOLofy9DyLEkHfIHD5T5LLctL1QPBfzFAK-MO9ZBI7Z0uPQfB07zVUdTrbDdY-e8tBBG92g5GjGh0JlclZrSV-HsmvPb6WeemcbNfbRnfvxzpjk4=",
+          "title": "pedialyte.com"
+        }
+      ],
+      "source_titles": [
+        "pedialyte.ca",
+        "recoverors.com",
+        "justaddbuoy.com",
+        "pedialyte.com",
+        "treelinereview.com",
+        "revivemobileivs.com",
+        "pedialyte.com"
+      ],
+      "raw_response": "Rehydration powders can be a valuable aid for individuals experiencing travel sickness, primarily by addressing and preventing dehydration, which can exacerbate symptoms like nausea, vomiting, and diarrhea. These powders are formulated with an optimal balance of sugar and electrolytes to facilitate rapid rehydration, a more effective approach than just drinking water when fluid loss occurs.\n\nTravel can lead to dehydration due to various factors, including the dry air in planes, unfamiliar foods causing stomach upset, excessive sweating in warm climates, or even the effects of alcohol. Travel sickness, particularly if it involves vomiting or diarrhea, can significantly increase fluid and electrolyte loss, making rehydration crucial.\n\nKey benefits and ingredients commonly found in rehydration powders suitable for travel sickness include:\n*   **Electrolytes** such as sodium, potassium, magnesium, and calcium are essential minerals that help regulate fluid balance, support nerve and muscle function, and maintain proper pH levels in the body. When experiencing vomiting or diarrhea, these vital minerals are lost and need to be replenished.\n*   **Glucose (sugar)** is often included in rehydration solutions in specific concentrations to help the body absorb water and electrolytes more efficiently. However, some medical-grade options are low-sugar or sugar-free to prevent potential worsening of nausea or diarrhea.\n*   **Vitamins and antioxidants** are sometimes added to support immune function, which can be beneficial when the body is under stress from travel or illness.\n\nProducts like Pedialyte and RecoverORS are frequently recommended as medical-grade oral rehydration solutions due to their scientifically designed formulations for replenishing lost fluids and electrolytes. Many rehydration powders come in compact, on-the-go formats like powder sticks or packets, making them convenient to carry in hand luggage and mix with bottled water while traveling.\n\nIt is important to sip rehydration solutions slowly, especially after vomiting, to avoid triggering further nausea. While rehydration powders can effectively manage dehydration associated with travel sickness, severe or persistent symptoms warrant consultation with a healthcare professional."
+    },
+    {
+      "type": "wildcard",
+      "prompt_text": "affordable hydration powder",
+      "present": false,
+      "position": null,
+      "brand_count": 8,
+      "all_brands": [
+        "DripDrop",
+        "Ultima Replenisher",
+        "Quince",
+        "Transparent Labs",
+        "Nuun",
+        "Dr. Price's",
+        "Propel",
+        "Great Value"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESUpMrP1kBHv_qf7ppEYsPvbRK7UYHN6PibUj_e_lW9I_5D6spz8v4HtRM4mlV1rHqk6g_XQyNAAk9on_GSW1pxuSObaMjA2Lg6JV2JnxDG311HZhnt4hoJ9uGK68wcB4CdGaNk3IeWQPSQFWmjbA3qAT6nEPcBOAht9kxxncw4C0=",
+          "title": "menshealth.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbLibj1ey_HSycEbYTrJBsRl-ZI5oYj_5Wl2X9NtrvSmJwpXHVjbghqxpJvv-fAlLa3Me8CwhE_NVm4d09RCvhUyuw-PNZUV2-R2KHHDdVWJCtsuRH8IP5_63ijYJNpf0RWMn_DIrZGQVH9isdJfKB0TAC_K8uslewDz2C",
+          "title": "treelinereview.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeK3zcp-9zloyCYsScdTn8xUPUAfj3Ra5fYQQxEu9e8lzt-T9Fm_qIpd3jsdm_NjkcAI_k5ExwV0Agf6W-YJL3ymsCgtzuLurtkf_kvNLvRVFcPY-hmqJ0aLky0RnNGOKP33tVZqZaQjc6Xi_ljJNqIeIzXGLH9t515AmqQveARLAyDtRQk6evOryH5XZK23A=",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwSvemHIqqkvHOHzJMaUvsg0Mrv-iyPoQgL3qPMHXrvWezrHrdrEolQbdhysuzn-urSzh6Aw8q9Azryom4sU3N0iAVzyKATsAOUc6zwDrYWIX8ZqFmKeEF64ROqUSEqrTJsGUlO_CqFeqCffOO2St7Tbo=",
+          "title": "cleverhiker.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAQOUjNfe9bLYVKF6pCih6ZqS3IfDs2IabrDcjUrkkkF6pnJ24qb4ElLuTiNmUAoTjxU1NNqdymnEuZ1UNpKMLtcWJb3eNYdxDZM2GHk-jkOp1QPaaSHRLaB6NXuQYN4CGw5HXqd0f6O7EYulNx1qyBzYi33d54RQb4ffC",
+          "title": "nymag.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpZsyRWjCfkUaKsSdQ6e1ErsVpV5OnLnc6ju3G1Q33woMh-HMf-oSN8vEGdWBbjV1sCaJE_gCwYGsmh2PKJ0umF1YcbSbMWqoEON0sMn_nb9oN-ZaB8c3Lyn2RgKoh1EzJobIUIH2byE2tRGj3s2EVS490e_dQ",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh0A1_2rvenp1_5gFtRCF6rb7cmODdOUVWwzO2Y6TV8I35x1cF1dRNnuyFq7TtwMQ4N5weRh_EEjjCJzANtzS_GHbB4AE-xyiy4M9hUBSkye2mZP-1GxyRN8Y3Y-xKBjoBcl2rsLEYjicdVikXlp_rKuw3M3KDsia_TPRzErNpXXpr",
+          "title": "goodrx.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0ZoETNwPCXR23yWOH5-cgd3HahxnQhc5kfmCmjwGTNk_BgXnZpuz_FU_pWTDZ29b4eszI6ClZA363DYt2W93V0aMdylG-81vS8H_d5CGPMV6-iln5a6QHtPZ_3oE5asJv0YWSZiroutBXqSwtKwuY7VY=",
+          "title": "garagegymreviews.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjfDgT3M7liYBg8-HY7HzPA4IaVmDwEZ-izkY-qPRvL2eaUcWT54PimELFVeWNLPhfE9vZOLDBEjDk6x31tr3s1BCnDcRTetTNKwVldG9rh8K4ZzrMM39E9yQ-BDMNeqrYGCD-HivV0Q==",
+          "title": "walmart.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECAUEgjsMJ55NkIjBK9Ic9yaWOrGUDfnLYVNW7JKDG2DtH1WTo7AwXPmrCFvi7uIiQOJTcnrPr8_33B0gmfcu3muoQ-LeEtvGJZ9SV8swRJicmdi29AdOwRV7BoaljXrKspXJsOA==",
+          "title": "youtube.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDfdhCEQkX5SChND6rzJLdBYBzpspkQdUbJhm17-EYScGE63Oht8Sh2LQLgqnAfaFiMs3y4Ht1NF7U8u0v0Lnn21keiYMv_RMjTcsOHOIiGNR1akDI5Sg7VZ-gTy7YitsGI0o6eOsaE1rwxK9nQZScfc8=",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfid4DkF0-YomqyhKQfKarhBT0RAQYCncMzQBycUP64gdSeu_NouQlC63vXdyRhBFsJ7z3br0PkpltNH-VvxM9u5G5RpOJE5T9axS0WrKwV9h19SJ7y3sCzdNB7whBdAW5aKa4yiz2WXe8GBqKKv_JjHKkiKELZoYJ7ZemI8_wdfdhn6sUjNUGC0Et-mLx7T7llA==",
+          "title": "goodhousekeeping.com"
+        }
+      ],
+      "source_titles": [
+        "menshealth.com",
+        "treelinereview.com",
+        "forbes.com",
+        "cleverhiker.com",
+        "nymag.com",
+        "healthline.com",
+        "goodrx.com",
+        "garagegymreviews.com",
+        "walmart.com",
+        "youtube.com",
+        "healthline.com",
+        "goodhousekeeping.com"
+      ],
+      "raw_response": "When seeking affordable hydration powders, several effective options are available that balance cost with essential electrolyte replenishment. Many popular brands offer budget-friendly choices, especially when considering the cost per serving.\n\nHere are some affordable hydration powder options:\n\n*   **DripDrop Bold Variety Electrolyte Powder Packets** are frequently highlighted as a top budget choice, costing around $1.12 per serving. They offer 330 milligrams of sodium per serving, are gluten-free, soy-free, and vegan. While they contain 7g of added sugars, they avoid stevia as a sweetener and are praised for dissolving easily. Subscribing can also provide a 25% discount, making them even more economical.\n*   **Ultima Replenisher Electrolyte Mix** is another highly recommended affordable option. It's often cited as both a \"Best Overall Electrolyte Powder\" and \"Best Budget Electrolyte Powder\" due to its comprehensive electrolyte blend, pleasant taste, clean ingredients, and reasonable price. It offers 55mg of sodium, 250mg of potassium, and 100mg of magnesium per serving, sweetened with stevia and natural flavors. This powder is sugar-free and contains various electrolytes, including calcium, magnesium, chloride, zinc, manganese, and phosphorus.\n*   **Quince Everyday Hydration Electrolytes** are noted for their very low cost at approximately $0.67 per serving. Each packet provides 300 milligrams of sodium, 250 milligrams of potassium, 100 milligrams of magnesium, and 2 milligrams of zinc, which aids in maintaining electrolyte balance and supporting cellular processes.\n*   **Transparent Labs Hydrate Electrolyte Powder** is considered a good value option, though it comes in a multi-serving tub rather than individual packets. It contains 500 mg of sodium per serving, along with potassium, magnesium, and calcium, and is sweetened with stevia, making it carbohydrate and calorie-free.\n*   **Nuun Sport Powder/Tablets** are recognized as an affordable and convenient option, especially the tablets. The powder sticks contain 300 milligrams of sodium, along with potassium and magnesium, and have just one gram of added sugars, using stevia for sweetness. Nuun's tablets also offer smaller servings of key electrolytes, which can be beneficial as many individuals get sufficient electrolytes from their diet.\n*   **Dr. Price's Electrolyte Mix** is listed as a budget-friendly hydration mix, costing around $0.46 per serving.\n*   **Propel Electrolyte Water Beverage Mix** is also mentioned as a \"Best Budget Electrolyte Powder.\"\n*   **Great Value Electrolyte Mixed Berries Liquid Drink Mix (Walmart brand)** is a very inexpensive option at about $1.98 for 10 count, or $2.48/oz.\n\n**Cost-Saving Tips:**\n\n*   **Subscribe and Save:** Many brands, like DripDrop, offer discounts for subscription services.\n*   **Multi-serving Tubs:** While less convenient for on-the-go, multi-serving tubs can be more cost-effective and environmentally friendly than individual packets.\n*   **Store Brands:** Brands like Walmart's Great Value offer very affordable electrolyte mixes.\n\n**DIY Options:**\nFor a truly economical approach, you can create your own electrolyte drink at home using common ingredients like salt, lemon juice, and honey. A simple recipe includes 2 liters of water, 1/2 teaspoon of salt (sea salt or pink Himalayan salt), 6 tablespoons of lemon juice, 2 tablespoons of honey or maple syrup, and an optional 1/2 teaspoon of baking soda. Salt provides sodium, lemon juice offers potassium, honey provides natural glucose and flavor, and baking soda helps with pH balance.\n\n**Important Considerations:**\nIt's worth noting that not everyone needs an electrolyte supplement daily. Most individuals can obtain adequate electrolytes through a balanced diet and sufficient water intake. Electrolyte powders are most beneficial for those who engage in prolonged or intense exercise, sweat heavily, or are experiencing fluid loss due to illness. Always consider the cost per serving, ingredients, and your personal hydration needs when choosing a product."
+    },
+    {
+      "type": "wildcard",
+      "prompt_text": "keto-friendly electrolyte mix",
+      "present": false,
+      "position": null,
+      "brand_count": 2,
+      "all_brands": [
+        "NoSalt",
+        "Natural Calm"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETyYRrY_po5d667GFrdi_t5PTmvB_VgDbPrPC6F2K0Y6qfPlEiurxXo3T3u4k6stqJUo7YSENKMySosfhqzApObFQcyzEKoV87K0npIMsoLtb8Q5oED4_2hhVdZ7sAm1LXilLXGG9tWBQgTSCG76qhzoOU5PX1U90TntsmbQ==",
+          "title": "ultimareplenisher.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnN10zmxw-R4ylBSx0pYrnHNqaIA96P926-OIXo6jH0_ZnR-Ev20S45v-PE0qOxnrqM0_3TdbN-f_jLHgZCC8PF5S0al0tQBEfrnOFtvzDy8_enmeTyV5VVqN-4zPBWECPsS92KmydtP1Z9TesQr5yr8gcHJ5a384=",
+          "title": "drinksaltywater.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoI3bbFNhtOqzsjRZomU02VhLZ17ZfqS4-04DA_ozKgxCq454FBuH3Y21CUqdMDKCJavDK5pB7wE-bJFqB6h8BLYi7pTVGgAu5wE14AC8lmeY4kUCcXcy8nhYjSX2vB0RKyX09kEBmxuEXqKMORkgIf_kmXI9esJaOeUFpHD1CtWeFQKfZE2WZefypj1KyTURNOsnnMrNEdXCymoWIReI0Mtq64XyLukmx-eWDpfJJaOoQWDYh72EY",
+          "title": "cellutrex.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaW4S9VUWDFGU4wZNkrfxUEdoxB3tK9Ikvc1_wT9En4HfR8AqnUZjRHO3IlGZN-NAJVt22ANBpZ8nGIN_UAp-3HN-TJN0nFIJF0TXt-KoGgnDcjfrcvnSkereucLWeqToCdXhBbIzMK7wt9KiRARvx-KePQbRAsN2x6g764pILPYeqX5EZ2cFT9m88b1UVYh68Olw=",
+          "title": "wiodiet.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVLmxBaR-bHzF1vYCJfNWTulXW3oUZV9Dxu7zRbyZfDn83V7qmp3UWWtd91JYwx6_RD4OjM7qu-grqt-eSRNpu1NQ1GZgxWuxISWJ-_9k8bMNF6vOv4kZL-JDMi4JBbFUDFx4WW8CAEzyEkQdGYULkO2Lsz0W3MQ==",
+          "title": "langschocolates.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOfqG643qCfbO7tZWFbghWfqA0nBLexFaAkV0l-awcMfA2Q3WmJh08FHZebjWpDHHmTUa0cvuRCvzvbLOUdB_GiQeQdFYBhApiS7NrND1e6SPv5xdDhkI1sCC0AUg8tT9puq-YPX19Ey_N_AENFxR0OoZDH5LTpoEU26rwL4recvtYBDuYEgawg04=",
+          "title": "ketodietapp.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU1UWsAmSxtQF13IMW-aRYkaXcG9uswA9S7A7VZy-6aI2VCmVrrzcEs5gwZMb-EH3hqLWlIyAoZ1qiA8JOfbuDf-B5_70zYgeul8FY16rPPy6PzZ1UVUELFwWZAZ3qOJY3LtrFC7QIQN3grfBeXcSMfW_SiKPeNARFMZrfIZorzV13qHSCMAAKCJDiVboP1FJsfmPCzMHricCRlGaqk08=",
+          "title": "dripdrop.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhKFPAnh-ZNza9JqXcjWoeA90H2grQxe_JAJOy_7QrLwqo99ChMYY47MzfT7SI5LDQfly4Z70n2BGsyHXHliqBan0tPEYIqPdh2urgOClSA1g=",
+          "title": "drinklmnt.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvtM7r0SPnnSbIHBDduOpIuBqCU6PNMZAySbqTG5MrKMzfBYi-OMqv949iT_Mt86jbJpBVmB_pMNEdEqWgnvMhtksJMNnyIUixHYgU9RpkebXtYfFI-EkUvPhmc6bK5Wxpuswd4k734y2jOldwVg==",
+          "title": "justaddbuoy.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSXBNb7oXwp49Nw1I2zE8ncOQUKzCgv5f0W_PmGIZEmqBJg9DOuugb9l-Gtotr9eTCSgxAfo970sCWhe6s3bo3d79ohe1xHeQu4Jjt7GoLuo4LNlD12jqFb8qTT__5NdPQjxwNExs3r0btZpZU1V_J2heOp5lg0onO",
+          "title": "traceminerals.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGskb9X7GRJMA5KU9VvaUzIhDqFaEALEfXsflIhCIxSTXz8QB6y3jjf9OsTKqsybSwoYpkzvNSuLD7vPwTl8BVtrMLL8uK8zOecJfZFnbjpbDvtBv_ydxXo0SkNgVdwP2KxD7dJXmmod7s",
+          "title": "perfectketo.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxi0uoP9eMSZjyJJiPMfXlkiMUyLRL7MR_qJmkDF1PnfvzygdWfo4_BOe1LetgLayLkkLOZI_FErQORLuxIq6i3tT7agiIwdIgrO2swRJUnWHZejYUUA3b8np209wJPez3ksm_3GDmKj9zEwG0J7NQGWBS8Ntle67RnfupoD1BML_Jw4B7SVM2Qj8YCD7kveSIffAk5iM2y2kW_r0jv7leuftkW0mwSiOu6cjduQ==",
+          "title": "bubsnaturals.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfy74dVCypEQh7f-PRe1oshfmOfrn3CRAGzSMe4uzkL-MsMnyVWDW0Pi3eF-lBO8gXkf6VsAI48ZvARHCUMyeFk5JEUOIEWyuvOUfuxFEvBuN1I2IsBV4NV90-WhBJKyLTqWl4BW8=",
+          "title": "youtube.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuepfPGoAZKQsmfbNDzJC0olRx4zf1LeHgLdwMRVjQzlSJZNY_NFrh_hC6cRg-yHzxxj_LgPeVOv6F8oY4M1jKrSIoxFOHBgwwO0MejB18s1vdQjuvre37RNsrIuzxTR8sPw==",
+          "title": "drinklmnt.com"
+        }
+      ],
+      "source_titles": [
+        "ultimareplenisher.com",
+        "drinksaltywater.com",
+        "cellutrex.com",
+        "wiodiet.com",
+        "langschocolates.com",
+        "ketodietapp.com",
+        "dripdrop.com",
+        "drinklmnt.com",
+        "justaddbuoy.com",
+        "traceminerals.com",
+        "perfectketo.com",
+        "bubsnaturals.com",
+        "youtube.com",
+        "drinklmnt.com"
+      ],
+      "raw_response": "When following a ketogenic diet, maintaining electrolyte balance is crucial for preventing symptoms like the \"keto flu\" and supporting overall bodily functions. A keto-friendly electrolyte mix helps replenish essential minerals that are often lost more rapidly due to reduced insulin levels and increased water excretion on a low-carb diet.\n\n**Why Electrolytes are Essential on a Keto Diet**\nElectrolytes are minerals with an electrical charge that play vital roles in hydration, muscle function, nerve signaling, and maintaining balanced pH levels. On a ketogenic diet, your body flushes out water and key electrolytes more quickly, which can lead to common \"keto flu\" symptoms such as headaches, fatigue, muscle cramps, and dizziness. Replenishing these minerals can help mitigate these side effects and support sustained energy, mental clarity, and physical performance.\n\n**Key Electrolytes to Look For**\nThe most critical electrolytes to focus on for a keto diet are:\n*   **Sodium:** Crucial for fluid balance, nerve signals, and muscle contractions. Keto diets typically require higher sodium intake (around 3,000-5,000 mg per day) due to increased excretion.\n*   **Potassium:** Supports heart muscle, nerve transmission, and muscle contractions. It works with sodium to regulate fluid balance and can help prevent fatigue and cramps.\n*   **Magnesium:** Essential for muscle function, energy conversion, nerve function, and can help alleviate keto flu symptoms and prevent cramps.\nOther important electrolytes include calcium, chloride, and phosphorus, which also contribute to nerve function, fluid regulation, and cellular health.\n\n**Characteristics of a Keto-Friendly Electrolyte Mix**\nA truly keto-friendly electrolyte mix should be:\n*   **Sugar-free:** Avoid mixes with added sugars, dextrose, or maltodextrin, as these can spike blood glucose and disrupt ketosis.\n*   **Low-carb or carb-free:** Ensure the mix doesn't contribute significant carbohydrates to your daily intake.\n*   **Free from artificial ingredients:** Many people on a keto diet prefer to avoid artificial sweeteners, flavors, and colorings.\n\n**Homemade Keto-Friendly Electrolyte Mix**\nMaking your own electrolyte drink allows for control over ingredients and prevents unwanted sugars or artificial additives. A common homemade recipe includes:\n*   5 cups (1.2 liters) of water or herbal tea.\n*   ½ cup of lemon or lime juice (for flavor and Vitamin C).\n*   ½ teaspoon of potassium chloride (often sold as \"NoSalt\" or a salt substitute).\n*   ¼ teaspoon of sea salt or pink Himalayan salt.\n*   2 tablespoons of a magnesium supplement (like Natural Calm or magnesium glycinate/citrate powder).\n*   Optional: Low-carb sweeteners such as allulose, erythritol, monk fruit, or liquid stevia to taste.\n\n**Commercial Keto-Friendly Electrolyte Mixes**\nSeveral brands offer keto-compatible electrolyte powders and drops. When choosing a commercial product, always check the nutrition label for sugar and carbohydrate content. Some examples of brands mentioned that are generally considered keto-friendly include:\n*   **LMNT:** Known for being zero sugar, paleo-keto friendly, and containing no artificial ingredients or fillers. Their products typically provide sodium, potassium, and magnesium.\n*   **Perfect Keto Daily Electrolytes:** Offers zero carbs, zero calories, and zero sugar, with essential electrolytes like sodium, potassium, magnesium, and chloride.\n*   **Ultima Replenisher:** Provides various minerals, including calcium, potassium, phosphorus, magnesium, zinc, manganese, and chloride, along with vitamin C, without added sugar.\n*   **Redmond Re-Lyte Electrolyte Mix:** Features high amounts of sodium and potassium, often including coconut water powder for natural hydration.\n*   **Trace Minerals Keto Electrolyte Powder:** A carb-free, sugar-free, and low-sodium option.\n*   **Buoy:** Offers unflavored, unsweetened electrolyte drops made from real sea minerals, designed to be sugar-free and carb-free."
+    },
+    {
+      "type": "competitor",
+      "prompt_text": "Alternatives to Ultima Replenisher hydration powder",
+      "competitor_name": "Ultima Replenisher",
+      "present": true,
+      "position": 3,
+      "brand_count": 10,
+      "all_brands": [
+        "Ultima Replenisher",
+        "Transparent Labs",
+        "LMNT",
+        "Cure",
+        "Redmond",
+        "NormaLyte",
+        "A-GAME",
+        "POSSIBLE",
+        "Skratch Labs",
+        "Bare Performance Nutrition"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPXFEqvTvlpPxYRAtBOqGK1b7eX2WQ9fWDn40HG-JYz2346Ks3qT8kY2rIs31d1TAihV1RgeUb_fCz1TuyYkUqWZMdn4JnpM7-MKri2BR7qw1-3uc0GMSiTE0nPaJQnyCAz4kA31BTpqr5skzci5jCcPg6bhKXBMa7F9qUfKZjNc-pyLN3_Hn2rFLzn4S8gOsh",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGIFACdR8XymIIbxpSldyQNCrOGvhzHohiWgbwCsF93ZCo5Vkstfmni4lHhJJPEt9ARF5jF5CEaKvPCDF3HfR2-FE_bW_5t2PKE1jCPbd9SLYgL9sX46VoN-giYNSG4ZgaZ6zveN-zMxIjW7ftMPBcD-A1s-RS-6snGZ9YgLGpHXVpaMuCuAi8DVpmoXJqDsW-NUmRztQ54i0W1hnotI1RfEnwOg==",
+          "title": "drinkagame.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0f8C3uKgx_kLCAd4JnD6W3yj6j0R65wjNlFcPTIfcfFbQlxx6kT9HQBflam_dKII2M7FXjY1SAPAEsIQpF_L8IdkhWfzUunj3YjvSp1m0ysKSp4AeJwog7za558O3VoXeR1E8HcCpLuo9gjY=",
+          "title": "innerbody.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1bXaIuH5xQbXlToSI4pQP8js-xi2-WshcAL4h-6om_mErcL4WT8fbwWZ8QAfjd7UUZ-uIhl32o8dTJCkaCJC9xFOcEG2KP5Gin40X5fhZMQK24vFGyMPtUI91XhwQCdQ_e5Rd09P6XfLSQoBwMG85SK69DkZddWZvitAC08w=",
+          "title": "garagegymreviews.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR-YoQxo3vJWb9TELbt5Jo9dXIGFl_xLGOgZCgz1zTp95H4mAzModdnfn8s0UaMrL1yPMbQrl4nQNE7x75Ntt9lcVIUwnsu1yRLw1XJcgJG1YJNgw0QPXbTXSM_wxr-X4Q3qVwxIAHL8ZNK3cwQz4FC38o1GzGZDYiLPEDJ1W4uR1-",
+          "title": "menshealth.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2Tu6sbv7uEw3mCf0U6eOuyCYvzWo_UkaBa9JiOIHgdfvy7lxzpv9BRSQJ6s1u3mu-9jKCYEJXaAdOIGQ0nucByuBGidcTglp7Sl7DHfQJ-bSb86b8fKOh-BYBvrkoVld95mJ1H6JNugbU1Eu8YeHokcV-Kh8MkA==",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzN3VtiJ8tD4CglLw85ajhsw6eMOdMduD-KJLISXpNKYtxcqEcWVQWUKKF-ACFFqYCBZDgJI7szKRBc_To3f0Vr3i0tTqT_kwVMf2PpuJA_TO_uNmqssmVJpxxwjgMBjO8ksKCxvNXYDqrYnrpoo7NvUA08tk=",
+          "title": "therealfooddietitians.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuXYuVOy7mhsoucEOSChdRlP9wzrflDNnS5dXWLyH3abuoZ16n63p38svH1jrpmO7bNb_7sSx9groc5lHPdthdSmqY53nPNJMrYhgrPFAMpLPZ5jdsW5F2JD7GxzmKzBrGuPfgzuBzyuHjmG1BAlMbLyt0mt0V1x_KPjVhI_uYxw==",
+          "title": "curehydration.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE11SVh9Kzs3PkPSu06m5TMfNi-ES3KPxbG5tjk1xkfEiZ4sjSqZXK0mCHn6umDE5Vg_CPCyF36Df7WcwnpoAZUMFXNoeFGOBtDlgWS9g2L7-G7fAsyC4ZwU_S_xHivKhS-PRbkEEAz6q0kbVhB_V3t",
+          "title": "curehydration.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs5t0C3NLUlCqeAFzTEzm5dgmW56KGQi5PEnU-9tlUZIsGQk4K2SLYgGMmTliTYPg36qGLhVLhw2nfEotHbKZS1Ve0qZvHIs0_rWfhpjs34HTvKJ2vEvTN9PZqHsbDSvvNh-DdN5G-m0NK7fAArxcjwsYUBtiscZ82",
+          "title": "vitacost.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE30W9a0CVZQHh6s5VvOCp62vP21K_0HokRwoC78CcYYhUw105V7Msnoov9CFb1wsWlPfW4axXl8EmbgrPl7EYIeX-9DxS04fJXNCG88Sb2PDNWFV5hGe5v3tCwmEyHzWAeToaEsM6_y8d9",
+          "title": "redmond.life"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFR2f5xTHPOZ-5UKpx57Zh5D3b34_F2qyhZ_UMZHkkx3v2Y34jAoQeNaSxXufYhRhLeninbOTzvbAzwzhlHrbKbmFaflZePCWYn7frBGccWxCJsstJglM7z8hwKwETHoJM951ktvuvLOGEHHGo8oE10x-Rq229g",
+          "title": "normalyte.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzcfuTaUzfcQr4E_awB2oLzHHZPyesp4Me-So6SNx5OeJpn2UOnERlU92SQerMfxIHP0AH8D0b4LIVr3HcGOO474NakN_tdTueURNB43OpHV7GEi4SYCM0-3Ckq5ZJZ8nruh_ZtcRS99cMmm1wfXYIXvc7QKqTBGbsnv7mvPo=",
+          "title": "mypossible.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0sLCz2gFyA8v-WU9OPlVpdST4_4IgWmtckLJLCJ1XpH259nkiVQfJPMEz2WUtnjYwdv-xpFvJU8ZhEJh7Fc1MvkXd4wqIpYfzv0pzfpR8xPytM8edRmUFX6VVdudoFPCS7Ug0SZLT6ZoMz2zRwjF_qXEipILH7AbyGvcdtQ==",
+          "title": "treelinereview.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_-WkUnVGekrrsMd_ofqm2oIBKmZJQd8iu6McXxROp4QG2tDxel9wKzYcXj62dcm1B1d_C-OFVCcfVwNDdfY0W5x366ahFa68w_eJNPbzEjtgyEfcOAEGRA8qalxPF-WFJpoxJn3SkUmmUbxOPjQj9FMXA-A==",
+          "title": "eatthis.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC4qzbC9551Qu7Gcsy3aSGmCfkpjkCFlPK32-fgJvgTFmBqCHaEqf545f0H82MVhhORC3S3Dn5EHGDRssThYlma35xms5EVUh-2wkISffOVcyPHYFdwczyWN2IbHOk58yxP95Fld6UCEnhxwZsHKQ=",
+          "title": "veloforte.com"
+        }
+      ],
+      "source_titles": [
+        "forbes.com",
+        "drinkagame.com",
+        "innerbody.com",
+        "garagegymreviews.com",
+        "menshealth.com",
+        "healthline.com",
+        "therealfooddietitians.com",
+        "curehydration.com",
+        "curehydration.com",
+        "vitacost.com",
+        "redmond.life",
+        "normalyte.com",
+        "mypossible.com",
+        "treelinereview.com",
+        "eatthis.com",
+        "veloforte.com"
+      ],
+      "raw_response": "If you're looking for alternatives to Ultima Replenisher hydration powder, several excellent options cater to different preferences regarding ingredients, sweetness, and electrolyte balance. Ultima Replenisher is known for being a sugar-free electrolyte powder, typically sweetened with stevia, and suitable for everyday hydration.\n\nHere are some alternatives, categorized by their key characteristics:\n\n**1. Sugar-Free and Naturally Sweetened (Similar to Ultima Replenisher)**\n\nMany alternatives also prioritize natural sweeteners and the absence of added sugars or artificial ingredients:\n\n*   **Transparent Labs Hydrate V3** is often recommended as a top sugar-free option, naturally sweetened, and free of artificial colors or flavors. It provides essential minerals like sodium, potassium, and magnesium, and also includes taurine for performance and Senactiv™ for recovery.\n*   **LMNT Electrolyte Drink Mix** is a popular choice that is sugar-free and sweetened with stevia leaf extract. It's noted for its high sodium content (1,000 mg per serving), making it suitable for prolonged exercise, high heat, or for individuals who lose more sodium through sweat.\n*   **Cure Hydrating Drink Mix** uses organic ingredients, relying on coconut water powder, pink Himalayan salt, and is sweetened with stevia and monk fruit, without added sugar or artificial sweeteners. It's considered suitable for everyday hydration or moderate exercise.\n*   **Redmond Re-Lyte Hydration** offers a clean electrolyte mix with no added sugar or artificial sweeteners, using Redmond Real Salt®. It provides a significant amount of sodium, potassium, magnesium, and calcium. They also have an unflavored option.\n*   **NormaLyte PURE** is formulated without artificial sweeteners, flavors, colors, or dyes, making it ideal for sensitive individuals who require substantial electrolyte supplementation.\n*   **A-GAME Zero Sugar** is designed for those who want electrolytes and taste without a sugar-forward profile, while still avoiding artificial sweeteners and dyes. It contains sea salt electrolytes and 8 essential vitamins.\n*   **POSSIBLE® Whole Food Electrolyte** uses organic, plant-based ingredients like coconut water powder, beets, and spinach to provide electrolytes without synthetic salts or sugars.\n\n**2. For Athletes and Intense Replenishment**\n\nIf you engage in intense workouts or require higher electrolyte concentrations, consider:\n\n*   **Skratch Labs Hydration Sport Drink Mix** is favored by athletes for delivering both electrolytes and sugar for sustained energy during long or intense workouts. It provides around 400mg of sodium and 19g of sugar per serving. Skratch also offers an everyday hydration mix that is unsweetened.\n*   **Bare Performance Nutrition Electrolytes** is a highly-rated overall electrolyte powder with a Safe for Sport certification. It focuses on replenishing essential electrolytes like sodium (500mg), potassium, chloride, magnesium, and calcium without unnecessary additives.\n*   **Momentous Fuel** is noted for its low glycemic and sustained-release properties.\n*   **Tailwind Nutrition Endurance Fuel** is another option for prolonged exercise.\n*   **Swolverine INTRA** is a sugar-free option specifically designed for endurance.\n\n**3. Other Notable Options:**\n\n*   **Nuun Vitamins Electrolyte Tablets** are a tablet-based alternative that fizzes in water, offering a different format for hydration. Nuun Sport Hydration tablets focus on replenishing electrolytes.\n*   **DripDrop Electrolyte Powder Packets** contain 330 milligrams of sodium and 7g of added sugars, distinguishing it from zero-sugar brands by not using stevia.\n*   **Sports Research Hydrate Electrolytes** emphasizes a 2:1 sodium to potassium ratio, along with Vitamin C and B vitamins.\n*   **Veloforte Electrolyte Powders** are natural, fizz-free mixes made with freeze-dried fruit and pure electrolytes. They offer options with no added sugar (Solo blend) and others with carbohydrates for energy.\n*   **Liquid I.V. Hydration Multiplier** is known for its taste and effectiveness in hydration, although most flavors may contain added sugar (11 grams per serving) and might lack certain minerals like calcium, magnesium, zinc, or chloride in some formulations. They also offer a sugar-free version.\n\nWhen choosing an alternative, consider your specific needs regarding sugar content, type of sweetener, sodium levels, and any additional vitamins or minerals you might be looking for."
+    },
+    {
+      "type": "competitor",
+      "prompt_text": "Alternatives to Nuun hydration powder",
+      "competitor_name": "Nuun",
+      "present": true,
+      "position": 6,
+      "brand_count": 10,
+      "all_brands": [
+        "Nuun",
+        "Ultima Replenisher",
+        "Cure",
+        "DripDrop",
+        "Skratch Labs",
+        "LMNT",
+        "Bare Performance Nutrition",
+        "Momentous Fuel",
+        "Tailwind Nutrition",
+        "Transparent Labs"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqhiuiL05Umtil1VnLo8rT62qAqiQH8k7Sf3pd4B1p-3l5ej8k6YFl1Rn_vu7aav92N0n0HTFodzczz6plQ4rNepLwqWyK5-Tr8x1a5l0SrnA8EL2ZCTeQqE323aF1tX_MYHMusG93cqRgTkOjHOvPN32UED4RMYI5zB5VBCNO4LJ1jFKJaOjnNz3J-nepJzY=",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE6mjVbumDxCa7F2dX9eSrgkhmrmRM85F6VcDIZlQrsut4oZPWAfAFHqQV1RhOZR10jTbtJj2hTxgdzTIdv3uh4wRAJOqIaGxXj5hHfc5yAFESSx1MSAWOo-BdtAfwJTfoQanjjdO4QsP5JrZUVxrqJiaZBls2",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8CFQwME4bYmoK5C8zOe8-IfkT-yigwvJQKELaRr_aLROT4UXctn-r3AXi0g4vqeOHHtb7sDG5KpVzv6HOnHjojkSQ0h2xwMmeON5NDBx_M8nYkPUqsgjttNPpgd4DdFFGnBCtgIpjp_kOTxm7rRxUPGgOAj-lUxCRt03WMvYBc_A=",
+          "title": "menshealth.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbTMXbbWQP3KygmKh7LN3SdRGiosvGgmUsEfVA0MLYlWF6Py7quSAjwwoImDK8DEClihBKmlX2ISrJwZrLcdxwzuI-9zHKKuowaEIzo-FXJyxaXuC5t6QTz8fuBsno4GecXS4q2w-gRyPfFydFW1QEW7t_a95ljHNfcCQg",
+          "title": "nymag.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQFTQeHJI5H4PGkxpswFqCIviMRxUdL1614cCT9xsUm0lA5n5XDF-mjYnNF4s22jDHi42R3m86XWYb3B1fHnm6dINXorjF1qgFHJX-D1mEB77DLmPmAv_yXFWMxNn0Ys9OznbxX5h8buvAUQ8GjXbW_lg6xnblAA==",
+          "title": "marathonsports.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwe_-Hd8mkN7RgBV9see2DOJpmYW3WEmEfW8JEkNFlf2QjDJG3mHpZy2IiUWhgBU4m23iiUzqRbp14IZoMhlYpVXlClROrfkWj-XLssWiE1lrHkXj7GHnKgNagj8rq2rCudm-ClSTOjY2wqor1TG699GAyuRCNjDxQbg_gWQ==",
+          "title": "garagegymreviews.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECMQQIGk3pEdZmtEN6EPz8sg120Q-8B7vRPUge3WeYS1kYrHtK8R12sr0UIRv903qL9yFkU0ZWFEkZTvZZefVwnXXXMJ-27LuV6G0tF72Mv7C19aCXk580t3KKbYVo3xlKqXUQqlY6AjBs_orwJ5TjwXloadkgdx97UchnJtJM",
+          "title": "reddit.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY_mT3I5lBWafPZDOk4Uty-Q8PyzJ7x29u_U-QN1fcHQBzsrt9peER58ls_BivEXyB1hi3a_FWGjrv_pr0qi9FTyU_-Zn7waTo0FyhGcjx0n4m-qebS2IM2R4KglH0MNoh5MW-tITwgKI=",
+          "title": "redmond.life"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUAq-AFdr8PlX10Vu9X-H-5-6nM55vp7iBpWvEpvMRcMr3_bfbQzB0FoQtgewwpmhOCE8qCHYyJId4h0UIO_MZEXkN8HHbaMOejpGnGPbZ9fMKqaQjdkx31qk=",
+          "title": "gatorade.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGup-TaJvnlGIVe1biGPu5g81iflu6uXWxQ2uk-sh7BrAlcq6BlxDz13pohQCrJX_g3blhPiobrZj-zwXaW0xnV5TF2VIbo6-CDkMEAY6nACJ0uSYDx5aAysXRmAJtIisOf5vXURgIOEy0uJftTIKYMT1ysRt7sGhA=",
+          "title": "nutricost.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_taPfl9X7rWditLLVunc6zeRxm_8w8YGKIzcErrt8IYentYBPvqYXwOEYfsOBLNRlHhsGeIR9ZrbRISs_URX3NMrioO6ei5WBvdqVHY9AxxyBm-EgAzAtyn6GaxxIz28uQ1QjlLSJ2VZ9eoLgjXY=",
+          "title": "gnc.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCsT93iBiY2lW8E2VO3f5J2j72uvEAUW0YHLbDRavbgWoyZBqCMVNHtns2ijXfmpq_PUw08CzTqohLkZaHsoOLsFXsVIqvbv6TPYtVQxloIJQB65x2amVt1U8EiCwTKAYj8V8yAgsXwg==",
+          "title": "unived.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEETz_0wKmFswiodGPdN6f4Cd3CH_zixKK64aiZG8TZmOMjCs3zrcnBkd6vyF9j9dzdRSChYM-wvQpV77cwAjJqMRoP5rDWhT6LJ0oM6KztJGvt6AOsErO-314GAcI159gaOpahzaDc04xStfrPAp8RytI-QJShQ==",
+          "title": "physivantage.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqFXbbqXvG85KzRpDoLAxwNT_Z4k_Qa00Byv4rygCTTPayYTYyMhBOW0Ui167jYIgiY3B989tXHC6vBUSTsYiRpBar2-ey3uG_Gx4hvLar1kpK_osTyFYCy8UkPrNZxoqvmv5iqW19LQe6y1H8blijGAXynVB592LhW2-SesuKNAiiNda9pE4cJnqpGgVfE_DyXb1eIYgFJPzNuB7ruee1ffCazg==",
+          "title": "specialtyfoodsource.com"
+        }
+      ],
+      "source_titles": [
+        "forbes.com",
+        "healthline.com",
+        "menshealth.com",
+        "nymag.com",
+        "marathonsports.com",
+        "garagegymreviews.com",
+        "reddit.com",
+        "redmond.life",
+        "gatorade.com",
+        "nutricost.com",
+        "gnc.com",
+        "unived.com",
+        "physivantage.com",
+        "specialtyfoodsource.com"
+      ],
+      "raw_response": "If you're looking for alternatives to Nuun hydration powder, several brands offer electrolyte replenishment with varying formulations to suit different needs, from intense athletic performance to everyday hydration. Nuun is known for its effervescent tablets and lower sugar content. Many alternatives focus on similar aspects while also offering different electrolyte balances, additional ingredients, and flavor profiles.\n\nHere are some popular alternatives to Nuun hydration powder:\n\n**For General Hydration & Everyday Use:**\n\n*   **Ultima Replenisher Electrolyte Drink Mix** This option is often highlighted for everyday use due to its minimal sodium, potassium, and magnesium content, making it gentle enough for regular sipping. It's sweetened with stevia and natural flavors, and it's sugar-free.\n*   **Cure Hydrating Drink Mix** Made with all-natural, organic ingredients, Cure uses coconut water powder as its primary electrolyte source. It contains modest sodium levels, making it suitable for moderate exercise or daily hydration, and is sweetened with stevia and monk fruit, without added sugar.\n*   **DripDrop Hydration Packets** DripDrop is praised for its ability to dissolve well and offers a wide array of flavors, including sugar-sweetened and sugar-free options. It contains 330mg of sodium and 9g of carbohydrates per serving, making it suitable for refueling after workouts or for general hydration.\n\n**For Athletes & Intense Workouts:**\n\n*   **Skratch Labs Hydration Sport Drink Mix** This mix is formulated for athletes, providing both electrolytes and sugar for sustained energy during long or intense workouts. Each serving contains around 400mg of sodium, 50mg of potassium, and 19g of sugar to replenish minerals and fuel the body.\n*   **LMNT Electrolyte Powder Packets** LMNT is a more serious electrolyte supplement, providing a high amount of sodium (1,000mg per pack), making it ideal for prolonged exercise in high heat or for individuals who lose more sodium through sweat. It has a straightforward ingredient list, free from sugars and artificial flavors.\n*   **Bare Performance Nutrition Electrolytes (BPN)** This option is lauded for its \"Safe for Sport\" certification, affordable price, and simple ingredient list, focusing purely on replenishing essential electrolytes like sodium, potassium, chloride, magnesium, and calcium, with 500mg of sodium per serving.\n*   **Momentous Fuel** An electrolyte mix with a higher carbohydrate content (more than 20 grams), Momentous Fuel is good for intense workouts where you need to combine carbohydrate refueling with electrolytes.\n*   **Tailwind Nutrition Endurance Fuel** This powder is designed for prolonged exercise, offering over 20 grams of carbohydrates (from dextrose and sucrose) for energy and essential electrolytes (sodium, potassium, magnesium, calcium) for hydration. It also comes in caffeinated options.\n\n**Sugar-Free Options:**\n\n*   **Transparent Labs Hydrate** This powder is a strong contender for the best sugar-free option, offering 500mg of sodium, 250mg of potassium, and 50mg of magnesium per serving without added sugar, artificial sweeteners, or fillers. It also contains 1,000mg of taurine, an amino acid that may aid muscle recovery.\n*   **Redmond Re-Lyte Hydration** This electrolyte mix is zero-calorie and has no added sugar, using stevia as a sweetener. It's an electrolyte-rich formula with a high-sodium mix for optimal hydration and trace minerals.\n*   **Gatorade Zero / Propel Electrolyte Water Beverage Mix** Gatorade offers sugar-free options like Gatorade Zero and Propel, providing hydration and electrolytes without the added sugar, suitable for daily hydration or lighter activity.\n\n**With Additional Benefits (e.g., BCAAs):**\n\n*   **Nutricost BCAA + Hydration Powder** This product offers 7g of Branched-Chain Amino Acids (BCAAs) per serving to support muscle recovery and hydration during and after workouts. It comes in various flavors.\n*   **Basic Supplements BCAA Electrolyte Formula** This sugar-free formula provides 7g of BCAAs and 450mg of electrolytes to support muscle protein synthesis, tissue repair, and hydration during intense training.\n*   **Unived BCAA + Hydration Mix** With 5g of BCAAs and essential electrolytes, this mix aims to support muscle recovery, reduce muscle breakdown, and ensure optimal hydration.\n*   **PhysiVāntage \"FLOW\" Electrolyte Powder** This unique formula combines vegan BCAAs, L-glutamine, and electrolytes from sources like coconut water powder, Himalayan pink salt, and Aquamin™ multi-mineral complex to support muscle function, reduce cramping, and aid recovery.\n*   **Virtrue's Lemon Lime BCAA + Electrolyte Powder** This sugar-free option provides BCAAs for muscle recovery and endurance, along with electrolytes for hydration.\n\nWhen choosing an alternative, consider factors such as:\n*   **Electrolyte Content:** Look at the amounts of sodium, potassium, magnesium, and calcium, as these are crucial for fluid balance and muscle function.\n*   **Sugar Content:** Nuun is known for being low-sugar, so if that's important to you, check for sugar-free or low-sugar options, especially those sweetened with natural alternatives like stevia or monk fruit.\n*   **Additional Ingredients:** Some alternatives include BCAAs for muscle recovery or additional vitamins and trace minerals.\n*   **Form:** While Nuun primarily offers tablets, many alternatives come in powder form.\n*   **Flavor and Sweetness:** Consider if you prefer a subtle taste or a sweeter flavor, and be aware that some stevia-sweetened products can have a distinct aftertaste."
+    }
+  ]
+}

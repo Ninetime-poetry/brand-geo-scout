@@ -1,0 +1,46 @@
+{
+  "rps_detected": [
+    {
+      "rp": "RP1_INVERSE",
+      "is_modifier": false,
+      "data_support": "base_rate=40% > attribute_rate=20%: Brand has category-level retrieval but fails on attribute-filtered queries. Absent attribute prompts: ['PFAS-free cookware sets', 'cookware without aluminum', 'nickel-free nonstick pans', 'non-toxic cookware with no plastic components']",
+      "metrics": {
+        "base_rate": 0.4,
+        "attribute_rate": 0.2
+      }
+    }
+  ],
+  "primary_rp": "RP1_INVERSE",
+  "metrics_summary": {
+    "base_rate": 0.4,
+    "attribute_rate": 0.2,
+    "use_case_rate": 0.0,
+    "competitor_present": true,
+    "wildcard_present": true,
+    "overall_rate": 0.29411764705882354,
+    "source_top3_share": 0.1975806451612903,
+    "top_source": "leafscore.com",
+    "use_case_split": false,
+    "absent_attribute_prompts": [
+      "PFAS-free cookware sets",
+      "cookware without aluminum",
+      "nickel-free nonstick pans",
+      "non-toxic cookware with no plastic components"
+    ],
+    "absent_use_case_prompts": [
+      "non-toxic cookware for new parents",
+      "non-toxic cookware for induction stoves",
+      "non-toxic cookware for everyday use"
+    ],
+    "competitor_prompt_text": "Alternatives to GreenPan non-toxic cookware"
+  },
+  "attribute_context": "PFAS-free cookware sets",
+  "missing_use_cases": [
+    "non-toxic cookware for new parents",
+    "non-toxic cookware for induction stoves",
+    "non-toxic cookware for everyday use"
+  ],
+  "top_competitor": "GreenPan",
+  "brand": "Made In",
+  "category": "non-toxic cookware"
+}

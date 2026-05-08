@@ -1,0 +1,798 @@
+{
+  "brand": "LMNT",
+  "category": "hydration powder",
+  "facts": [
+    {
+      "claim": "LMNT hydration powder products feature a specific ratio of key electrolytes.",
+      "source_hint": "Initial description",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT hydration powder products avoid sugar.",
+      "source_hint": "Initial description",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT hydration powder products avoid artificial ingredients.",
+      "source_hint": "Initial description",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT offers electrolyte drink mix packets as a primary product line.",
+      "source_hint": "Product Lines and Flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT offers sparkling electrolyte water as a primary product line.",
+      "source_hint": "Product Lines and Flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT's core formulation includes 1000 mg of Sodium.",
+      "source_hint": "Material Specifications - Sodium",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "The Sodium in LMNT's core formulation is sourced from sodium chloride/salt.",
+      "source_hint": "Material Specifications - Sodium",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT's core formulation includes 200 mg of Potassium.",
+      "source_hint": "Material Specifications - Potassium",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "The Potassium in LMNT's core formulation is sourced from potassium chloride.",
+      "source_hint": "Material Specifications - Potassium",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT's core formulation includes 60 mg of Magnesium.",
+      "source_hint": "Material Specifications - Magnesium",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "The Magnesium in LMNT's core formulation is sourced from magnesium malate.",
+      "source_hint": "Material Specifications - Magnesium",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Citric Acid is a common ingredient in many flavored LMNT options.",
+      "source_hint": "Material Specifications - Citric Acid",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Malic Acid is an ingredient in LMNT Watermelon Salt flavor.",
+      "source_hint": "Material Specifications - Malic Acid",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Malic Acid is an ingredient in LMNT Mango Chili flavor.",
+      "source_hint": "Material Specifications - Malic Acid",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Natural Flavors are common ingredients in various LMNT flavors.",
+      "source_hint": "Material Specifications - Natural Flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Natural Flavors in LMNT products are derived from fruits.",
+      "source_hint": "Material Specifications - Natural Flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Stevia Leaf Extract is a common ingredient in various LMNT flavors.",
+      "source_hint": "Material Specifications - Stevia Leaf Extract",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Stevia Leaf Extract is a zero-calorie sweetener.",
+      "source_hint": "Material Specifications - Stevia Leaf Extract",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Stevia Leaf Extract is a plant-based sweetener.",
+      "source_hint": "Material Specifications - Stevia Leaf Extract",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Cocoa Powder is an ingredient in LMNT Chocolate Salt flavor.",
+      "source_hint": "Material Specifications - Cocoa Powder",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Cocoa Powder is an ingredient in LMNT Chocolate Caramel flavor.",
+      "source_hint": "Material Specifications - Cocoa Powder",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Raspberry Powder is an ingredient in LMNT Pink Lemonade flavor.",
+      "source_hint": "Material Specifications - Raspberry Powder",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "Organic Black Tea Powder is an ingredient in LMNT Lemonade Iced Tea flavor.",
+      "source_hint": "Material Specifications - Organic Black Tea Powder",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT products are formulated to be sugar-free.",
+      "source_hint": "Material Specifications - concluding statement",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT products are formulated without artificial ingredients.",
+      "source_hint": "Material Specifications - concluding statement",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are single-serve sticks.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are designed to be mixed with water.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Raw Unflavored.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Citrus Salt (Lemon & Lime flavors).",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Grapefruit Salt.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Orange Salt.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Watermelon Salt.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Raspberry Salt.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Mango Chili.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Chocolate Salt.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Chocolate Caramel.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Lemonade Salt.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Pink Lemonade.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Electrolyte Drink Mix Packets are available in Lemonade Iced Tea.",
+      "source_hint": "Product Lines and Flavors - Electrolyte Drink Mix Packets flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water comes in ready-to-drink cans.",
+      "source_hint": "Product Lines and Flavors - Sparkling Electrolyte Water",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water contains carbonation.",
+      "source_hint": "Product Lines and Flavors - Sparkling Electrolyte Water",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water contains added electrolytes.",
+      "source_hint": "Product Lines and Flavors - Sparkling Electrolyte Water",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water is available in Sparkling Black Cherry Lime flavor.",
+      "source_hint": "Product Lines and Flavors - Sparkling Electrolyte Water flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water is available in Sparkling Grapefruit Salt flavor.",
+      "source_hint": "Product Lines and Flavors - Sparkling Electrolyte Water flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water is available in Sparkling Citrus Salt flavor.",
+      "source_hint": "Product Lines and Flavors - Sparkling Electrolyte Water flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water is available in Sparkling Lemonade Salt flavor.",
+      "source_hint": "Product Lines and Flavors - Sparkling Electrolyte Water flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water is available in Sparkling Orange Salt flavor.",
+      "source_hint": "Product Lines and Flavors - Sparkling Electrolyte Water flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water is available in Sparkling Pineapple Salt flavor.",
+      "source_hint": "Product Lines and Flavors - Sparkling Electrolyte Water flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water is available in Sparkling Black Cherry Salt flavor.",
+      "source_hint": "Product Lines and Flavors - Sparkling Electrolyte Water flavors",
+      "source_titles": [
+        "vitaminshoppe.com",
+        "vitaminshoppe.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder materials specifications product lines"
+    },
+    {
+      "claim": "LMNT's manufacturing facilities are Good Manufacturing Practices (GMP) certified.",
+      "source_hint": "LMNT statement",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "Some sources indicate an NSF-certified facility for LMNT.",
+      "source_hint": "Other sources",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "LMNT claims to test every lot of its products with third parties for heavy metals, bacterial contamination (including Salmonella, E. coli, and molds), and mineral content (sodium, potassium, and magnesium).",
+      "source_hint": "LMNT claim",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "LMNT reportedly receives a Certificate of Analysis (COA) from third parties, certifying test results.",
+      "source_hint": "Report",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "LMNT's multi-stage testing process includes testing raw materials upon arrival with supplier COAs, testing the bulk mix, and testing finished stick packs and sparkling cans.",
+      "source_hint": "Description of LMNT's testing process",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "LMNT states they test for flavor, texture, and overall consistency.",
+      "source_hint": "LMNT statement",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "LMNT asserts compliance with California's Proposition 65 for lead limits.",
+      "source_hint": "LMNT assertion",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "Certificates of Analysis for recent batches of LMNT Drink Mix and LMNT Sparkling flavors are posted on LMNT's website.",
+      "source_hint": "Information about LMNT's website",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "A review from April 2024 suggests LMNT does not undergo third-party testing.",
+      "source_hint": "April 2024 review",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "A dietitian's review from February 2025 notes that LMNT is not listed as third-party tested on platforms like Informed Choice or NSF.",
+      "source_hint": "February 2025 dietitian's review",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "LMNT products contain 300 to 450 milligrams of maltodextrin per serving, listed under 'natural flavors'.",
+      "source_hint": "May 2025 class-action lawsuit, LMNT website",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "LMNT is in the process of transitioning from maltodextrin to tapioca fiber as a flavor carrier.",
+      "source_hint": "LMNT website",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "An independent laboratory report from November 2024 indicated that LMNT Raw Unflavored Electrolyte Drink Mix tested positive for lead.",
+      "source_hint": "November 2024 independent laboratory report",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "LMNT addresses the presence of trace minerals, including metals, in naturally sourced ingredients.",
+      "source_hint": "LMNT statement",
+      "source_titles": [
+        "drinklmnt.com",
+        "garagegymreviews.com",
+        "drinklmnt.com"
+      ],
+      "query_context": "LMNT hydration powder safety certifications testing claims"
+    },
+    {
+      "claim": "LMNT offers hydration products primarily in two formats: electrolyte drink mix powders and ready-to-drink sparkling waters.",
+      "source_hint": "Introduction",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "LMNT products emphasize a high-sodium, zero-sugar formulation.",
+      "source_hint": "Introduction",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "Each serving of LMNT products typically delivers 1,000 mg of Sodium, 200 mg of Potassium, and 60 mg of Magnesium.",
+      "source_hint": "Core Formulation",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "LMNT products have a 5:1 sodium-to-potassium ratio.",
+      "source_hint": "Core Formulation",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "All LMNT products are non-caffeinated and sugar-free.",
+      "source_hint": "Core Formulation",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "LMNT products use stevia leaf extract as a natural sweetener in their flavored options.",
+      "source_hint": "Core Formulation",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "LMNT avoids artificial sweeteners, colors, and fillers.",
+      "source_hint": "Core Formulation",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "LMNT Recharge Electrolyte Drink Mix (Powder) comes in individual stick packs.",
+      "source_hint": "LMNT Recharge Electrolyte Drink Mix (Powder)",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "LMNT Recharge Electrolyte Drink Mix (Powder) is designed to be mixed with 16-32 ounces of water.",
+      "source_hint": "LMNT Recharge Electrolyte Drink Mix (Powder)",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "Flavored LMNT powder mixes typically include citric acid (and sometimes malic acid), natural flavors, and stevia leaf extract in addition to the electrolytes.",
+      "source_hint": "LMNT Recharge Electrolyte Drink Mix (Powder)",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "The Raw Unflavored LMNT powder contains only salt (sodium chloride), magnesium malate, and potassium chloride.",
+      "source_hint": "LMNT Recharge Electrolyte Drink Mix (Powder)",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "The Raw Unflavored LMNT powder has no added sweeteners or flavors.",
+      "source_hint": "LMNT Recharge Electrolyte Drink Mix (Powder)",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "The Raw Unflavored LMNT powder is Whole30-compatible.",
+      "source_hint": "LMNT Recharge Electrolyte Drink Mix (Powder)",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water comes in pre-mixed, carbonated 12 oz cans.",
+      "source_hint": "LMNT Sparkling Electrolyte Water (Ready-to-Drink Cans)",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water contains citric acid (and sometimes malic acid), natural flavors, and stevia leaf extract, along with sparkling water, salt (sodium chloride), magnesium malate, and potassium chloride.",
+      "source_hint": "LMNT Sparkling Electrolyte Water (Ready-to-Drink Cans)",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    },
+    {
+      "claim": "LMNT Sparkling Electrolyte Water offers the same zero-sugar electrolyte formulation as the drink mix powders.",
+      "source_hint": "LMNT Sparkling Electrolyte Water (Ready-to-Drink Cans)",
+      "source_titles": [
+        "drinklmnt.com",
+        "mensjournal.com",
+        "fueledbylolz.com"
+      ],
+      "query_context": "LMNT hydration powder product overview differences"
+    }
+  ],
+  "mixed_portfolio_flag": false,
+  "fact_count": 79
+}

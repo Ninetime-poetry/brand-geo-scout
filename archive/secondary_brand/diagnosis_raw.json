@@ -1,0 +1,33 @@
+{
+  "rps_detected": [],
+  "primary_rp": null,
+  "metrics_summary": {
+    "base_rate": 0.6,
+    "attribute_rate": 0.8,
+    "use_case_rate": 0.0,
+    "competitor_present": true,
+    "wildcard_present": false,
+    "overall_rate": 0.5294117647058824,
+    "source_top3_share": 0.15384615384615385,
+    "top_source": "healthline.com",
+    "use_case_split": false,
+    "absent_attribute_prompts": [
+      "hydration mix without artificial colors"
+    ],
+    "absent_use_case_prompts": [
+      "hydration powder for athletes",
+      "electrolyte drink for daily wellness",
+      "rehydration powder for travel sickness"
+    ],
+    "competitor_prompt_text": "Alternatives to Ultima Replenisher hydration powder"
+  },
+  "attribute_context": "hydration mix without artificial colors",
+  "missing_use_cases": [
+    "hydration powder for athletes",
+    "electrolyte drink for daily wellness",
+    "rehydration powder for travel sickness"
+  ],
+  "top_competitor": "Ultima Replenisher",
+  "brand": "LMNT",
+  "category": "hydration powder"
+}

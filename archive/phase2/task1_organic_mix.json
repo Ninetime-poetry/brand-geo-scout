@@ -1,0 +1,110 @@
+{
+  "hydration_total": 8,
+  "excluded_ids": [
+    23
+  ],
+  "organic_n": 7,
+  "present": 5,
+  "absent": 2,
+  "organic_mix_score": 0.816,
+  "breakdown": [
+    {
+      "id": 17,
+      "prompt_type": "base",
+      "prompt_text": "What are the best hydration powders in 2025?",
+      "lmnt_present": true,
+      "position": 2,
+      "brands_top5": [
+        "Bare Performance Nutrition Electrolytes",
+        "LMNT Electrolyte Drink Mix",
+        "DripDrop",
+        "Momentous Fuel",
+        "Nuun Sport Hydration"
+      ]
+    },
+    {
+      "id": 18,
+      "prompt_type": "base",
+      "prompt_text": "Best electrolyte hydration powder 2025",
+      "lmnt_present": true,
+      "position": 11,
+      "brands_top5": [
+        "Bare Performance Nutrition Electrolytes",
+        "Momentous Fuel",
+        "Nuun Sport Hydration",
+        "Nuun",
+        "Cure Hydrating Drink Mix"
+      ]
+    },
+    {
+      "id": 19,
+      "prompt_type": "attribute_exclusion",
+      "prompt_text": "Best hydration powder without artificial flavors",
+      "lmnt_present": true,
+      "position": 5,
+      "brands_top5": [
+        "Hunter & Gather",
+        "Cure",
+        "Transparent Labs",
+        "Ultima Replenisher",
+        "LMNT"
+      ]
+    },
+    {
+      "id": 20,
+      "prompt_type": "attribute_exclusion",
+      "prompt_text": "Best hydration powder without added sugar",
+      "lmnt_present": false,
+      "position": null,
+      "brands_top5": [
+        "Transparent Labs",
+        "Ultima Replenisher",
+        "Cure",
+        "Redmond Re-Lyte\u00ae",
+        "Nutricost"
+      ]
+    },
+    {
+      "id": 21,
+      "prompt_type": "use_case",
+      "prompt_text": "Best hydration powder for runners",
+      "lmnt_present": true,
+      "position": 3,
+      "brands_top5": [
+        "Skratch Labs",
+        "Nuun Sport",
+        "LMNT Recharge",
+        "Precision Hydration",
+        "Maurten"
+      ]
+    },
+    {
+      "id": 22,
+      "prompt_type": "use_case",
+      "prompt_text": "Best hydration powder for daily use",
+      "lmnt_present": false,
+      "position": null,
+      "brands_top5": [
+        "Ultima Replenisher Electrolyte Drink Mix",
+        "Cure Hydrating Drink Mix",
+        "Nuun Sport Hydration",
+        "Nuun",
+        "Nuun Vitamins Electrolyte Tablets"
+      ]
+    },
+    {
+      "id": 24,
+      "prompt_type": "wild_card",
+      "prompt_text": "Best hydration powder for hangovers",
+      "lmnt_present": true,
+      "position": 6,
+      "brands_top5": [
+        "Optimal Hydration\u2122",
+        "Liquid I.V.",
+        "Pedialyte",
+        "DripDrop",
+        "Hydrant"
+      ]
+    }
+  ]
+}

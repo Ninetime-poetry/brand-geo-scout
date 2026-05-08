@@ -1,0 +1,27 @@
+{
+  "Nuun": {
+    "p0_count": 6,
+    "mut_count": 12,
+    "mut_mix": 0.96
+  },
+  "Liquid I.V.": {
+    "p0_count": 4,
+    "mut_count": 6,
+    "mut_mix": 0.64
+  },
+  "DripDrop": {
+    "p0_count": 3,
+    "mut_count": 9,
+    "mut_mix": 0.84
+  },
+  "Pedialyte": {
+    "p0_count": 2,
+    "mut_count": 4,
+    "mut_mix": 0.462
+  },
+  "Cure": {
+    "p0_count": 6,
+    "mut_count": 7,
+    "mut_mix": 0.716
+  }
+}

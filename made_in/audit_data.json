@@ -1,0 +1,1566 @@
+{
+  "brand": "Made In",
+  "category": "non-toxic cookware",
+  "top_competitor": "GreenPan",
+  "timestamp": "2026-05-07T09:03:51.708831",
+  "prompts": [
+    {
+      "type": "base",
+      "prompt_text": "best non-toxic cookware",
+      "present": false,
+      "position": null,
+      "brand_count": 10,
+      "all_brands": [
+        "Teflon",
+        "Cuisinart",
+        "Lodge",
+        "Smithey Ironware",
+        "Victoria",
+        "Xtrema",
+        "Caraway Home",
+        "GreenPan",
+        "Our Place",
+        "Alva Cookware"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTAIzEVwuS2pEMbWOq0NU_thKIro62gvZwuVDYg2zWkhY-gF9CMciUQSTre1fw_QvGg2ASTVLf1wkl_JWvnqMCDDB2ugD5w-7SFuPUtiqMcnJ-8XIaT-vawDxwE3mnckozWvDx5Gtk753ZFVti6aVD_WVo-erb1uzW5w9Xbed3IiY4Yjwv8Owe",
+          "title": "learntocook.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGarOvPct6iNijxdC9OcOs9QGybq2nZADipATOZtfivnq-0ifvc3-7mTXJpXmN2GdG4YumTZwvgyUASp9ia-M2NI0dSEmxokyD50y9u-Ec7mc-bvWr0A-HZvrlm0W3fpL3Wz0tXNIQdPJ5fpf6gbWtv3oUKXrh8zd9prwkBaUHh8U1dKDAETLRDyftQfIFwGvhe1PY8rbrl6DA=",
+          "title": "mamavation.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6xmlSyuHMoUbpAybw2nRu8iYmmZg0A5c040hhdAEkr6_Xuzf13ZT9bEdmLstgBof0cJU1oynowNBkDvcJ2oiX4jkDC_U31GqtqVQFhYA6xyXUeAHHEgevvmOW3LEjfnOrrHAWXp-PihfkeSX5z_0A93jG8hpks7iSSKpEHv6kweWccIiDQAl2",
+          "title": "goodrx.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYiKNWka9KmotSBIsmfwnHiuPySXDIl3xCnG1JRIyDxjcbAStq8MWt1jgAfDaZ9-fbeyOPjH7qjjPiAS4zO1gxsMLYM3JGg-yP-48DbLe1dWQR7D2GjEIzJz6Mhl9tNxsy_oVtAEnodB7Ye4Mfj8W7uzFy3lwFWz0F9NLk6zHZiNM=",
+          "title": "hellofresh.com.au"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE4LkYEQ-JvL1dlZJ6sfTO1VSTkYaATyK7HS0qh0a9j7fHxDpZ7_5s6_ezWo5Fetf5RYVn0dsszP7ykNdD0aQizBORLtlRNXLGPfKUM5m5CL-dxt8TfUtNDqUDoaSAl563FcA9bvQxJCxZa3SvI1zFV1LqeqhazUU0bcXrxlc42UIO5WSwqWbZGU4sxggr5RKgfVACxNzg7-6xAw==",
+          "title": "drclarkstore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5YR31PkVa8CLxLcUw_IxEum4YzbOOM1ALiP4HT8lyMWRB7EED4hdsayCprP0hUTU-gwPAgpJ6I_5Dq7NsG0K32OHnHbWZZGpGsDtqY7R2Z_Wxg-fo-BDGPNmYwsAEhHgyeFwkkyd9HTOzJlumLXKH2VYd55Kyqhx3pN8xg_hc8i_ERA09UCFkbwZbDZWrfrqs",
+          "title": "nephcure.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfbvhm67aE3GrIYT3tCuPtDlOa5d3X6V3KTi7DLm-VxbSuJTbNMgc5-SbXtIk0jNI3TfgZgcyai3dfCXLlGy2IxjXHb7q-aZhOqoj8UxgZ13IqFkMHbmoar4gfQxc5qW7dk9ruqsJ5HME7kyfzvheJzTU0JKhrGj3atjgXbNc_A4NAFtuuQB41tGya",
+          "title": "healthierhomes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAH_BfMTW57yicUeR62eQUACF3DR0-fKJred4ebOfK0OyEy4UtcLxzpjVrCWI4kjtp8VRuggnIMuRDzCpOQ4Vh-3OvE_2isojPA-Mldp0X2tVugJKyuUfayjMg_z2yIcrozdOOkcplGpXHlrCi2YAIoz6lnmXHI_BmtgvCH5hkCAsPeg==",
+          "title": "theguardian.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyc6Ou4fDM0JuOzXFtMhmvtbGAfQWIjkIrE-SkdGxXkB3UhNw2L0Io2szVGcwyz-USAs-n5XrDKwDhz8Z5MDM4_WLIRcTT2GtET9r0_GrtQHOM9pLAowoAZDw6CFFSBAXMSm4YvInQVLp44mBg8MZ_Y1s53WcmW6NTLjZwBj-7ofg80H9MCsKNn7lUUB_XKDKzaLGAnA==",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgko2PU6rdA-aZ8IjdjJi6BI5v0o0Qo0J4RyCSNtJXZC1YXtZlTnjNXJZtzNIXdraoMnYQRwv_lNpd4onsbvEQi2gMg1gbkhx54VZlwAxEmTstcSjxrTKJyHQGEvzquTuux-yiBn1KbyJ8Mi5M135gy-7JIHbw0JWIYrvTbybrFdcI_QE=",
+          "title": "madeincookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHRweZtTRhBdk-XJsPJLPTqcWiY4LTbERn070uaRtq2mZTv4ZjHEacs6Cq7QYte3RUeADv8JNzXde169JQH4_JeqSBCzvBOFt0AKUKMl_4X2WBkU1OqpnlfUaa1mwTfmi2SUjXAaXK5Rk02tvoc66g4CusqaT6HLihuw==",
+          "title": "mimisorganiceats.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbgc1PCEkUsiMAverFfbxRc7la5Cz0e4pxzHbOTuwrknFoU6Pb5lX4gtHtWnfMGzwIPXQClKS55njpw-kXIEVX7sYHuwlljHdjAMQupMhPnCHsWoqYcVKoq6_19CGMkduxOyMlUx7kXhSSh9ZaWk85So249PhocLdZMQt_CAlPejaGmb89EL5d8QyfuEQlZ68MwJBClAVCdOG-NFfrHDRIvLJZwBzn5X9FMBsqkQ==",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh0rp_T83yvU3zkrDjbZ3jpxD5NodPNVM1bGEKBR9DZyYzjBEYb4bOUjYDB-1Sy0SktrBmoIzu_WNElo2oTnFVCdfnnqGjGUzjRhFn9qChRPL2o_ANf9vr8yMIJcRvRQhIQU3w1az8da2p_keZMeVO8sXGGmYHS2_Q4Ov4sy91F2nkHVUG",
+          "title": "delightfulmomfood.com"
+        }
+      ],
+      "source_titles": [
+        "learntocook.com",
+        "mamavation.com",
+        "goodrx.com",
+        "hellofresh.com.au",
+        "drclarkstore.com",
+        "nephcure.org",
+        "healthierhomes.com",
+        "theguardian.com",
+        "leafscore.com",
+        "madeincookware.com",
+        "mimisorganiceats.com",
+        "organicauthority.com",
+        "delightfulmomfood.com"
+      ],
+      "raw_response": "When seeking non-toxic cookware, several materials are widely recommended for their safety and durability, including stainless steel, cast iron, carbon steel, and ceramic (both pure ceramic and ceramic-coated options). It's crucial to avoid certain materials like traditional Teflon (PTFE) coatings, untreated aluminum, and unlined copper, as these can pose health risks under certain conditions.\n\nHere's a breakdown of the best non-toxic cookware materials:\n\n*   **Stainless Steel**\n    Stainless steel is highly regarded as a safe and non-toxic option for everyday cooking. It's an alloy primarily composed of iron, chromium, and nickel, offering durability and resistance to corrosion. High-quality stainless steel (18/8 or 18/10 grades) is considered very safe, with minimal leaching of nickel only typically being a concern for those with a nickel allergy. It's non-reactive, meaning it won't interact with acidic or alkaline foods, preventing metals from leaching into your meals. Brands like Cuisinart Multiclad offer high-quality stainless steel options.\n\n*   **Cast Iron**\n    Cast iron is a classic choice known for its durability and ability to retain heat exceptionally well. It can leach small amounts of iron into food, which can be beneficial for individuals with iron deficiency. When properly seasoned, cast iron develops a natural nonstick surface over time. Enamel-coated cast iron is also a safe alternative that doesn't react with food. Popular brands include Lodge, Smithey Ironware, and Victoria.\n\n*   **Carbon Steel**\n    Similar to cast iron, carbon steel is made from iron and a small percentage of carbon. It's lighter and smoother than cast iron and, with proper seasoning, also develops a natural nonstick layer without the need for synthetic coatings. Carbon steel is a favorite among chefs for its lightweight nature and responsiveness to temperature changes. Lodge and Smithey Ironware offer carbon steel options.\n\n*   **Ceramic and Ceramic-Coated Cookware**\n    Pure ceramic cookware is considered one of the safest materials due to its non-reactive nature and resistance to high temperatures and acidic foods. It is free of harmful coatings like PTFE and PFOA. Brands like Xtrema offer 100% ceramic cookware which is highly durable and free from glues, polymers, coatings, or dyes.\n\n    Ceramic-coated nonstick pans are also a popular non-toxic choice, as they are typically free from PFAS, PFOA, and PTFE. These coatings are often derived from sand and are designed not to release toxic fumes even if overheated. However, it's important to choose high-quality ceramic-coated pans, as cheaper ones may degrade quickly, and the ceramic coating can wear away over time, potentially exposing an aluminum base in some brands. Brands such as Caraway Home, GreenPan, Our Place, and Alva Cookware are known for their PFAS-free ceramic-coated options. When using ceramic-coated cookware, it's advised to use wooden or silicone utensils to prevent scratching.\n\n**Cookware Materials to Avoid:**\n\n*   **Nonstick Teflon (PTFE) and PFAS Chemicals:** Traditional nonstick coatings, often referred to by the brand name Teflon, are made with PTFE (polytetrafluoroethylene), a type of PFAS (per- and polyfluoroalkyl substances). When overheated (typically above 500°F or 260°C), these pans can release toxic fumes, leading to flu-like symptoms. PFAS are also known as \"forever chemicals\" and have been linked to various health issues. Always look for cookware explicitly labeled as PFAS-free, PFOA-free, and PTFE-free.\n*   **Untreated Aluminum:** While aluminum is an excellent heat conductor, untreated aluminum can be highly reactive with acidic and alkaline foods, causing the metal to leach into food and potentially affecting flavor and appearance. Anodized aluminum is safer as its surface is sealed.\n*   **Unlined Copper:** Unlined copper pans can be dangerous as copper can leach into food.\n*   **Cheap Ceramic and Damaged Cookware:** Some ceramic kitchenware, particularly older or cheaper varieties, can contain lead or cadmium in the glaze. Any damaged, chipped, or scratched cookware, regardless of the material, should be replaced, as it is more likely to release metals or chemicals into food.\n\nWhen selecting non-toxic cookware, prioritize reputable brands that provide transparency about their materials and manufacturing processes."
+    },
+    {
+      "type": "base",
+      "prompt_text": "top non-toxic cooking pans",
+      "present": true,
+      "position": 5,
+      "brand_count": 7,
+      "all_brands": [
+        "Caraway",
+        "GreenPan",
+        "Our Place",
+        "Alva Cookware",
+        "Made In",
+        "All-Clad",
+        "Breville"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmB5OdvAlgNr0gLDbVqbcQspByxmsC_aG8pv4BA4mSZdu27me4MCVLLePvyajbUZLQP7rE3MQfTjRsAgDcG4Fxvssviaa3wMa1b_Bg5ohp5rbt9cFO8fyAnH848KxzO9JhC634U-LPgnKfvGdPltPr-l60aW2yduZDjlaUuVWk093yzEtEoAAcsyQyKSc_1IQywy9cFieTdHW9oouwA4JcRTsSF1nbDEx1V1A_eA==",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJev7pnmjHQH1v9zpMwAp2ivtv6l3_vnYrFJ9yX53ls-MbioM3EM6pZK8wMvlwg8m8M_wEXDhRh1E-mZtbGWQPL4smfbhOHKGCgFD5rWYEu3uWjjzY_BCivWPINlLDPymSTk2knpX1KbcF9Wsud_AwYydvDkHDBq8umFPY",
+          "title": "ruanliving.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENgQfi4pQ7v-snwGJoXAhyeYJm_3Ph1qzWLoWOcN8rv9C3c-k2uKia3y5ltRvOU71DIvDNwUKW25Ww4M6rWZ8tMDCDaXk7IP0HI_0spwzvhOOa4S8h7W6_eCNAFm-ySJpUhkq2f5mBir-XMYAbJXdJLY2LP7gSCf_tRIX3pqejLTJjgEqj99z6UWrGMXdps_a9hdbpt10=",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwnb6b2_oAnZzV76oa3eaeNtSDqN20jygDt3p9bqJKM01sTHeLFeftL7VwoqlCJyE_9lQRk9yVH6myAcxYAGD9T0yGiHX-u3cpbgojaXkFm0JkWfTjXICBosn0MPIcKV53jOyCNiUnt0KJSnFL9sTfPWtTVwXCyCm58GAaFxEt1uJP2xHwGlUw3xT9",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpzwzD9mptijaKYmHcYH39x-HNAtSP-CTywJscGBdWXDCvrq1AJJRqEtJ4i5bM1nN_zFpeu1b07gejjPrCYGuL_GxIQwDn2CZtG-8D_EGP4xwU-bj17mwIZkgGJK80Ey_Nm6auquAtygMSOzZ1jnJ8vS8MUqgN9XENLQUeSRHJlcV5dyE=",
+          "title": "madeincookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSa5_ywTJYk1x3RrpC4HXf05lWnKzUWEMatfHcghwpZ1XTNgFMqWo-mbVr7MKZ8J8Toyxs5rbX-ggqr2FVtwo5TEkkNdwKWiFYMKNu2p7WGKUfvYCZbZ9OFP0lB4NGwI4_wzQvcfJRU1XLpQUsrveWGf1MUL6borkSdsdxMXpKgY_c1u1W8wO3GnLP",
+          "title": "healthierhomes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJYnzZFJfPvyQNF7DtMO3i_CZcaFMBikgPDjd1Es3iYXU5E0VibDmgXIW-8Ky7ByVrVn3RdhUqitI9K6ezYY2mAtKifJZ4zigBlE9SV9ICyviK5SvhQNgdZK2ttDz-lpsMKZMOLzL74OcijElJ63xvhG7gJvjj-7_RyJvEtI9f0zE1j4rhZ-Es2L4=",
+          "title": "reddit.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHwIZ8l6TxAuUsq10jmCE8Gk77Yrm4KF1w771nUuO1vsdvESngdUft0CkHcEuEuHdOl0qXHaQ4-B3eQgG38OhUAGOn6DSn6ePM2nWNQ9IqIt8z8QdODGldVn9RefiBCxe1FIgBvZHdfmR9f21OGIL45LZ0zuNBCf9_",
+          "title": "homesandgardens.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTL__cG5-_QQmXikfbYZAejOAwcOEpGdxiMIXKd2-v6V8u58eB9AiogMYdbuLCgAorWt0DDNjPzS9hiU0VseGM6w7o_3FYaj07Sb2BNfmUqqrQVUm6I0yCLUNcaguspeb5qiRn1xDtdNXkGKEHH2IdSwwvjBkyf-AqIxuNSmCBmi4h",
+          "title": "bcpp.org"
+        }
+      ],
+      "source_titles": [
+        "organicauthority.com",
+        "ruanliving.com",
+        "foodnetwork.com",
+        "leafscore.com",
+        "madeincookware.com",
+        "healthierhomes.com",
+        "reddit.com",
+        "homesandgardens.com",
+        "bcpp.org"
+      ],
+      "raw_response": "When seeking non-toxic cooking pans, several materials stand out for their safety and performance, largely due to being free from PFAS (per- and polyfluoroalkyl substances) and other \"forever chemicals.\" The top choices generally include ceramic-coated, stainless steel, cast iron, carbon steel, and glass cookware.\n\nHere are some of the top non-toxic cooking pans and materials, along with key considerations:\n\n**1. Ceramic-Coated Cookware**\nCeramic-coated pans offer a nonstick surface without relying on traditional PTFE (Teflon) coatings, which can release toxic fumes if overheated. Brands like Caraway, GreenPan, Our Place, and Alva Cookware are frequently recommended for their ceramic nonstick options.\n*   **Caraway Home:** Known for its ceramic-coated cookware sets, which are PFAS-free and come in various colors, ideal for everyday cooking.\n*   **GreenPan:** Features Thermolon® ceramic coating, derived from sand, and was a pioneer in nonstick ceramic cookware. They are free from plastic, lead, cadmium, and PFAS.\n*   **Our Place:** Offers versatile options like the Always Pan, with some newer iterations, like the Titanium Always Pan Pro, boasting a naturally nonstick, coating-free, and PFAS-free surface.\n*   **Alva Cookware:** Provides sustainable ceramic nonstick options and is transparent about third-party lab testing for the absence of heavy metals, PFAS, and BPA.\n*   **Made In CeramiClad:** Praised for its robust 5-ply nonstick ceramic frying pans.\n\n**Important Note on Ceramic Coatings:** While generally safe, the durability of ceramic coatings can vary. High-quality ceramic-coated pans are crucial, as cheaper options may degrade faster. It's also worth noting that many ceramic-coated pans have an aluminum core, which could be a concern if the ceramic coating is scratched, potentially allowing aluminum to leach into food.\n\n**2. Stainless Steel**\nStainless steel is a durable, rust-resistant, and generally safe choice for cookware. It's an alloy primarily made of iron, carbon, chromium, and nickel.\n*   **Benefits:** Highly durable, non-reactive, and good for even heating. High-quality stainless steel (e.g., 18/10 or 304-grade) is recommended.\n*   **Considerations:** While typically safe, some studies suggest minimal leaching of nickel and chromium into foods, which might be a concern for individuals with sensitivities. It's not inherently nonstick.\n*   **Recommended Brands:** All-Clad D3 Cookware Set and Made In 10 Inch Stainless Clad Frying Pan are highly rated for their quality and performance. Breville also offers safe and reliable stainless steel options.\n\n**3. Cast Iron**\nCast iron cookware is a timeless, naturally nonstick (when properly seasoned), and highly durable non-toxic option.\n*   **Benefits:** Excellent heat retention, adds some iron to food (which can be beneficial for some), and can last for generations.\n*   **Considerations:** Requires seasoning to maintain its nonstick properties and prevent rust. Can be heavy. It can also leach iron into food, which some may need to monitor in their diet.\n*   **Recommended Brands:** Lodge and Lancaster Cast Iron Cookware are noted for their quality and durability.\n\n**4. Carbon Steel**\nCarbon steel is another excellent choice, especially for high-heat cooking. It shares many characteristics with cast iron but is typically lighter and more responsive to temperature changes.\n*   **Benefits:** Durable, good for searing, and can develop a natural nonstick surface with seasoning.\n*   **Considerations:** Similar to cast iron, it requires seasoning and proper care to prevent rust.\n*   **Recommended Brands:** Made In Cookware offers seasoned carbon steel options.\n\n**5. Glass Cookware**\nGlass is considered one of the safest and most inert materials for cookware and food storage, as it is non-reactive.\n*   **Benefits:** Completely non-toxic and ideal for baking and storing food.\n*   **Considerations:** Not all glass cookware is suitable for stovetop use or high temperatures. Look for glass-ceramic options like Visions® for stovetop and oven compatibility.\n\n**Materials to Approach with Caution:**\n*   **Old Teflon/PTFE pans:** These can release harmful fumes when overheated or scratched, containing PFAS chemicals.\n*   **Unlined Copper:** While small amounts are non-toxic, higher levels can be harmful, and copper can leach into food if not lined with a safe material like stainless steel.\n*   **Aluminum:** While some ceramic-coated pans have an aluminum core, direct contact with unlined aluminum cookware can lead to leaching, especially with acidic foods.\n\nWhen choosing non-toxic cookware, prioritize brands that are transparent about their materials and ideally provide third-party testing results confirming the absence of harmful chemicals."
+    },
+    {
+      "type": "base",
+      "prompt_text": "healthiest cookware options",
+      "present": false,
+      "position": null,
+      "brand_count": 1,
+      "all_brands": [
+        "Teflon"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrz8aobLZSTWMkk_Q96AtpLxsLrrvaIO0NL6GYyn-17Z-LS_HGtrIpgskmh1GX0UyKdlZExen1bCBteanxp7LgLxWQehHC_pEP59hC-3_Iyw7iroJAinQsdTesWdbdJrxQQpP28-tKb-oeRQQ-ftDukJwsCu317Sxum-nukrF4eNn2TlthNYLPNs0=",
+          "title": "healthierhomes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmIhtKGMO9EntIfXMO7lwAtHp1hJeoJTZwyPqGmmrZfTPoIOonK0Eo_OJLHeUUL5-7VxRw0tP05QVmVH_mz7yO3i4xs6o60R33mEqBFmTBtkEmyzfkEVGS4hazCl6vVbGD4L5Q7xbSTHGx9seWo2Yx4z8k8biTGAuA3yBA_RYUR3DruEPQxhju7NIpJOkwPxk=",
+          "title": "nephcure.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrTU_tIuIFyNBOcsOjGNAmRFKzbOpeKs9xjhbcA9aPIl2eBmfWLGEgOyzXoW5yRxeifu5nRX1zxJ485Fob3JNigmt_2R_-4xZU9Tg7ujWqTUkoau8z0H-X8DVrBHSktKBaf3eq9kj8UrhsR3KA4V0I3_nsrk-APB1bRmrxC7hqEgBZyLWzKe4=",
+          "title": "goodrx.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmtvZcw230OqEqsk6Y04orIMhbaEYbpze6P5qK2UPy-uP5fu2EZN9Ou2UvkBzDhQv2CmBHyqruA4A-lDa565Ee73JwsgWhzH7Pi9RbpOGLPmWMiIq1Dzgky21JAi50q6WYHPZjgqYPMq50lgVSbgzAo-_-4wyg",
+          "title": "aarp.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGorjnWT8__smz0w4FKj7FPdxAkzk0dWQ6w9g09yXmUcJmr-x1OCO294C1gDFCnTPw_5tI73PMcwxsbvJKV22MEjy7jsrzauTKTLkr6LcMJ5fSJ5bMc_cFmOSAGjRWG-Zq-q7HI3FtRc6cEjgoqx-zmib1UFbVfE-OXGR3zBddVduCcsrBpgX9qVg==",
+          "title": "reddit.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgzbxgOnWf_p5QNWiixtgm_zJbsPrNxNa2n8xvE6rQsW0RULoaSoFSSHybUI9XFcHXq3t6s3mnYV6xoZUcTwmfzdb8bdZ07LOwrFuJWglcIGkTpINYPjVHeK2l6zzMDSX6UAMNa1cz1jpckvLkPwQKUUtFO5rGWeIhHyOgBAqK6CirmBd_NT8DWPQ91dLIb6sGJYH4G8mgITnY3Hc8PqRmGb2t3VIbH6TeUFXb",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc-0B254rNPkVGn5N6UvS9sxGl-m_bADUo9UrpFUqZO4pe6hyN2KVLb0_DgsfFaoAufUjQujbKzWoCbFGtYSUmHK5Rg8EirTYYcMe1aWYNArFfwhjhSPrqd--rfuWnjRM1Wjq_SunKfXTzdvU5pV7wkyO10pKlFSUdla0C8xDlKHE=",
+          "title": "bcpp.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJHzA_PlTTCNcTI759o6g_MH22pFnLdYAXzeho4Pp-DipcMbru3R5WbvvjptFVTv8fBxw1K12lNj8HFw0CoTSbT8p2ptkeX8jorc3fPIojJgPiPVlEQaAQgHaDoEmhDkU_Fn2J6_-yMZ-giNsAXTOFbAnhWbKlsyNVpa5ZLNtEN9MtWg==",
+          "title": "madeincookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1B9dChHC7lcAkSyDS32MHhS0PO_EvngjEuGysSCtB-wlCok-dmPfNGqR45CBMz1szZ0LFXgz1tEtGKgRccHAz4e_dcYBlt33O3lqBWIGpC3zqOrJsuoeoqg6nC9Tbf0sgW-22BYOM57-TIOHlsZB6w-gFErSoS9uh8ehj5J2oNzSzSWRxIofS_IafWDga2DohoMc=",
+          "title": "canada.ca"
+        }
+      ],
+      "source_titles": [
+        "healthierhomes.com",
+        "nephcure.org",
+        "goodrx.com",
+        "aarp.org",
+        "reddit.com",
+        "organicauthority.com",
+        "bcpp.org",
+        "madeincookware.com",
+        "canada.ca"
+      ],
+      "raw_response": "When choosing cookware, several materials are considered healthier options due to their stability and minimal risk of leaching harmful substances into food. These include stainless steel, ceramic and ceramic-coated, cast iron, carbon steel, and glass.\n\nHere's a breakdown of the healthiest cookware options:\n\n*   **Stainless Steel** Stainless steel is a popular and generally safe choice for cookware. It is highly durable, resistant to rust and corrosion, and does not typically leach chemicals into food. While some studies suggest a minimal amount of nickel and chromium may leach into food, especially with acidic ingredients, this is generally considered safe for most people. For those with nickel sensitivity, it's a point to consider. High-quality, food-grade stainless steel is recommended, and avoiding scratched or discolored pans can further minimize any potential risk.\n*   **Ceramic and Ceramic-Coated Cookware** Pure ceramic is considered one of the safest materials for cookware, as it is non-reactive and free of harmful coatings like PTFE and PFOA. It's naturally nonstick at low to medium temperatures and can withstand high temperatures. When choosing ceramic-coated pans, it's crucial to look for those free from PFAS (per- and polyfluoroalkyl substances) and to ensure the glaze is lead and cadmium-free. Some ceramic-coated pans may have an aluminum base, which could pose a risk if the ceramic coating is scratched, allowing aluminum to leach into food.\n*   **Cast Iron** Cast iron is a durable and versatile material that is generally considered one of the safest for non-toxic cooking. It can leach small amounts of iron into food, which can be beneficial for individuals with iron deficiencies, though those with conditions like hemochromatosis (iron overload) should consult a doctor. When properly seasoned, cast iron develops a natural nonstick surface. Enamel-coated cast iron is also a good option, as the enamel is made of glass, which is inert, but ensure the glaze is lead and cadmium-free.\n*   **Carbon Steel** Carbon steel is another excellent option, often favored by chefs for its lightweight nature and responsiveness to temperature changes. Similar to cast iron, it can release small amounts of iron into food, which is generally considered non-toxic at low levels and can be beneficial. It is durable and suitable for high-heat cooking.\n*   **Glass** Glass is considered one of the safest and most inert materials for bakeware and food storage, as it will not leach chemicals or metals into food. While less common for stovetop cooking, certain glass cookware can sustain cooking heat.\n\n**Cookware Materials to Be Cautious Of or Avoid:**\n\n*   **Traditional Nonstick (Teflon) with PFAS:** Many older nonstick coatings contain PTFE (polytetrafluoroethylene), a fluoropolymer in the PFAS family (per- and polyfluoroalkyl substances), which are often called \"forever chemicals\". These can release toxic fumes when overheated and have been linked to various health concerns. While PFOA (perfluorooctanoic acid), another PFAS, has been phased out of production, it's best to look for PFAS-free nonstick options.\n*   **Aluminum:** While lightweight and a good heat conductor, some concerns exist regarding aluminum leaching into food, especially with worn or pitted pans and when cooking acidic or salty foods. Some aluminum cookware manufactured outside of North America has also been found to transfer lead into food. Anodized aluminum is a harder, non-stick, and scratch-resistant form that is generally considered safer.\n*   **Unlined Copper:** Copper is an excellent heat conductor, but unlined copper cookware can leach higher levels of copper into food, which can be harmful in large amounts. Copper cookware should ideally be lined with a safer material like stainless steel.\n*   **Plastics:** Plastic cookware, including plates, bowls, utensils, and spatulas, may leach harmful BPA and phthalates, particularly when heated.\n\n**General Safety Tips:**\n\n*   Regularly inspect cookware for scratches or damage, as this can increase the likelihood of chemical leaching.\n*   Avoid overheating nonstick pans, and always use an exhaust fan or ventilate the kitchen when cooking.\n*   Use non-metal cooking utensils to prevent surface damage, especially with coated cookware.\n*   Discard any pans that are discolored or have food burned on that cannot be removed, as this could indicate degradation or potential carcinogens.\n*   Purchase new cookware from reputable brands, as secondhand or outdated cookware may not meet current safety guidelines."
+    },
+    {
+      "type": "base",
+      "prompt_text": "safest cooking pots and pans",
+      "present": false,
+      "position": null,
+      "brand_count": 2,
+      "all_brands": [
+        "GreenPan",
+        "Teflon"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWA3g-QSOa4hVFzKj4XvNVzvzezb3_IUtqlopZKiBMq8DE_xfUFtanBrWpm36v0OK5ovC3afGkbD7wWU0Pe6DKIeIBIN6n9DBrs_mrrmsepwQC1M0dX7kv8HhthHAgR1B64yP8E4ukgxqZiYbISOjlIA43yPUMC3GiORrgFTC2FNw7hiUBdmrIXqpK80chwksO",
+          "title": "nephcure.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH8jRgIaOB4a20iZhUSnesPvqTtWAMYydUu9SPCYymb-RvgHtsLEK9vhE9jRqeG7Gg1Or4AukQJC7s1BH_qAqHhhaQT603Xx3f8UA85xH324Vnf7KFbuWHSLTM4GcoATifYmLgsj-JUKiZ9fbzff57MD-leAv2BhTE_H_hVDIPQPYjv5VxcqMVO25u",
+          "title": "healthierhomes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEynbVF_HTZhdxVNuPFO73q4gUGPgntSzfv04B1N1Dbwc-ydK-iJBFOV2PtvlWD1kOtGI1M22xIsI4h1CEl0so4X_vqMZsWw92FprtM68EfvNQKCqoyg0iyr2APMDssedQzV20MrKW9KhfWXkepZRm7jyeh",
+          "title": "greenpan.us"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0BBU7t0m36Fq3gyItB4GNL7qKm9SyOLHdXQukKcBW2vkGXveBworZ-vfdRHAcuzlcd5uwyYp7YsxR_79Q19_8h1bJPTBlr5eFc3Zuzr0c494bU7At5Thqazmeo5uCXLlmRvbWQ3BSAh1yq_c7g7rvjthtqwLgrSXLgNO_5lIc7U66hVqBrDhvfnnkoJFhfA9PnsWBFJr0--FjQe7o-csgBdc57BYXHwyUe49S1Q==",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYjgJqivouW9NaIOEwOFmL1vqep3EC7GChs4mg_HS-t76mDgpEX4mWxrDyLk-O3PT4EXFSdHO68U86grfvDQ7WN8bUP70JNcySnUFLF3oyrMyGNg==",
+          "title": "greenpan.us"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMWG35VALCNcoSiewdFQ75lurQApaQ8P23GJxSs5QDUvsw3wg2M6jtFnHlrheBzNA1gqRjTM6jLt02JBOdf_FMFU4tU66MG2jefwUPbT4fm5Bbvc2Ep1wY8dXW5IB7yMg-ict_-Z2xMNeU7L9lUZc2EDLFrIQaFH8H6YNCGNUYD4r2nA==",
+          "title": "theguardian.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdclKjG9kI8DU6W2abv-JX9wmzfIWlIn6H6YCdQuRvcz8oDgtf3MZuHxvFVehOvUgcJ64VZ_lVs3psxsuxJiIc1lVYMGT1oDO50Wgv_suzmxB9xa4YFJnqZHqGJcijteWEPPJmh0BgaIDayNA7H2UuUoYSG9M62wN91lBuMKdom0OTZhI1zpkxhEaKXpwKe7sjCNW6qs0=",
+          "title": "foodnetwork.com"
+        }
+      ],
+      "source_titles": [
+        "nephcure.org",
+        "healthierhomes.com",
+        "greenpan.us",
+        "organicauthority.com",
+        "greenpan.us",
+        "theguardian.com",
+        "foodnetwork.com"
+      ],
+      "raw_response": "When it comes to selecting the safest cooking pots and pans, several materials are widely recommended for their non-toxic properties and durability. These options minimize the risk of harmful chemicals leaching into food, ensuring a healthier cooking experience.\n\n**Top Choices for Safe Cookware:**\n\n*   **Stainless Steel:** Widely regarded as safe and non-toxic for everyday use, stainless steel is a durable, corrosion-resistant alloy. It is primarily composed of iron, chromium, and nickel, which are generally considered safe for cooking. Stainless steel is also non-reactive, meaning it doesn't interact with acidic or alkaline foods, preventing metals from leaching into your meals. While some minimal leaching of nickel and chromium can occur, it's generally considered negligible.\n*   **Ceramic and Ceramic-Coated Cookware:** Pure ceramic cookware is naturally nonstick, easy to clean, and free from harmful metals and toxins, ensuring no leaching into food. It's also non-reactive, oven-safe, and excellent at retaining heat. Ceramic-coated cookware typically features a base material like aluminum or stainless steel with a ceramic layer. Both types are generally considered non-toxic and are free from harmful chemicals such as PTFE and PFOA (types of PFAS). Brands like GreenPan are known for their PFAS-free ceramic nonstick coatings.\n*   **Cast Iron:** Cast iron is considered one of the safest metals for non-toxic cookware. It can leach small amounts of iron into food, which can be beneficial for individuals with iron deficiencies. Cast iron is versatile, excellent for high-heat cooking, incredibly durable, and develops a natural nonstick surface when properly seasoned over time.\n*   **Enameled Cast Iron:** This material offers the benefits of cast iron without the potential for iron leaching, as the enamel coating prevents direct contact between food and the cast iron. Enameled cast iron is non-reactive and considered non-toxic. It's advisable to choose high-quality, modern enamel cookware to avoid the risk of heavy metals in older or cheaper glazes.\n*   **Carbon Steel:** Similar to cast iron, carbon steel is another safe and durable option. It's lightweight, heats quickly, and also develops a natural nonstick surface with seasoning. Carbon steel is a good choice for those looking to avoid PFAS and PFOA.\n\n**Materials to Approach with Caution:**\n\n*   **Traditional Nonstick (PTFE/Teflon) Cookware:** While manufacturers have phased out certain toxins like PFOA and PFOS from Teflon since 2006, traditional nonstick coatings made with PTFE can still release toxic fumes if overheated. Additionally, scratched nonstick pans should be replaced immediately as they can release toxic chemicals. When choosing nonstick, opt for products specifically labeled as PFAS-free.\n*   **Aluminum Cookware:** Aluminum is lightweight and affordable, and generally considered safe for everyday use. However, some considerations exist regarding its potential toxicity, especially under certain conditions. It often requires a nonstick or anodized coating to reduce its reactivity.\n\nWhen choosing cookware, prioritizing materials that are non-reactive and free from PFAS, PFOA, and PTFE will contribute to a safer and healthier cooking environment."
+    },
+    {
+      "type": "base",
+      "prompt_text": "eco-friendly kitchenware reviews",
+      "present": true,
+      "position": 2,
+      "brand_count": 8,
+      "all_brands": [
+        "Lodge Cast Iron",
+        "Made In",
+        "360 Cookware",
+        "Alva Cookware",
+        "Caraway Home",
+        "GreenPan",
+        "Our Place",
+        "Xtrema"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCk9QrQAxvIlBjygwhJSWQlhBF_4y-Oo02vkymI-g0VW8ziCKL_ZhSRVI0vm9Of2cD3SnNAx6uLW3hGjly7qn8a0rKEA5kAZwS7O19yYMXmKUuOEXCL0XGzkKdeG8J2m4m5mrPeFXi6egHXTRLJlVNBLQDSw==",
+          "title": "ecothriftyliving.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOE1gPRyJmKAFH9ILugClT3S2sOQ6YlqujtL2aiu1o3HjGT69neuMZHCatVuQ3_ScanlP9_3duODoWPCfAINLIMKtZ7TG0XmFAKxTzITval6PiTVDDNeWAT7gtXktg28Zedn33l6BLr7_PVp0x4wQH__4F0Fwc1uSmU4A7KOAe",
+          "title": "gurlgonegreen.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf2KnOY0ymtio9sa__psE5owNDW5l7jnthFerS6NIHQvqKonPT-N-VGOxyGrqtKijlTAqv-kAw4g4zRYpEP5i1m3LOO4V3F5z0szcLPtipJj13iaKhxJkZq4fsUg==",
+          "title": "ecokitchenhq.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ3mnwPl_0-_wqBAMlKwYNGpsSUmWI2czhhSGSnxNE_l4DT8bTtW1DRLC_9DpvLF7gEnj9SqRjqmOeHMAPqw3bIhVT0cu7Rvc-vki0KcUGm-SeP63IxO1P0cSP6C4ySQ789_jdYFYg6l9UjZoG1zy6IoVVR2R8xU8=",
+          "title": "homesandgardens.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyaiafG8Zp_IUGuQRZEdYZbAuF2hEQpTZc65DSwVficeHeNxAeEsGvCpj7pDG34L45H0I4TbgmsLA5-2kDRj8VE7hPQf3cA3ONEpXIDB4tu0ClGLCUtzvkeR0yog661u-_V36mXkNWszNHd1fGrioPWrIpsm8Ot5hQ23YBaw5cwU6eYB0BYRrdpJ2u49Gox7PgKfV7",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExodJMZjsoG4QPFfk8vJq_X0unP9pPANxrdzHatSwwE71DD7OYuGRVpIn-Mvmcw9ePviRq2RIT0AKbfhK7FwbXdF2becrW9zuS_W0Po_z1QS847Cj0dxFZN6JS4z6gXYkeRJL5Hp_Fd0FKok86gCHwuBzsfJuXkFjk2AmfdQ4w-1lNpJbDMJKoHTqyQpe_6H86GhaT2SBfixn6C8f_fdzzuU2tQNbGGSGlWxFV",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG81YPp3pXzp1SwtWdGNsR_5PGsGMxc4LZHjhzw-12mpu3vfUt7fM2jqekQGZeLh58xHytQz1mb77EFs2Q1gwSXCIuaT-0xIHdeXWPwq8sizuZnTUIeZy7AGOTCRbfy9-UJTEH27xmEoyKiBy34E_y_",
+          "title": "mindfulmomma.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQcXzhmKfA4z5XOQU8sdLdO-rrVDzOIQdfrVHXZHIq-3ogEsPBKN9x6RN254zV3wELr1RIrObWA-hr1NMY7Qc9iW54LEIgsUGn1OJbQj4wizt6uhXqHhmocW2jzk9Vk8uU7Xo_-SCDD0wa03bufQzonpC8EDQGi9jVXHRCbgNuHEjIqbniM-BNgQF1L5qZ9oofTY4hKIgWNskwng==",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVrRgn-lPvhtdYVkAofUScX1iUaZ9WfDfXXfSpewWhh4Vj5dBV9AXD3jr4cWwMSjbEujvS4bNPRxa4Bt1spy6w6hKS0QXvcOIvpn-8B-sUUcbHGzLvowk1QehNQl9QySFTBnMGF523aerXygfwcRzQyd-nWRuS6DO8H2ACXpOUH69aR_cloYrb1uY=",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnQJQNDl2ZDJZO1pefMBKEYAEHSy7ksa4Bp_SUaaOe3epqyR-nx0gUkh09jt4AQzEpItq_sJj3Pe1fXG_rFL4_h5BEbXvJ9sSeTzHdGsOjY9N8zw_7oEQEL5WBHNc6Y55B7WAEiajtR9c6Y-iaAKhpTnpHf5obCkp9K1uJs7qLGkqEU29ZaW1dbHyxk2HV2bI93DrnOuko5E7y9ehaOXbUpVZe9Z9xQc3Ve4CBu-6j2KwNZ43ioVzej4HKewGwAoY=",
+          "title": "greenpan.us"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW3t5ykp1D5Nm__3LKUr0bH-NTemj4jU5DyEn6wdGmmpoJIzC02HqmMFkPbpiqYiC5gfY8nCQtsV1L9m72XpPp2oOdUo4hON2of1qpgRDEcPThVy9RvoSKZ4qVW4En3306GiES3L8DBATPcapKSFxKp5iLIbrkldN6",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZtCQU37s7b07gYpLECv0LbFGur_wcRYaU3Jl6-eLBkQuXEAiWsIU1_3BQ5QtheemMGD7L7hYpiwokMSkbUXPfs8BR_ygo7oh1UWU29o68gq07pvXtE22LN85VDQtlvNDehEKAaHGUvCcnQQfjalMD0QEq1cHHkiSPI12pRVaTVPnN",
+          "title": "thekitchn.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOSX_4C0DbOIEKyBd3kRjNej2lUz5DuRHAUk12UD73ZAi5I7c5DhFXWsgy8SDh5gEzEZ1aImVdksMlF7Q1rGy7Xfv-AhwH0slvqdmQ5X8zHHcIp7TFtSPIjPn4Ok6FXTM4aA9ZJ43yztBA8GDnbz02q0A2Ece6byqd7SLU_N1UC0qFnEdVIhRLdoLeEeill4Cl10kte1Nzptxm",
+          "title": "cleansustainableliving.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjDnjxrpXmhAMlMXWf0lRuQBe6aMYSLEds6xpNP4-iyHHN4MY_bbgsUIE2hlhv47qy4czbw0lVUdpegwo1vyxZHl5kXtdxfpvNgo64-j2GR5JX5eVJAWDyZ6B3mRI0m2a4EonQyhvdStZRynnekEHT7jKg9_TSQCxPH01_v41W1gOnXCIS",
+          "title": "forksoverknives.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6w5Ykzat7Z5NTcusdelUOsmLagVdvIp3PY1ca_nHbdgjtYEyLiEhNFv0hzPA2e2XaSL5T7JS5AirhGDFBUp3VxYqJVqkZRBtWp4LZNwBbnevSrMYOLo__kcv4CMWSMg==",
+          "title": "ecopicksgo.com"
+        }
+      ],
+      "source_titles": [
+        "ecothriftyliving.com",
+        "gurlgonegreen.com",
+        "ecokitchenhq.com",
+        "homesandgardens.com",
+        "leafscore.com",
+        "organicauthority.com",
+        "mindfulmomma.com",
+        "foodnetwork.com",
+        "leafscore.com",
+        "greenpan.us",
+        "leafscore.com",
+        "thekitchn.com",
+        "cleansustainableliving.com",
+        "forksoverknives.com",
+        "ecopicksgo.com"
+      ],
+      "raw_response": "Eco-friendly kitchenware has become a priority for many home chefs seeking to minimize their environmental impact and avoid harmful chemicals. The market offers a growing selection of sustainable options, with reviews frequently highlighting non-toxic cookware materials, durable designs, and responsible manufacturing practices.\n\n**Key Eco-Friendly Cookware Materials and Brands:**\n\nWhen choosing eco-friendly cookware, several materials stand out for their safety and sustainability:\n\n*   **Cast Iron:** A long-lasting and naturally non-stick option when seasoned properly, cast iron cookware like **Lodge Cast Iron** is celebrated for its durability and affordability. It can last for generations, reducing the need for replacements.\n*   **Stainless Steel:** Often considered non-toxic, particularly surgical-grade stainless steel. Brands like **Made In** and **360 Cookware** (which uses T-304 surgical-grade stainless steel) are noted for their performance and durability. Made In's stainless clad frying pan is praised for even heating and searing. Alva Cookware also offers stainless steel options made with some recycled materials.\n*   **Ceramic Non-Stick:** This type of cookware features a ceramic coating derived from natural minerals, free from \"forever chemicals\" like PFAS, PFOA, and PTFE. Brands such as **Caraway Home**, **GreenPan**, and **Our Place** are highly rated in this category.\n    *   **Caraway Home** is noted for its non-toxic ceramic-coated sets, attractive design, and inclusion of storage solutions. They also offer a recycling program.\n    *   **GreenPan** is a pioneer in ceramic non-stick, known for its Thermolon™ coating (derived from sand) which is free from PFAS, PFOA, lead, and cadmium. Their products are recognized for excellent heat distribution and being oven and dishwasher safe. GreenPan's Levels Stackable Ceramic Frypan was named CNN's Best Eco-Friendly Nonstick Pan.\n    *   **Our Place** offers versatile ceramic-coated options like the Always Pan, designed to replace multiple kitchen items.\n*   **100% Ceramic:** Cookware made entirely of ceramic, such as **Xtrema**, is considered inert and non-reactive, making it a highly non-toxic choice. It's free from metals, coatings, glues, polymers, or dyes, and is often scratch-resistant, oven, microwave, and dishwasher safe.\n*   **Carbon Steel:** Offers a lighter alternative to cast iron with natural non-stick properties when seasoned. **Alva Cookware's Forest collection** includes carbon steel woks and frying pans that are PFAS-free and tested for chemicals of concern. Alva also uses recycled materials and plastic-free shipping.\n*   **Titanium:** The **Our Place Always Pan Titanium Pro** is highlighted as a \"non-nonstick\" option, achieving natural non-stick properties without a coating, and is PFAS-free.\n\n**Important Considerations for Eco-Friendly Cookware:**\n\n*   **Absence of Harmful Chemicals:** A key aspect of eco-friendly and non-toxic kitchenware is the exclusion of PFAS, PFOA, PTFE, lead, and cadmium, often referred to as \"forever chemicals\". Many brands proactively publish third-party test results to demonstrate their product's safety.\n*   **Durability and Longevity:** Eco-friendly kitchenware is often designed to be long-lasting, reducing the need for frequent replacements and thereby minimizing waste. Cast iron and 100% ceramic are particularly noted for their potential longevity. While ceramic non-stick coatings are safer, their lifespan can be limited by heat and repetitive use, emphasizing the importance of proper care.\n*   **Sustainable Manufacturing and Materials:** Brands committed to sustainability often use recycled materials, minimize CO2 emissions during production, and employ plastic-free packaging. Certifications and transparency in material sourcing are also important indicators.\n\n**Beyond Cookware: Other Eco-Friendly Kitchen Products:**\n\nThe eco-friendly approach extends beyond pots and pans to other kitchen essentials:\n\n*   **Food Storage:**\n    *   **Reusable food wraps** made from organic cotton and beeswax (or plant-based wax) are a sustainable alternative to plastic wrap, offering biodegradability and effective food preservation.\n    *   **Silicone reusable food storage bags** provide a durable, tight-sealing, and food-grade option that can withstand high temperatures.\n    *   **Stainless steel food containers**, like those from ECOlunchbox, are durable, non-toxic, recyclable, and won't leach chemicals or retain odors.\n*   **Utensils and Tools:**\n    *   **Bamboo kitchen tools and utensils** are a sustainable choice due to bamboo's rapid growth rate and natural antimicrobial properties, and they are biodegradable.\n    *   **Silicone baking mats** are reusable, non-stick without chemicals, and replace disposable baking paper.\n    *   **Cutting boards** made from recycled kitchen plastic scraps and renewable sugarcane, such as Material's reBoard, offer a sustainable alternative.\n*   **Cleaning Products:**\n    *   **Swedish dishcloths** are highly absorbent, reusable alternatives to synthetic sponges and paper towels, and can be cleaned without leaching microplastics.\n    *   **Dish soap bars** made from vegan, biodegradable ingredients and packaged without plastic help reduce waste.\n    *   **Natural fiber cleaning products** made from materials like cotton, hemp, and coconut coir offer biodegradability, though their durability and cleaning performance can vary.\n*   **Compost Bins:** Plastic kitchen compost bins are often recommended for their practicality and resistance to rust and mold, provided they are emptied and cleaned regularly.\n\nIn conclusion, a wide array of eco-friendly kitchenware is available to help consumers create a more sustainable and healthier cooking environment. By prioritizing materials free from harmful chemicals, investing in durable products, and supporting brands with transparent and responsible practices, it's possible to equip a kitchen that is both functional and environmentally conscious."
+    },
+    {
+      "type": "attribute",
+      "prompt_text": "PFAS-free cookware sets",
+      "present": false,
+      "position": null,
+      "brand_count": 14,
+      "all_brands": [
+        "Caraway",
+        "GreenPan",
+        "Our Place",
+        "Alva Cookware",
+        "Carote",
+        "Gotham Steel",
+        "T-Fal",
+        "Gibson",
+        "Xtrema",
+        "Visions"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz7tADiFOnVCo21On7oTv055NRAJeOIExyUwc8DkPm8M4Nis3ri3ladXsKwQg1OWFssI9XyGHm8msOM9vwkEG99Omk-vkTuNCTa3SnSQSY2KQTYcc74kHuYR_Xdcu5fOnQKdxzFr1dqN19Jy4=",
+          "title": "carawayhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkxwpfoYCjPIBKYFv5zwuvlPeg5-U_WlB01B0EKfuevw4E9coPxPhibXNNEvl3N7tC0iagPz979C2rM1lCG53FXpYE-QMYZLww--VXc_GViPZ_hEWAHnObsU1ZJlHF7E_qaC9ns85i3QNpcOg2w4ba28oFCl5NryCJ-bJcx09_FX-3TMzFt1rDlE1cSPloXQTZ60zC",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhgZt-hK8z-ldKls2X0liPM8ZPkgbOlC0D-7ahnWiYfX8SSYS9P-_fq-rmAQmeSuFsylDZwxHUdO_PJ8CNIKy0U-MxbMEkCfcfj3yx4qEgpvafOMYJmrQ3EcXN_F5dJHOcqdoWUfchlsmsAM0uZrTIl2F9OKBu34aH",
+          "title": "mimisorganiceats.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkxtPqnvbYsw7r4aLEBZshKHswusJ7Wlayl553jeBK0picqtxDrT3GN7NHzrQQL7DIrGoF3u73Az2rsel4xAEmC7jTNWHqERcIQ9sBok3oxnbQ44Y-y0n-hMm5YEyZ49zg21PadGytDNMc7NuX4IMAn6c6WLCSbRcV3YsEuipyEmJCO7RRyZpK6pg5t4P_Oi8fG_MP0x96Ku8jCzv5CMhUUQACC5_YO13eZiD-",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxV40UdiQjuEho8kqRSeALqGk91Vt-UsROnDSr5U0F4_Eg3x_EXD4cgOxfsZ3eppb39wUSNot0sMC0UjxRtnBnUbm1xISY9xEAJh-t1GcI1RjQDld5KT0RT3CMaUau0aPr4AFFIQ_LtTZRQAFOe1FQ2Wdg0DbYYxhdXe0=",
+          "title": "ruanliving.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4bHFSv3JwKAI-kRMtABH1ZH-yyItyDXDfjOCT4tLNJ9o3jdVuPU2F-uJcpkU4pGDiwOSTNhT8Ou4nXBc89oEPedTOOnPybgYQBVtGpNTn4WIm",
+          "title": "greenpan.us"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-KZMzUD6CFViierhZB_pI62jqo5qPviMLnKNh_PZ1jUXEX4zC1OtOiQU-NqK331hjJo00ibd8GQ-EySlboxy1RgOxaNM-ija4arIYo6C-OJuIc_v4oRh6i0yTo2Qtrf7-zYdOaA==",
+          "title": "target.com"
+        }
+      ],
+      "source_titles": [
+        "carawayhome.com",
+        "leafscore.com",
+        "mimisorganiceats.com",
+        "organicauthority.com",
+        "ruanliving.com",
+        "greenpan.us",
+        "target.com"
+      ],
+      "raw_response": "When seeking PFAS-free cookware sets, consumers have a variety of options across different materials, including ceramic-coated, full ceramic, stainless steel, cast iron, and titanium. Many brands are committed to producing cookware free from per- and polyfluoroalkyl substances (PFAS), which include chemicals like PFOA and PTFE.\n\nHere are some notable PFAS-free cookware brands and the materials they utilize:\n\n*   **Ceramic-Coated Cookware**\n    *   **Caraway:** Offers ceramic-coated cookware sets that are free of PTFE, PFOA, and PFAS. Their non-stick ceramic coating is applied over an aluminum core with a steel bottom and is third-party tested for various chemicals.\n    *   **GreenPan:** Known for pioneering ceramic nonstick cookware, GreenPan uses its Thermolon® ceramic coating, which is derived from sand and is free from plastic, lead, cadmium, PFOA, and PTFE.\n    *   **Our Place:** Their non-toxic nonstick coating is made without PFAS, PTFEs, lead, or cadmium.\n    *   **Alva Cookware:** Features stainless steel pots and pans, with their frying pans offering a non-toxic ceramic coating. These are PFAS-free and are made with some recycled materials.\n    *   **Carote:** Provides ceramic nonstick cookware sets.\n    *   **Gotham Steel:** Offers ceramic nonstick pots and pans.\n    *   **T-Fal:** Some of their Simply Cook Ceramic Cookware sets are PFAS-free.\n    *   **Gibson:** Offers ceramic nonstick cookware sets.\n\n*   **Full Ceramic Cookware**\n    *   **Xtrema®:** These cookware sets are made from 100% ceramic and are free of PFOA, PFAS, PTFE, glues, polymers, coatings, or dyes. They are also third-party tested for heavy metals.\n    *   **Visions®:** A completely non-toxic option made from glass-ceramic, these transparent pots are inert and safe for stovetop and oven use.\n\n*   **Stainless Steel Cookware**\n    *   **Cuisinart Multiclad Pro:** Their 12-piece stainless steel cookware set is PFOA, PTFE, and PFOAS free, featuring triple-ply construction.\n    *   **Breville:** Select models made from 439 and 304 stainless steel are considered safe and reliable.\n    *   **Alva Cookware:** In addition to ceramic-coated frying pans, Alva also offers a range of stainless steel pots and pans.\n\n*   **Cast Iron Cookware**\n    *   **Lodge:** Offers affordable, durable, and naturally non-stick cast iron cookware when seasoned, which is completely PFAS-free.\n    *   **Caraway Enameled Cast Iron:** Caraway also offers enameled cast iron options.\n\n*   **Titanium Cookware**\n    *   **Our Place Titanium Pro Cookware Set:** Features a patented NoCo® technology that delivers a nonstick experience without coatings, making it PFAS-free.\n    *   **Viking PureGlide Pro:** This 10-piece set is chemical-free and made without PFAS or chemical coatings.\n\nWhen selecting PFAS-free cookware, it's beneficial to look for brands that are transparent about their materials and manufacturing processes, and some even provide third-party lab testing results to confirm the absence of harmful chemicals."
+    },
+    {
+      "type": "attribute",
+      "prompt_text": "lead and cadmium free cooking pots",
+      "present": true,
+      "position": 4,
+      "brand_count": 5,
+      "all_brands": [
+        "Lodge Cast Iron",
+        "Caraway",
+        "GreenPan",
+        "Made In",
+        "Xtrema"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtkvspSUufvQa18JK_TOoQ-VoaN1oYun81l0ZuOr7urMR7FmoSxcG77N2J9XeufSaBlBZZlEifo49Ta3rk9NiDxzDilpaPYueUZJsxFGliVcMD6Ye_2DB2uK8nLdI2wnbcDODVlw==",
+          "title": "youtube.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF26L05ycYQtoVDLyAVSEyee7fj-9pyD23pSQQn-fDBmVDr5YT9T2MVbUHf7GAuDfiLPjZRRFb1_ssf5pX5z3-ofzpS_D3EUpa4aESZhJEXcAwNYcjP5jcc5tGEj2hpISO8iiW9gaSX17qPpDEtZtUJWadLd4z2zkMMHA4Oj10enCZ5wyyyWgb8S_HussXz6YB92M9tPkGvtkUY",
+          "title": "drclarkstore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiXlGPhctaz77VX9E7bzMewE4dGUPbj8rhNa15ftsF7ahOss6t5_ttgLdwjV-o9FBKEYtdsq-9LWdeCQT5KvBA6HKlYsaCWug_D6ZoQoNuNwfOQzWiANmQ4bWXD9Tp4_spxxHduqgHZuaStpeJygmPGq4WWcA0Md4x0hP5IO1qdUCz-Hqmvb8g_UBn8QEjft7E36ymPGLbZ0TQ8CMSdSrymA71ec1JPYshauGPcMLaXScmyQh535mGEAT23OZD",
+          "title": "fda.gov"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_LfGzMjrmqjCH3jtsaagWqnRhZupfchgd8rxgtbc5QLs2AsbyxVPGGVfoa0KME0BLxeDCBJhmSPr6ay6NrPrE38COJvhez28iESf4UafDSrzSw7ziS3OYbMny7Pkf6C_hafgvYKy8jMloFPyGu_6tcOlVFXuQCEsa-nVsn-6HZGTrZVynQlcAK8ZB2IVJoNcaA337x1gC8ee_yAVl1To=",
+          "title": "deannaminich.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbKtTFhI4BlNbagzdW5pVEkVfgPoof_bRls-Aa1XFNYdhgD5iMvoIWRz04Boh1bbE0abzDSpFSCJPfBjiigzvM5maMqbSuk5kd__DXcyMzI-Wcn_rI12RQeoOBmrTbHTWKu6VKCYJekTzjqkM=",
+          "title": "okinternational.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWNrNAubNEDVT4QQaJ19b4EgZh90O_NLF5Jt6fyF2CY2PP-PsgDmVDyoC0Vu-QYD1y2soE_yzivGq8pHV01v5QNUM2FY-qkJJQIo9eh99kuDtOYkpnshTyfonJ-1t8q4a4gU9KnsWSzZHIguACZH4wyanAdrJlUXG2XSz79aYdXSc=",
+          "title": "bcpp.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7DZ93K2K_0dYPY6-EG6YcW1XPgjsQnXAS-X9LYBYwb56MAbkckAvVSvXq1H37eAbScrlKQHWlJ6Wh2Ti0JtZD3Rw04a-SPD4JLqHJfztjFDzKA-M_MJJufBOrhdG7IaOrBfytFfRTAyZUFHatQ9wUDEmZfqdso4st2V1sRSnb",
+          "title": "gurlgonegreen.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdFDFSQ-neI6Uxb8oDh6Y5AVS9HVdQXWpGDjRXTd32Ys4UUusYEzduFwJ1FfoYhjNtHSgIDulR0Umm_Vl6rnKxkRgtgeoS8mXssT_r0LH7NUGPPF2auAyc7T7j7Q7L6N2UIYPt7YBFDeUefY2bC8o1IcrpF_n4JvqyjiVtN5DPYKqJJE_awD89MrdWdylJtuRMaObl",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTgh_iDK_Y0xK1pZVnCH8z9KcaqF_-wQE9c-RV5wkHsq8rwOSzbQxK6XqciHlC4wEz5KZCR2fmJHUjQ4rKBO-MRAgcKYirPpINSWflMS0ElM6YHUa-tBi9sEbe7GDSWTYHXWYLTfQHwsTf-i-hwdGg_c8=",
+          "title": "implasticfree.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7_WteogRKdecXSdufF1aCoB2grv3GPpU5s8ValG1ZI6pZPQYjyXo7rKZ8nHGhxp82efNSXbePIxxW7NxWGLvsLuwpRU6IZ2sNEQXM1DDXadlHoq6182rgE3CKVdUDX5m1NHXk0GHi1P4b-V0=",
+          "title": "carawayhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIzv3M-22worWem2wnoAGgSnJN2KnQb7TgT2_E3U_aw4VCKr33RdH9XpOAl2lMRBxwUDCGaGjKaXR770OC8QWQFR-gzapMsiRNd20EABZ-sNXqRF54svT5jXb4riz3aG0S_TalS2yGpDOvXNSlL5DMl0wyit94H2b2",
+          "title": "mimisorganiceats.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo9SgB0di5NiGIb8E3XArB7a_8zWmGbK0VoRJpEAXs9fCVAOtykHMbYwfOATg2a30RphcnoQSnuA3Oim7jjfgle4m9dwCgjDfu2g-Q4h0-plR2ENRAQzEi9Dbr1xVrGieb8z8pH5rSYIIT_UUfDySJnjmzCfTRcSR6f8Q6L68c1GNFcVecgRX9kcaVbGiq1ZcIgABaz2oSaltbiA==",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxl8oMK7phvNZlHBojmV2G3SEY2rCduIutOQlStmeF9iPGyZLJ_-Bb7rirgaIPtS4-_Xg8kqQPjaOni_dfXOGM7DvSpJB7ZxcqZE5upSl4keFNoEdssNAfuTEavLycLrvmfdYN4Ew8jgtiggQ4srFhn4Lj-dK_aB5Nhz5i7mir95iYYbJvrfqV32btjpvV5n7Mf7kWzNdEsiigLbKcu7b6bTTjtgLemu5DwoTT",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcjeXVfVB1c14ZZMufnP8RrnqWqc67jKx6z3DLWdSzgiamrJOr8E31M9j3Sqjtp3c_uS22bMNy9KKyo8ijd230X6dFP4XhRWuzRqXYFRRSGULIeqlSPn7EB5_ZdZado71DrAl-eOO20AX79A==",
+          "title": "theroundup.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpaUic9muysNMg3AoP1YNXtFZCRkWHJYg2rjhAgKus7VYzt00SVm_cOi0SId8TEcVfc-frgdFLkpy4absumAZOm252lysZGrp482Z_xhX6s2JYkQnbB-xEq5DMJs6n7MoBXqafz0_0Pqso04Ebxg==",
+          "title": "madeincookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYEg9Cji_SLh8QU25a-wCpBDR-a5oESTGtcvhW__BgGMfoSowzrtYRt7KxptBYBo0i14i_oa2L6EUJljsuiUz8v5kYuNcQ6RzbBZnI19X3xfvQobhzfstQsErrnGg=",
+          "title": "miriamsearthencookware.com"
+        }
+      ],
+      "source_titles": [
+        "youtube.com",
+        "drclarkstore.com",
+        "fda.gov",
+        "deannaminich.com",
+        "okinternational.org",
+        "bcpp.org",
+        "gurlgonegreen.com",
+        "leafscore.com",
+        "implasticfree.com",
+        "carawayhome.com",
+        "mimisorganiceats.com",
+        "foodnetwork.com",
+        "organicauthority.com",
+        "theroundup.org",
+        "madeincookware.com",
+        "miriamsearthencookware.com"
+      ],
+      "raw_response": "Lead and cadmium are highly toxic heavy metals that can pose serious health risks if they leach into food from cookware. Lead exposure, even at low levels, can damage the nervous system, lower IQ, and cause long-term health issues, particularly in children. Cadmium is also toxic in small doses and can accumulate in the kidneys over time. Both metals have been found in ceramic glazes, cheap metal coatings, and certain imported aluminum cookware made from scrap metal.\n\nTo ensure your cooking pots are free from lead and cadmium, consider the following materials and brands:\n\n**Safe Cookware Materials:**\n\n*   **Stainless Steel:** High-quality stainless steel is generally considered non-toxic and safe. It is corrosion-resistant and non-reactive, making it a \"kitchen superstar.\".\n*   **Ceramic and Ceramic-Coated Cookware:** Pure ceramic and ceramic-coated cookware are often highlighted as non-toxic options, provided they are certified lead and cadmium-free. Ceramic coatings are typically mineral-based, made of silica, oxygen, binders, and color pigments, and do not leach into food when properly cared for.\n*   **Cast Iron:** When properly seasoned, cast iron is naturally non-stick and can even add small amounts of iron to food, which can be beneficial. Lodge Cast Iron, for instance, is certified lead and cadmium-free.\n*   **Porcelain Enamel:** This material is usually cast iron with a glass enamel coating, which is considered safe. It's crucial to ensure the glaze is lead and cadmium-free.\n*   **Glass:** Glass is one of the safest and most inert materials for cooking and food storage. It is non-porous and doesn't hold flavors or odors, but ensure it is lead and cadmium-free.\n*   **Carbon Steel:** Similar to cast iron, carbon steel is durable and good for high-heat cooking. It can release small, non-toxic amounts of iron into food.\n*   **Titanium:** This material is praised for its durability and non-stick properties, especially when it's a coating-free, naturally non-stick titanium surface.\n\n**Brands Offering Lead and Cadmium-Free Cookware:**\n\nSeveral brands are committed to producing cookware free from harmful chemicals, including lead and cadmium:\n\n*   **Caraway:** Caraway's ceramic-coated cookware is explicitly made without PTFE, PFOA, PFAS, lead, and cadmium. Their products are third-party tested to ensure their non-toxic claims.\n*   **GreenPan:** Known for inventing nonstick ceramic cookware, GreenPan's Thermolon® ceramic coating is derived from sand and is free from plastic, lead, cadmium, and PFAS. They also emphasize sustainable production practices.\n*   **Made In:** This brand offers a \"Clean Cookware\" line that is free from PFAS, PFOA, PTFE, BPA, lead, and cadmium, available in materials like carbon steel, stainless clad, and CeramiClad®.\n*   **Xtrema:** All Xtrema cookware is 100% ceramic, tested for heavy metals, and free from glues, polymers, coatings, and dyes. It is FDA-approved and meets California Prop 65 standards for lead and cadmium.\n*   **Miriam's Earthen Cookware:** This brand claims to be the world's first cookware certified and guaranteed to have no lead, cadmium, arsenic, glazes, heavy metals, or toxic chemicals.\n*   **Lodge Cast Iron:** A trusted American brand, Lodge cast iron cookware is California Prop 65 certified and US FDA certified for lead and cadmium leachability.\n*   **Our Place:** Offers cookware made with titanium and recycled aluminum with a PFAS-free ceramic coating, and is considered a non-toxic option.\n*   **Alva Cookware:** Provides stainless steel pots and pans and ceramic-coated frying pans that are PFAS-free and do not leach toxic chemicals or metals.\n\nWhen purchasing cookware, it is advisable to look for explicit labeling indicating that products are \"lead-free\" and \"cadmium-free,\" especially for ceramic or enamel-coated items. The FDA also issues warnings about imported cookware that may leach lead, emphasizing the importance of checking product origins and certifications."
+    },
+    {
+      "type": "attribute",
+      "prompt_text": "cookware without aluminum",
+      "present": false,
+      "position": null,
+      "brand_count": 0,
+      "all_brands": [],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEpOplsQlm63wDk5ciklMBIqp0NMN-2f-34jlyH2oaSrUktsInBAfYJnZwxKQZ8Wyg2uRgz5SM_jE2sllJzWzsye8gaOJA48hVjDIX8v3tQ_GPfde8tgY42F3zReY0vmFgYKyKbOHZGMi_",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYsVK9y3zU4PqqfDlMvlvB9Pz1MVuVLJwNOYI925t7zR60mhk19V6OVwJJTFR6qBAD8yw3yDu-COk9LBAFJViFeG4h3FvlbqReox3hNs4pvS0brz-ImzZKPHEgZIulHyOHvEUPhoVtKY5WYLEW2NnEAVOcU3D-R05B-QoSpSzjR6qnRUivQQqiA2Ib",
+          "title": "healthierhomes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1u8n3HbPGQMRcisC7IMXFLzHb_76TqR2M_wqxaN7Zo8A5Re7mSN4TcOKz5J8RHy9lHCM3JZLDfMwin3T5p_JMDGOw_iHhNGz6rahqBaYl40YDvI9l9AjQIFYrhHBFc5Ewp2s_0uC6l7JCrsVf50oksbAd",
+          "title": "implasticfree.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS2CrvSrPBdAXA9wGgjRep-Esv7pqzfWVE26yLHudHJXbmE0oJ_YTfTLXOpKVWnCxA2e3CxacaKd3Td1bJTRw-xckZ7YAd1TgK9Z506RhujIuAI1lRGUF4bd3bHLYqbyVJsHoqVR9vwgY07wgoABIBLvtD",
+          "title": "thegoodtrade.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK3FsNBcIyWjq1YNaJOVCYHeuvXtLa4uSmzPOSG12mntguOl3_KOyVI6__2gLkRQV1oeTOCQcgKTct2jkRlyKTl18AuSLu1gARH33Qp2azSAbyect7awS64SfprZEJnYfx07v1j3Xx9WvPUA==",
+          "title": "naturalbabymama.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVidnmnFqi12KRlW2DwbB_jM-IbimOaddXyK4erqgn-SlKIsmRGHVTb-M4PcjQL_T2JQ8dd_mam_EV4FjMjh2HgbuDnK5fLMoDTs4eqvnL25NsUyKXEX79aC3G0-OOpC-0Ty5lHDREOQFI5_TVb8NXH0Rcp3YWgMmvge77PPBhSuGJpMzWDd-_Hf42j9eEj03-HBac4taGHfjWeJY=",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhUejfSJzidOFCbroOku5WEg4SSfkYpMwXGARlLYSxiOkcxzk9SVSaRmowki9DZQAuh33KWTkT85C3nEp3Xj7sDILyteqC3jLtUjc-05k1WffZTMw3fmWoZauo2edt-Q52IK9REimZ7aQxWdPPQC7921cs05aC",
+          "title": "madeincookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE1o8oSqyIpWDijLRUrnpEOkX8UXFd_nlxEWMw_-5Tt6Y42LUZNxI7iwoqYcU2dYKjWSjLaAPMSqpPaki3aIwWU5G3M745S0e6PnnpC6fwnZs5peiD5fqc8RY8I_R2QBn-QJdyGjMe_G4oef5_cRPeF5QZQU4yPqAflvN47J-VIW_h5dc9gNNyFGZMBEoSYO-2mQZEqw==",
+          "title": "leafscore.com"
+        }
+      ],
+      "source_titles": [
+        "healthline.com",
+        "healthierhomes.com",
+        "implasticfree.com",
+        "thegoodtrade.com",
+        "naturalbabymama.com",
+        "foodnetwork.com",
+        "madeincookware.com",
+        "leafscore.com"
+      ],
+      "raw_response": "When seeking cookware without aluminum, consumers have several excellent and popular options to choose from, each with distinct advantages and disadvantages. These alternatives prioritize durability, even heat distribution, and often address concerns about chemical leaching.\n\nHere are some of the most common types of cookware that do not contain aluminum:\n\n*   **Stainless Steel:** This is a widely favored option due to its durability, resistance to rust and corrosion, and non-reactive nature. Stainless steel typically comprises an alloy of iron, chrome, and often nickel. It's excellent for boiling, sautéing, and simmering a variety of foods and can be used on various cooktops, including induction. While pure stainless steel might not distribute heat as evenly on its own, many high-quality stainless steel pans incorporate an aluminum or copper core (sandwiched between layers of stainless steel) to enhance heat conduction without the aluminum coming into contact with food. Some brands also offer nickel-free stainless steel options for those with sensitivities.\n    *   **Pros:** Highly durable, scratch-resistant, non-reactive, easy to clean (especially if soaked promptly), and generally considered safe.\n    *   **Cons:** Can be more expensive than aluminum, and some lighter-weight stainless steel might not distribute heat as evenly without a core.\n\n*   **Cast Iron:** A traditional and highly durable choice, cast iron is known for its exceptional heat retention and even heat distribution once hot. When properly seasoned, it develops a natural non-stick surface. Cast iron can also leach a small amount of iron into food, which can be a beneficial dietary supplement for some.\n    *   **Pros:** Extremely durable, excellent heat retention, naturally non-stick when seasoned, and can be used on stovetops, in ovens, and even over campfires.\n    *   **Cons:** Heavy, requires regular seasoning to maintain its non-stick properties and prevent rust, and can be reactive with acidic foods if not well-seasoned.\n\n*   **Enameled Cast Iron:** This type of cookware offers the benefits of cast iron's heat distribution and retention but with a protective enamel coating. The enamel makes it non-reactive, easier to clean, and eliminates the need for seasoning.\n    *   **Pros:** Excellent heat distribution and retention, easy to clean, does not require seasoning, and resistant to dulling, staining, chipping, and cracking.\n    *   **Cons:** Still heavy like traditional cast iron, and typically more expensive.\n\n*   **Carbon Steel:** Often considered a hybrid between cast iron and stainless steel, carbon steel is lighter than cast iron but offers similar high-heat performance and, when seasoned, a natural non-stick surface. It heats up quickly and is very responsive to temperature changes.\n    *   **Pros:** Durable, lightweight compared to cast iron, excellent for high-heat cooking, and develops a natural non-stick surface with seasoning.\n    *   **Cons:** Requires seasoning and proper care to prevent rust.\n\n*   **Ceramic (Pure Ceramic and Ceramic Coated):**\n    *   **Pure Ceramic:** Made entirely from ceramic material, these pieces are free from metals and synthetic coatings. They are non-reactive, retain heat well, and are often dishwasher, oven, stove, and freezer safe. Xtrema is noted as a brand that makes 100% ceramic cookware.\n        *   **Pros:** Considered highly non-toxic, non-reactive, good heat retention, and often has a naturally non-stick surface.\n        *   **Cons:** Can be more fragile than metal cookware and may be prone to breaking or chipping. Some brands use a ceramic coating over an aluminum pan, which will eventually wear away.\n    *   **Ceramic Coated Cookware:** This typically involves a ceramic-based non-stick coating applied over a metal core, often stainless steel or sometimes aluminum. It offers a slick, non-stick surface without traditional non-stick chemicals like PFAS, PFOA, and PTFE.\n        *   **Pros:** Non-stick without harmful \"forever chemicals,\" generally easy to clean, and often aesthetically pleasing.\n        *   **Cons:** The ceramic coating can wear away over time, especially with frequent use or high heat, reducing its non-stick properties.\n\n*   **Glass Cookware:** Made from glass-ceramic material, modern glass cookware is free from lead, cadmium, and other metals. It can be used on stovetops, in the oven, and microwave.\n    *   **Pros:** Non-reactive, transparent (allowing you to see the cooking process), and free from metals and chemicals.\n    *   **Cons:** Can be susceptible to thermal shock (sudden temperature changes can cause it to shatter) and may not distribute heat as evenly as metal options. It also tends to burn foods more easily if not carefully monitored.\n\n*   **Silicone:** Primarily used for bakeware, silicone is a flexible, non-stick, and heat-resistant material. It's a popular choice for baking molds, mats, and utensils.\n    *   **Pros:** Flexible, non-stick, oven-safe, and easy to clean.\n    *   **Cons:** Not suitable for stovetop cooking and can absorb odors over time.\n\nWhen choosing cookware without aluminum, it's important to consider factors like your cooking style, preferred heat sources, maintenance requirements, and budget. Many brands are now prioritizing eco-friendly and non-toxic materials, making it easier to find suitable aluminum-free options."
+    },
+    {
+      "type": "attribute",
+      "prompt_text": "nickel-free nonstick pans",
+      "present": false,
+      "position": null,
+      "brand_count": 5,
+      "all_brands": [
+        "HomiChef",
+        "Solidteknics",
+        "Chantal",
+        "GreenPan",
+        "Caraway Home"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnJfTQuXOPzCe4x5mQHiVnmvfnmdxiGHNv_faZoXCCoda4JIQhMcwmfZgoi_NZNYV7hBnKOLEyZ0gmlccqhMMIZ-pzDGcYECcOxdhjq5nPMhDZHGoQFsG43EfHqeYFQS_PrM2RntJF4vqSFvPhghnT",
+          "title": "greenamerica.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6XDW_bacEM1Gq6Gtf_7sWs-iDc1Elc_J2MxggkuqZPZ7_0lKoL3o3i6e3m5W_5faQQ69hskQ1myADcDdNM7nLvhc7vUSKCc_MXOnto6NfBOXGLW71YOkqo2AIWEeSi9lCAuJoaU5w19aainlEInRDlmc3Gv4=",
+          "title": "elissagoodman.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtihwtKSMqMn_4116dmoC4D7YSbItZnT7iqpoyblSbj6F5aQk10B1_h7vFduzUqnTZ9duNhIOXH-8VV62TCTDR5rD047o59xUO-JPOCp6hvYIOHwu-Bx_LMxITM5UE5koXRrMS59IaCC55TJ2aySaXcJUDdpLv6XfoI2mm-9PIPDJfYRx7UwhLLaOXjwCGp7E=",
+          "title": "misen.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpzIinYsuBz8qHJMEeLiJ6v_Pc0BQOzHDmXuPxUHwiaGLvVN7dgDTzBJS5o_hgU5IUiMo2t-AIGd9MK4myLCHVXfyetPtiPUU7PCZ9ASSRfMhmiIRUhVab2oeVLpYFnC1-ACzd",
+          "title": "homichef.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzC7S_VRa-XfM1U4o5NFq8uP1i1vWtpYmoCL7o8ba4xTkC2L5gKQPStNL562uL2QUuJycYGJ0ezy4QdFkdJrkFGacC0SZMPf_RVTYfVsyxxgZAtMEaPWBcvgasknolURYRX0TNYQ==",
+          "title": "solidteknics.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtW4MkFJIDXtrqgVnSejBQfma5cFFVVjwql_ZFma3nmraRoDxixUYhDFDpev0XGHLfFuRnywGmXRR232JGKMQ-kgcA16R2xUX0Bfw3h5DOvJ_NJXzNVjE0W6_ic672rrTTwVhKL059zVgff6TDANplgpdr",
+          "title": "implasticfree.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7eFL_puQTr__zGGNQvk-wFzOJJRM1BsZ8FLt4V5x1WvRg5Kq_VHgQCyogzTp6LbdNU60QrjXduempwzaqeYUHTrwa08Bhl_8Ya43BSZ_3WrVUR_cs8RxqUHzDcYCGBb3CqB7FJZ8dkQruNpJZjWM=",
+          "title": "chantal.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHof2yZxbCJWSdAv6PW1VbKudP_4lqCQCzkxttePPHopa8BpcDoa_0ubSAlsex4s1B3ixg5DZRh8cs9YR30GsodH-nkDrAxFAzAhIUmImzva6LEI_X2Jd2UNOP0xLD61u5dvXQ9xgRPVQ5c-QFxtjGoK815erqgBr0H7t3oMrWdW5K6AQuv0o3kMCPuKrtWS3KpkkmYBvipHlSi9r-X6lNJIlYMGYeEaCRvlco31g==",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA0lE_Jr7duidM9WiqEhNH3iA41pk8sO7lW2NZTFpoi-2KvWx9CA0glBh5jxPcrmRTeRPXLmCcX9UGY5uorHCgGLZlNbdQzeaPXymdgY7Vd_8u53-kiBLJ0onuquQKpTix79K1NMaOLq0EioeqSG8AuuZ0TFqja1lltA4=",
+          "title": "bigcheesepizzaandgrinders.com"
+        }
+      ],
+      "source_titles": [
+        "greenamerica.org",
+        "elissagoodman.com",
+        "misen.com",
+        "homichef.com",
+        "solidteknics.com",
+        "implasticfree.com",
+        "chantal.com",
+        "organicauthority.com",
+        "bigcheesepizzaandgrinders.com"
+      ],
+      "raw_response": "For individuals seeking to avoid nickel exposure in their cookware, several options for nickel-free nonstick pans are available, utilizing materials such as specialized stainless steel, ceramic coatings, and other naturally low-stick or coatable materials.\n\nOne prominent option is **nickel-free stainless steel**, often identified by an \"18/0\" stamp, indicating 18% chromium and 0% nickel. While the legal limit for \"nickel-free\" can be up to 0.75%, these specific alloys are designed to prevent nickel leaching. Brands like HomiChef offer nonstick coated pans made from nickel-free stainless steel. Solidteknics also produces \"nöni\" non-nickel stainless steel cookware, which is coating-free and made from a single sheet of ferritic stainless steel. This type of stainless steel is magnetic, making it compatible with induction cooktops, and is recognized for its durability and ease of cleaning. Chantal also offers \"Induction 21 Steel\" which is made from Japanese Steel with copper and titanium, and is nickel-free.\n\n**Ceramic and ceramic-coated nonstick pans** are another popular choice for nickel-free cooking. Pure ceramic cookware is made from clay, water, natural minerals, and oxides, and is free of heavy metals and contaminants. It offers a naturally nonstick surface and is often prized for being non-toxic and hypoallergenic. Many ceramic-coated nonstick options are also free from PFAS (per- and polyfluoroalkyl substances), including PFOA and PTFE, which are chemicals historically used in some nonstick coatings. Brands like GreenPan are noted for their Thermolon® ceramic coating, derived from sand and free from these chemicals. Caraway Home is another brand offering non-toxic ceramic-coated cookware. When choosing ceramic-coated options, it's advisable to check labels for \"PFA-free,\" \"PFOA-free,\" and \"lead- and cadmium-free\" certifications.\n\nBeyond these, other materials can also be considered for nickel-free cooking, some with inherent nonstick properties or the ability to develop them:\n*   **Cast Iron** is a durable and naturally nonstick option when properly seasoned. It tolerates all stovetops and oven use and can last for generations.\n*   **Carbon Steel** is often described as a lighter alternative to cast iron, made with 99% iron and 1% carbon. It is also non-toxic and can be seasoned for a natural nonstick surface.\n*   **Titanium cookware** is also available and can offer nonstick properties, often as part of a clad construction. For example, some pans feature a durable titanium interior combined with stainless steel and an aluminum core.\n\nWhen selecting nickel-free nonstick pans, it's important to consider the base material, the type of nonstick coating (if any), and its compatibility with your stovetop. For stainless steel, looking for \"18/0\" on the label is a key indicator of nickel absence."
+    },
+    {
+      "type": "attribute",
+      "prompt_text": "non-toxic cookware with no plastic components",
+      "present": false,
+      "position": null,
+      "brand_count": 1,
+      "all_brands": [
+        "Teflon"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLLjTsLyqimqXbapFDnPXyaOfcUTalrJq3FENv8gQXVlP2SPaExcDVnPnBxa8f-42VrhS5W5eQue4pYnZD42QnNZ50Ecu4pM9EkIUliCIwt5Q8OX4MZWlsLx2F0spGWj9k78EEnEYGp75zo7ozK3tTsrGXihsGlBEwQ1_9mGtt1faeZ-NU6u95g_z8znG9VD0u",
+          "title": "nephcure.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO1Wc5lhpG6AMLvugpU2DiQAjMgO3PBRaXiNqzx9sXUPM3nDzY3UKbqLWgpghk4vou8gZsQVcXSrb9oaojL3cSemSvE4eDAfI_sgLH1WYpoTa6VIExskcczlPgPZXq7LzbVzXfET67l3Xz6oCbeM_cvc4aoii0wdVfuFUP",
+          "title": "ruanliving.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv0miMv49JZUrEnNk23W86pj3gEiAxuCPC9X0hcciasvcEVC4Xv0nQQlA20zVE9_rsnQoaTEzitjDKSuILcPVmlEtZqzXm9QExT4pNiUU2Dq00xDDAiJWZhLh0YiWKAGgGoWW11qinHKwX8KXFTtcXmw==",
+          "title": "noplasticnoproblem.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDbBy_F-OpTwqJX0Yl_NaXI55khEvSDLemklXWGFORfNQ2uXgPZrck1ILCR2uBXd5vB-jmoOjSXOXE5B46mnTfBEgYuzTkp6_8Y9Mt_HE8MOt4ftKtP4Ss1Ik0fTqCw9raInG9nl6zVauF2XHGgeJv",
+          "title": "greenamerica.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0ja5d2DAfl7miAJPY6fy8Lo_kx0oit1PGF2mf2JfB4nX1Px6sfa24odAe0q6LFWNb8UKjKpyTJ8BuJ17DGijdxgl4-6Rf_DlU22toxEGrzbImCAiWgaNxRMiUVOvNvNJNr2DLGaq8XUm18In4j4rOBVaUeiz0m1_Ryl75n4SB5clI",
+          "title": "cnet.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTRos6Oy5CEOFsPsJTOdT7bgetnnACo1ftdin-8vfzDLHUl2CrrNzRnZBz_4bFwY4_it_K_D3XWmONge-5blA8kS7zviSvGgleWbiTARE3nEedDJlFflwrr_fVjUIaa0c=",
+          "title": "ebay.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGo0ifKf9l7kFa_ktjtg0y0iTRNh1Uol-__pu0T2eRRl_eZ7IOGgNtlm_3pEhEDLiDiyHQPaP0LK05dEMPwXZjQvsDKpiHYW6j-eUalwTFSXx0SehLvFAWpabMNFd6NlxVZ_Kw50ptEnSvLYy80-HtPN9pNf0OaewEtN7JvdaBYKzgXtqOsYCV0NPEVlLgvCLFXX3BEyEu",
+          "title": "lessisanewmore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMhR_BGaFAC6EpYbJ45MJhKkYPAvtmwelHL5Rc5CEh_RY-pSYHrfnjxxcQWQtfJ8j2WK8TJ157riDRcOSiBGxrXpspYpE4JzXdXtksaQICdsR6zvEiELVtOWWfvfcpyVdemmZBZhbCy8Ft33tc4HJyuRHE",
+          "title": "implasticfree.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmYWUqQjQfa85HrpdwzOabfA2JNAREU2UGlU7QAnF20wp00Inhlgs7ZgYmUpOMnVuSdJoO3RLUouxP5wLNDUgLQrkFFEUEfnErKYAIRmTiZS35htaAeUYd1XRUMuMQG4wXYRTGXkNRwUdJmo1laTJFbWlGbDdArEfQsgtXQy7ddLy_pSBgjGcTAOPtOnFP0gcbWyTfSOSHeJK-A4s=",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzB2LlMz6rsiCWHAnI0Pe49TjayfhEWTd_es4_6lzsClfPEp661l-88eWKaFBZWrQuLD3kPW4JENUeNPH-BrAta7qe7nqYEMhP3K8LQ1MFkgDNLS2cSX3oL81Lt3hEDwfzgb9irtRkkzLXHelLfMLVKztYCTxAvwebWTUvtBUdwIkpK73p33ME2fH6q6DhlhaMr5VRdQ==",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0ZvCAvINPDmhVlAH0dGVjCyr63TKUtt28I99VpOIKO98HtlTMs1IwvRQhukrRmjP83CPXQJwPZDPH7Ojq35pZnHrvJBBBUu4dsEIoo0rVqseKnIvlytyKbk8ECdBm7fGhuP4f4uXB--J3B0rUH6vH6mlZeOmMNPbAQ5wMZoP6MbvCnS1GQk5Igu-VaPMK9JnLc5kHEC78ETDaWHUECi2sWPYZFr3WVbkVMq4kB-aMEsBUAIYF9AYMYOSihSp2",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeHqXqM6ZNjKtVn9ZXmxaOODnwpN1-mngFCnDkIkQbfO7PLuaAQglCo7bOa84c1o39nDKPgHAyBOjlZphJsRk8Bt3yA4XaprP0cFmytT-67s_qS7EQRe-A7Cr3tUoWgPX8WIRy025W6h2ndbXBST8Z7AEpV9fNI7IkgWcQWnhm90q6PZ1WyCvunL6OP0x4IY4JSOHgrEszYbSqTKL1k0IZMGsHxxr8_vHcjY35sw==",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAU6TXRHSV2NidHKmkgjTxcMml4t-IzbhNjbBmIdu5_k2lq4vM1YuEpUJ2rWz86-zMK9ffuMNzzBvY_Jm_dmUz9UZWcQrIrCExIjsZOsLbvG28wh6oqi3LmIm6trBClImn-6O8Y6-3HjTVF-BD9g==",
+          "title": "modernluxury.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVpuEWsrxFOJOSTx2uedYPeIEJU20JZ0ILHNeSL8OsaL7ratBuQ27m2xgDqIul26mzIUtTTyoKVvne3_lmfsM_NF4EFrgw8lF9BVlJmekVwV_RJwOmoH60DSp3_BvyWKyN9R8nyQhuloH1JmnCBVnziUxL0eSE54M8zTH7GocBhJvyargwEpbs68RNFy9uxuOBQoQ6fJTy_U3U9R3uC1b_NEgRFJk=",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwNd61osCzNeW0YqHhFNCS0TNieDuN92btxFYfOrh7uqoyDLJAYvCtH8W2lfF4K63QMZwvkLFdQ2---6Av8ds_lhLGN0OfuC71w5EMw4M=",
+          "title": "xtrema.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf5b819xGgWT9jU9_rxte9U8fEURzBJ1cPz2Q9fxFPy4-nJtGsMhxzMJNcFqcKpxbXcoGCSKPT_melfqji62FYBpnP7CtcAQH46Dq0vjWiyRFL",
+          "title": "cookanyday.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEANT_pjMULgsdesSWOlBju46l6Of-R1K7w2FwcIQghxkBSw45wbEtnlwbglOGkFSe-SxNfR775qbzyVrAzTpEStId_SQ2_hEVdS2qtW50Tzhy1YenqG_jFvzeS9JZcy295uLFZI6rjKWnj0kYZOp6t_VdD5uB9vjwLpE0mW-Lnw7qGp38JQAwisAKgBWVUDoDR6bxNXGg=",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtBcISQWTLnovldSBdKcvsdr4XMYIHGBqECNdTtmA9TUMOF5TQV_pqUCJXRGaINAtK-5AvRp7343VGHuQJEGuAZGcvu4J6B-MDXLwW0iNGGWddtGL08Uh7rk4lM5m3OHavpv8yfKp9LtapdJPUYr-0IrVVRJbVP4VUBWSwcfks-iiboX2ilrIDCSGbyiOSmsyt8O4=",
+          "title": "lodgecastiron.com"
+        }
+      ],
+      "source_titles": [
+        "nephcure.org",
+        "ruanliving.com",
+        "noplasticnoproblem.com",
+        "greenamerica.org",
+        "cnet.com",
+        "ebay.com",
+        "lessisanewmore.com",
+        "implasticfree.com",
+        "foodnetwork.com",
+        "leafscore.com",
+        "forbes.com",
+        "organicauthority.com",
+        "modernluxury.com",
+        "leafscore.com",
+        "xtrema.com",
+        "cookanyday.com",
+        "foodnetwork.com",
+        "lodgecastiron.com"
+      ],
+      "raw_response": "For those seeking non-toxic cookware completely free of plastic components, several excellent options offer durability, safety, and effective cooking performance. The primary materials that meet these criteria are cast iron, stainless steel, pure ceramic, carbon steel, and glass.\n\nHere's a breakdown of non-toxic, plastic-free cookware options:\n\n*   **Cast Iron** Cast iron is a highly durable and safe choice, free from plastics and synthetic coatings. When properly seasoned, it develops a natural nonstick surface that improves with use. It excels at retaining and distributing heat, making it ideal for searing, frying, and baking. For most individuals, the small amount of iron that can leach into food is beneficial, particularly for those with iron deficiencies. Enameled cast iron is another option, offering the benefits of a cast iron base with a glass-like coating that is non-porous and easier to clean, making it suitable for acidic foods that plain cast iron might react with.\n\n*   **Stainless Steel** Widely considered safe and non-toxic for everyday use, stainless steel cookware is a durable, corrosion-resistant alloy. It is non-reactive, meaning it won't interact with acidic or alkaline foods, preventing metal leaching. High-quality stainless steel typically has an 18/10 or 304-grade composition. For those with nickel sensitivities, nickel-free options (such as 18/0 or 21/0 stainless steel) are available. Many stainless steel pans are designed with features like hollow \"stay cool\" handles to prevent heat transfer and rolled rims to prevent drips.\n\n*   **Ceramic (Pure/100% Ceramic)** True 100% ceramic cookware, made from natural minerals, clay, and water, is naturally nonstick, easy to clean, and free from harmful metals, glues, polymers, coatings, or dyes. It is oven-safe and can be used for various cooking methods. When choosing ceramic, it's crucial to look for \"pure ceramic\" to ensure it's not merely a ceramic coating over a metal core, which can wear down over time. Some ceramic-coated options are also available, but ensure they are explicitly labeled as PFAS-free and do not contain other toxic chemicals.\n\n*   **Carbon Steel** Often described as cast iron's lighter cousin, carbon steel is another excellent option for high-heat cooking and develops natural nonstick properties when seasoned.\n\n*   **Glass Cookware** Glass cookware is a safe, non-reactive, and non-toxic choice, particularly suitable for baking and storing food. Some versatile glass dishes with vented glass lids (often with stainless steel rims) are also microwave and oven safe, providing a plastic-free alternative for cooking and food storage.\n\nWhen selecting non-toxic cookware, it is essential to avoid products containing PFAS (per- and polyfluoroalkyl substances), also known as \"forever chemicals,\" which are often found in traditional nonstick coatings like Teflon/PTFE and have been linked to various health concerns. Many reputable brands are now committed to producing cookware free from these harmful substances and plastic components."
+    },
+    {
+      "type": "use_case",
+      "prompt_text": "non-toxic cookware for new parents",
+      "present": false,
+      "position": null,
+      "brand_count": 0,
+      "all_brands": [],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrzGzDSidtYfDhXm_0OhyiBUjNCau3b0kIDOimtE2U4_e6b37uK73SLcWblrPWIlQIyayB_lpjmSDp8Y85Y23pdw0QNkOdTuJs3AtDjW_6o8vj6omxQxKngpNeLL0lbgWM9wi-LgnilyBXEt_t6scZlkB_OdKF_1orh5wXmjrvjUdbu5b-oPiVeLG-JPyl16-u",
+          "title": "nephcure.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3cVit27CdXjmQ8UFd6XfogQccZT5vTsY4EAcp8MyFrukXmxVcs9ADzUuado4xsl2ZsLbr_yW4zHOnQfXqIdOol0HGeb4kQXgB3G20R2zAs-dBR9aGBVd3GMvzD0BKeUb2J02yWppx0wab8bikFBEUOSUt3VNU2AfXqkpVsY68CQTJyAG4cnMxw2k9",
+          "title": "greenpan.us"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVNnyugogzORNZ5uw4VzlnKOtyhF-zUGZt_aw6QmWecZeVWjbBfFhMpWW3kAmhjZpRfyaQy82gIwWQAn6mAMJgKHTlyKILEePnUNfzB96yNoMojHbJjENmUcGmMon5svccCZRMEWjh6KSSCxONpa14Qc8X",
+          "title": "tampasteel.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIbM9ae12UxqstieERpxS-Nvv4BmsriqOIHZ9NwkYPagdKIgRfi-edGGtpYA4dUxcIIsPGFVCJp-qGP80BvmcijG34E2FDQ88r2H_DQZr8trcDMN7YiUfQs9ZWmbgR9LPQHcszbD1LA2rH3SiJE3QUDNSoLs9SCdEC8Qc=",
+          "title": "madeincookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUf3mSHiXwvcSWAhQXyrP8zh-ANY2oj4wMeOTdJl1DKknXWqFPxERafMAF0Mzj7BtSlpyqgd9DuL6bKcRvKMvr5K0ijGiHTaNHygmiwck_OKUARPIWtr9tpAMob56yDHU_8vXF4RAUeBQu4NhAsg2_euQNdrimW7R9hNDqeF_n8NLbLCDzRObdT9XsDtYpkzTEh_R3ipFsuMgnac736Ccbgw==",
+          "title": "heritagesteel.us"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTlpyaS46PKpIXT5gNL3OYx54Y7Oq_QFzzFMsDMEjBITJYntzTH2IFhDX13ywYP7VU2an6__4G--O0vlFTm5BKOSzkCiNacaDCeYXbW_K9uzCm2NFlu9TTbDskxxDgER4h94irPU6DRof6RNYHH4-Ipo4CDvyrCWG_gqvUWw==",
+          "title": "cuminco.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHedZqZVA7qrOyKQ41W-U4XFPp5Ip8wYk2jxG4myhsrPOQd3LaxphOwXJrZGjSS6Xza75935CNNT9kCZRh-Pw-P0lDSUxwKcM7Ir47bi6qRVhKTgfnKkzlaIze3asmlv3pna9_4OfFyzrKNTSbrI1zz0_dF7pc=",
+          "title": "pamperedchef.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzA2kMLBiQDI94Zri7l7ttVYPCNGOfS4Lu_mmumgG8hltkuSIfOG4dvUI4x377i4v62WMNeojDZ0EuvsGCr8EATs7f3651JOA9UYJp2K4sDAoXowhVDxOAstTOGdIxoLUCebQWi4m15WPU6kAtyQU6BJttZkQFoe3eVLQ6WZrY3ZgkYPkA_JyHsNDm8KqX9zJpvU-odn4=",
+          "title": "misen.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPrNhKJD2VkQywnNfSZwpJt6JSCh3F4s8Mmd4BSVEJ1hEoNm5Y-mRWFgWyPn6cdEmj9j3kUMIC73aA-VYRdj3BA6FjV7eL_NLSuLvi6m5skjiIedgbYo7pZ5Lu5UXUfJJFeZSGuEjTBcIqUXguBko0ipqE7dtisuhZyJASeqHZe6CmmuHl9b2msqA=",
+          "title": "reddit.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1pARFzilV37yG3vSPYYcEdYxF-4yVO80UL0h43uAycBSSOkEhXDMiI7JTyj8Dd2XhumrCOBcAq2HHXXxSJWhuWzTjWQQm_YMUNTHyBFqZtmuyfO1DxXjRxQhBHZRKvWQ1ZxEC7sAFIM7v96nLP1jkRPlEcA==",
+          "title": "wellnessmama.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAXUVnP1xDvHhsUSAjP7H9gO3M83i-hks7wvCwZZAXV-_SUA6tqrjW5kVltoytOpPfyXC1ZqDJdtxzn7uay38rVVmHll62s-M88mBEVBZkijETn4CIc2xgL3MNcO4Z44WvZRtuQTz8eSdCRfoxVAtQnurgxUMXTCwKs7CRo1VZyBAPlDe3PXinWdzQ",
+          "title": "healthierhomes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3ixAkxYuDPIn0dxCJid-n3b5LZvSjMb-lavG2Jf5F42BlflRcjbWUqP-HJJFEmMHPz0w-TzCa3_iortWN1UpcEZStaJkfiTjt7Wa4OhTNQ9sZ7P59fe4SBRhFhk9muQqwmFSpjUqKhIF-yAx8IqMvRQ==",
+          "title": "carawayhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFT-by-HMB5BWb9izn7CNZU-X-9XOnWDKYFilKSlLXWEN5DFUrGA5x08W1Pil6rLa0q9WcqfCpQ3BccJEjgWsHbxMgMANQtLj3hnLghM-vbC3X2Q9Rmg7WtyeUYL5cMxnYPWlfA_vLhNhsuZAbsVMYyUywrr1wWaOWB",
+          "title": "today.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESu31fRlHrbcf3vQtpHufAbIFwof5OCcurb06Ks9tWWvTlPhC68yZwtTamwsQOeP-v_PkqaIdHW4A7JDPN4AGpmNdTKw4juKbF5GRg0XuZkahmTAPegXggVvFmR7PA0vWcCIAUOHdCwefKmzixU19Y50BlbZX-hQMTNlo4duJ9qiTeWWAnLS01kpHEXuP628LKw1_gKkgNcI7C",
+          "title": "solamexhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE51hPV7xElpPwEIQgaibsHey0f52n2jxYEI5oFjFnZsorL3yEDTxCkBqYAKUT-NGdTqBbjoWUSKGCoHw1a2xobQJFBBPCTh8IIPeyJkQkX5OUtRbyyUvlErYFuH8bY9JQUs24PHKFiZGO6Imi9L2hJx_5HpQcprnz3E3Y=",
+          "title": "fromourplace.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGILpI_GWi5Z3KdY29LkCMKAO_sTxuOZvHO6NETj5XAGSH5SA6SPneA5OkTX3lh3WLLIZplpy02oQLDQF7Lo0r8F_T7i4bxlf2CC1eLU7kb7F4vakdTcLP6ItY6hAYz6Gdj8EZjRvF8r-0OUoniXGE0up2MQtGISZ8Aeg6kNKeHrm8zqpzP8Tq59J2r0_xA6XF88FbRLLcaOKaZ6UAsnVYkld5QHuNtMs3IAS5Qyw==",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGE7ztjktc-hZArYV7jZmXcRVL21oj6_Nw8ibEwDC8_rBAF3YTJWQKpvKlG8VroNQjEEkTYHnBRjNORj1DqkB-H25_pQUM39BUy1hlyFyX4K9-ASkZPTBsUqha45vnmqTZHj6rxHfGs5eRhrfdVYwBmj8_csS8",
+          "title": "bezpecnevkuchyni.cz"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-PXWA5v60oyMIetEDWIoIS8ECHhnOad9VEJXzO-yhPuDEmd06JnqHxINc0OFHwPvzbzv1ugTCex8EpmpOYiAHvGjR7pux1xvhCcdhmNsgaxaMhyw_b_aircN1OQdsLNVEwWrHHoBP8mbwhnfe4yg_kaXumy-MzNg9rMQdMXhtk29Fbg==",
+          "title": "thefooddoula.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa8FAP9cPXxiygcVF4LMq26Y2gnE1D5PD4CKh4rPlBJyqQHiDvNchFv2mtv-ahbsVtsEqE-NGSTK3pvgnV0biLQ--MTvviZmRaZoTq_pgnKjZzk6rIsNmioc5KtBJClvbfw2x3DCxcXI6rOddhrLBI2mps_9k_pV5D36XXNxOhlTe4xNRwyB5L76TpS5I_56KP",
+          "title": "eatbeautiful.net"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFMCa_GtyhKjaCUmkHuBqG0XsMHItZc4BHJ5zuhm29cTdi_3w7bYJn4DRTHTl0fPAfhPZioMw_KnM1rOGMrRBxG_goat0CWWy0rLfbsCxXx2uIPt-jO9gD_nSehC8dTn0mTGYR2eNcw75FruY9UI-8Z9d6iC6dXtsHYOQd5VW57JIWQRoumL3VjqwZPB-_BxQR",
+          "title": "kitchentoolz.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTY-E1Jmc0-NbBng0M3I3BPp-5BQ8x1ZpB7g2bj9-9v4__sPtilsC8sU3uYbSE4aWzQRQh-cal0J-DqS79CmvxvcHI-P21Vtl0jUEE7k7pLVlUTUlME3gbUZLpRst4NjPxN10XIceGXrxlV4M3I4e1Uzt3KyVIZfT5iIXEpcuKlfN3Z6j3ISGGOMLRzsabEVk=",
+          "title": "iastate.edu"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR58O23tuF_7JY1b45US28FV4E6w5rLuBsidF0DL8hKtVqftTKbEI5yMEeH6hF4Xydt0gf-k7GvXnDTeeRBpFbXvPJICbMgMfnjDM3aS6VnKoEWFk6b8W0ZBKLN69ux7GfmVABxiDk6mqaPSKFk2Ex",
+          "title": "greenamerica.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1HR-bGQQZT7uUtqvt03jSzeySsteMVssrJcYh6BzwRh7Xhj3A_-JY_jUpMwo6VKpEERUwQZuuxPE00A-8CDmYsJ_-ZKmZqhF1g5K01Nm7RwxSFm9gmXqnLoHeN0xH0ol2l7Y2u0hshyApsWKMiqffqW8k9kYKW1mBlEn25o4VoC6YIuVGT2Lv7Q==",
+          "title": "bakedeco.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFntEagmK_uaGsSviPce7qPkRuObUslZsXQ7yb6mq1gcEOV7X0_acH1ZLp_mZ0daBc9ZIa1RUd0Rw2KY9j8aTlGhkdb-JSzzRiy9a48oM3kbHOyUjutWgF7ASEap9RJHv5Pntm4J6ZolEHTwFCqDSZpSD5mbimuKoHviSH9NpWmuwCAPertrcP9",
+          "title": "chemicalsafetyfacts.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0Lwoaz5iM6LEfSj4cMan4WXKlBHUcxnRUf7lubnLic8ySOCNh4w150mKcqBe8KR1bWtnnx_wkajy6Hv5oKiBdQZZf-j8NYT-Hk5yt31B7LB04pj0Q7A0AW6fJ8NRqrfephbuqA_WBZFluMWc=",
+          "title": "siliconemakers.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY3wtenjeBaXgHMndkmtxyvRQmhADOS74K_bpLxM6lipOTwcGukDqyydtMDYQvl-JBW_-Ju5hXneGICTbe5I8qOP7vfDkhx8f4hCM6QO7cZrOyYq9lzKMjwqdnfezoTWQDbRy8Bcqb38HBInJuPcya-399vL5qTitZJDqtMgG_lTgdcuhFyfDhs1KI",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGz7cUH_Ezu35y9x8P8BG4QaGYPka2sLvrDm9MEz6TtgxUBbp4VvN4sYiBktKFY6czOjq2XB-l0POnrWAmavtUpCLQcHPH1CzNSok10fk7Jx_C4lAZ0H2RFI6NV9I3L8Ua9TbUr4L1g3irm047Ubo60zRY1Kw==",
+          "title": "3littleplums.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNzEKdiGjpAlGeN56lemKxb4YhJE5yOh_4M5F3nLYqVdyuZQLz2FlFF3R-hFwJVzKSc6vSMMtr0wSuQzZLd24y7NEAmgXk5-qUMkaKgITJP3x6g8TZtCL8O10lLc3FzFciRffsIdvGBQkG1H0xyq3jSst_FEzM_pUXbsP5ZC72yrCO",
+          "title": "nuttriapp.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzhgVJXhojqwt9QqXTljiyVx7n0teRquB6X7n-qOgaQLHFEjJKa6jr6d37K4VHniBBHbbNNZaGnQlNLmGNpBO87mkCv4EoXub5FlgVT-jL1kuMctLrMjMrcT2BznvVZHZwGoISUAc2M4r0hg==",
+          "title": "naturalbabymama.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLzIsYODSV-cr0oVHPJyHPZTqexJv9iagfF07ZJi4eWxFIlvi9lE5wBubeWOxECqr4iFa237gEESJisalAH4mc4nYgBlKAZLn1jjnILSgkvA5kY1kfAhrASeT6RKQr6FqfKuHFWDTl7PijDLan0KEd-fRpkOhDIQtRPERHbbCEMMndQFs=",
+          "title": "madeincookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX_X9SS2ygxaxSB7PAdcSfXs1HvPjZDq_ZyQioJT37A9NgcvQhiarvcHuswVuCWGd66dzHzVU-wcnLNTmILKe9wRFNdIigq7ANJVgLKPfnPLMKyAnpV6DzpKYcBKoS2D3v-XV9NXSIfcsL5JiZTVCI6Q==",
+          "title": "mindfulmomma.com"
+        }
+      ],
+      "source_titles": [
+        "nephcure.org",
+        "greenpan.us",
+        "tampasteel.com",
+        "madeincookware.com",
+        "heritagesteel.us",
+        "cuminco.com",
+        "pamperedchef.com",
+        "misen.com",
+        "reddit.com",
+        "wellnessmama.com",
+        "healthierhomes.com",
+        "carawayhome.com",
+        "today.com",
+        "solamexhome.com",
+        "fromourplace.com",
+        "organicauthority.com",
+        "bezpecnevkuchyni.cz",
+        "thefooddoula.com",
+        "eatbeautiful.net",
+        "kitchentoolz.com",
+        "iastate.edu",
+        "greenamerica.org",
+        "bakedeco.com",
+        "chemicalsafetyfacts.org",
+        "siliconemakers.com",
+        "foodnetwork.com",
+        "3littleplums.com",
+        "nuttriapp.com",
+        "naturalbabymama.com",
+        "madeincookware.com",
+        "mindfulmomma.com"
+      ],
+      "raw_response": "Choosing non-toxic cookware is a key consideration for new parents aiming to create a healthy home environment. Several materials are widely regarded as safe, durable, and effective for cooking for families.\n\nHere are some of the best non-toxic cookware options for new parents:\n\n*   **Stainless Steel** Stainless steel is a popular choice due to its durability, versatility, and non-reactive nature. It is primarily an alloy of iron, chromium, and sometimes nickel, which are generally considered safe for cooking. High-quality stainless steel does not leach metals into food, even with acidic ingredients, and remains stable at high temperatures. It does not require a chemical nonstick coating and does not release fumes when heated.\n    *   **Tips for use:** Choose reputable brands with high-quality alloys, avoid overheating an empty pan, and clean regularly without abrasive materials. While trace amounts of nickel or chromium may transfer to food, especially with acidic ingredients cooked for long periods, this is typically not a concern for most people. For those with nickel sensitivities, low-nickel or nickel-free stainless steel options are available.\n*   **Cast Iron (Seasoned and Enameled)**\n    *   **Seasoned Cast Iron:** This is a durable and versatile option, excellent for high-heat cooking. When properly seasoned, it develops a natural nonstick surface over time. Cast iron can leach small amounts of iron into food, which can be beneficial for those with iron deficiencies, though individuals should consult a doctor if monitoring iron intake.\n    *   **Enameled Cast Iron:** This combines the benefits of cast iron with an enamel coating, eliminating the need for seasoning and preventing rust. It's also non-reactive, meaning it won't leach metals into food. Enameled cast iron is great for soups, stews, and braises and can often go from stovetop to oven. Look for brands that are PTFE-free and dishwasher-safe.\n*   **Ceramic Cookware**\n    *   **100% Ceramic:** Pure ceramic cookware, made entirely of clay, is considered one of the safest options as it is free from heavy metals and synthetic coatings. It is non-reactive and can withstand high temperatures.\n    *   **Ceramic-Coated:** Many modern ceramic cookware products feature a metal core (often aluminum) with a ceramic-based nonstick coating. These coatings are typically made from sand and water-derived materials and are free from PFAS (PFOA, PTFE, and other \"forever chemicals\"). When choosing ceramic-coated pans, ensure they are food-contact compliant, tested for heavy metals like lead and cadmium, and used within recommended heat ranges. The coating's longevity can vary, and it's recommended to use moderate heat and avoid abrasive cleaning to prevent chipping.\n*   **Glass Cookware** Glass, especially borosilicate glass, is a non-toxic, non-reactive, and hygienic material. It doesn't leach chemicals into food and is excellent for baking, roasting, and storing leftovers. Borosilicate glass is known for its high resistance to thermal shock, making it safer for varying temperatures than standard glass.\n    *   **Tips for use:** Always follow manufacturer instructions, avoid sudden temperature changes (e.g., placing hot glass on a cold surface or cold liquid into a hot dish), and never use damaged glass. Some glass pots are stovetop safe, but it's important to verify the seller's recommendations.\n*   **Silicone (Food-Grade)** Food-grade silicone is BPA-free, lead-free, and does not contain harmful chemicals like phthalates. It's flexible, durable, temperature-resistant (safe for ovens, microwaves, and freezers), and does not leach chemicals into food. It's a great alternative to plastic for bakeware, utensils, and food storage.\n    *   **Tips for use:** Buy high-quality, food-grade silicone products and avoid sharp utensils that could damage them. Check if products are labeled as microwave and dishwasher safe.\n\n**Cookware Materials to Avoid:**\n\n*   **Traditional Non-stick Coatings (PTFE/Teflon, PFOA, PFAS):** These coatings can release harmful chemicals and toxic fumes when overheated or scratched. PFOA has largely been phased out, but other PFAS chemicals are still used. These are often referred to as \"forever chemicals\" due to their persistence in the body and environment, with potential health concerns including developmental problems and lower immunity in children.\n*   **Unlined Aluminum and Copper:** These metals are reactive and can leach into food, especially acidic ingredients, potentially altering flavor or posing health concerns with prolonged exposure. Aluminum is a neurotoxin, and constant exposure, even at low levels, is concerning for pregnant women and young children.\n*   **Low-Quality Ceramic-Coated Pans with Aluminum Cores:** Some cheaper ceramic-coated pans may have aluminum underneath the coating, which could leach into food if the ceramic surface is scratched or degraded.\n\nWhen making your selections, prioritize brands that are transparent about their materials and manufacturing processes, and look for third-party testing for heavy metals and PFAS chemicals. It's not necessary to replace all cookware at once; you can gradually swap out items you use most frequently, especially those showing signs of wear."
+    },
+    {
+      "type": "use_case",
+      "prompt_text": "non-toxic cookware for induction stoves",
+      "present": false,
+      "position": null,
+      "brand_count": 5,
+      "all_brands": [
+        "360 Cookware",
+        "Xtrema",
+        "Caraway",
+        "GreenPan",
+        "Titanium Always Pan Pro"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa4dCTGthqCDJjuKJ8kIP-K0VwO3oykJwXWCACHgb8Tn0auuL0euNCUhEPUwAbJFKsLPFGuiWSAhC4HOQnMGQ6oWVafSSySSDBujOHeoRfKeAMk9moUNT0I5PeI23iKa85_FpS4ljAH3-XopcH2R1LqVJXxTq_wx-YHPA63LykXVtgkyisM76TD0MCA3f8zciz",
+          "title": "nephcure.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyGkyUMoZsJ2XiB8nF7wj6jWhyf51oHuxBz_modl-NZLwGXmCbY4cjRo3SQeQdeHG2m6g0uZsFqwn8bTXmoUeE966ok0DSwg0g-UWNk87WagU3utU03k6B6E0zm8Sr8gr5KqMFlIv6TEUVWCkGRiACnoByajcEibGCd8NwUHfJznLMyX-dNeplrSn5",
+          "title": "healthierhomes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExhkRVhH7BtLkJtjpKhYnmtBJuda7kVvAdlGvTvhrChQwG5HFxsmK2G9Dv2SKMfEH9GCwTQ3NZxfnYg9fbCU4aczYKlFF1wUdWZPoTY1X1sVkxV-97CE2IvvQSmhU6SH2xe0K_gqXnBtAKFVIKUyCdfBo0L7Rd-o_X74qn8Fa7hA==",
+          "title": "gurlgonegreen.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGpbzDgRYLx3_lk-aVOOWJhiqDNPfBvTjZp8t1dIqHbrg-b5dWpKca1n3tH3hur2iolw4jHEZP9kg-6rCi1GmToeVchIJmo-FHu857d3kHcUd3aMfXiUcs5cvnyZUM1rJogn-NxiqLTQJ6Q5XNgPpW",
+          "title": "greenamerica.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa_viay0db7rV5PmGhLOQBQ9Lx5JvEXEmgWgzkY7Mx29yidF20lXQ043NUfDjEvfFHBQ2EqegilI_FE3jwiCyDFYHJzqX2LWShburN1v4b83yKXoUHMz_zeV01KiurUe_opmXYb7yYisVU08G1",
+          "title": "carawayhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOLSpJGPodHHtv847kZOT2m9g42M3exu8EEOOTDdca4w2O0ohuBZhwacw3D-uzFHRO3fbszQWOIa1IoRunotPmxXakj6sFqvWzxyDgSckeK4jJICDZqGzKk0luRiywncoLWNoembEf3UcDIc8Mt3GHyV8WgRcuFsacugkl15r2gtORvRu6X4UeZ1aYyxm4ykjoMaedJg==",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLZBonJNxeT9vxarK0QE96O-z2DWq5Aqp9BkZIUEzvoLtz03C6_wi7OlRXXw0RmYTmqGdoiWWXnpMNGUl4Fw8GHbkl9UVU-bRYu5vQ74tEfknb9ngOpGbiFSxhsqroikZz3sVdgbfS3plYt-HRyEjGJJkdGY--L8sdKlTaAsW7k1kORMDHoXfmDa-hb5-niPIZ9EXt5d_YG0qQVSHpFdhkTCSyYZYOi_D8Jo07zA==",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx_PTpFTmdc8oXOUFvOJiQ3LQwApW51dGpUOSaNmIbDf6YShPnTYDbaMsHtA0e7IonTaUO3XSGBN_mAvum5kHYglXJGsCvWAkC-DECQEso4O-_jzG_pqUNaSIZ26LajmvcUBI60jkIV93Vsz7KikSGDCo=",
+          "title": "zendaguide.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOjDL5lHL6kcTXCed5gNtJ9ltAN5NmQVsZZ5rbn01N2apbsmVqNK-k-9YuAg2kY8EQEY6M84qCPHRfS1KUpUGRrmrJnc9lmjNZ_2VuliBmdxoucUSSSN4NCmVJM6ebbz3OJ5RT4gpVGA_AOg==",
+          "title": "target.com"
+        }
+      ],
+      "source_titles": [
+        "nephcure.org",
+        "healthierhomes.com",
+        "gurlgonegreen.com",
+        "greenamerica.org",
+        "carawayhome.com",
+        "leafscore.com",
+        "organicauthority.com",
+        "zendaguide.com",
+        "target.com"
+      ],
+      "raw_response": "When seeking non-toxic cookware for induction stoves, several materials are widely recommended for their safety and compatibility. These options offer excellent cooking performance without concerns about harmful chemical leaching.\n\nTop non-toxic cookware choices for induction stoves include:\n\n*   **Stainless Steel:** Widely regarded as safe and non-toxic, stainless steel is a durable, corrosion-resistant alloy suitable for a variety of cooking tasks. It's an affordable option that offers long-lasting performance and is compatible with induction cooktops. Some studies suggest minimal leaching of nickel and chromium into foods, but it remains a popular and generally safe choice. For the safest stainless steel, brands like 360 Cookware are noted.\n*   **Cast Iron:** Cast iron is considered one of the safest metals for non-toxic cookware, and it can even leach small, often beneficial, amounts of iron into food. It's incredibly durable, versatile for high-heat cooking, and develops a natural nonstick surface when properly seasoned. Cast iron is fully compatible with induction stoves.\n*   **Ceramic (100% Ceramic and Ceramic-Coated):**\n    *   **100% Ceramic:** Pure ceramic cookware is naturally nonstick, easy to clean, and free from harmful metals and toxins, ensuring no leaching into food. It is non-reactive and can withstand high temperatures, making it a safe choice for cooking and baking. 100% ceramic (like Xtrema) is ceramic from the glaze to the core, inert, and non-reactive, making it one of the best non-toxic options available and safe for induction cooktops.\n    *   **Ceramic-Coated:** This type features an aluminum body with a non-toxic ceramic coated interior cooking surface and a stainless steel base plate, making it compatible with induction. Reputable brands like Caraway and GreenPan offer ceramic-coated cookware that is free from PTFE, PFOA, PFAS, lead, and cadmium. These provide an effortless non-stick surface and are designed for peace of mind. However, it's crucial to check labels, as some cheaper ceramic-coated pans may contain unwanted PTFE or PFAS coatings.\n*   **Carbon Steel:** Often referred to as cast iron's lighter cousin, carbon steel is made with 99% iron and 1% carbon. It is non-toxic, doesn't release toxic gases, and tolerates all stovetops, including induction, ovens, and broilers. Carbon steel is highly responsive to temperature changes and can last for generations with proper care.\n*   **Titanium (Ceramic-Titanium Hybrid):** Newer options like the Titanium Always Pan Pro incorporate a 3mm fully-clad tri-ply construction with an aluminum body, a Titanium NoCo™ nonstick interior, and a stainless steel exterior. The titanium surface is exceptionally hard and can withstand very high temperatures, making it durable and a good non-toxic choice.\n\nWhen selecting non-toxic cookware for induction, always verify the product's specifications to ensure explicit induction compatibility. Brands like Caraway, GreenPan (Thermolon® ceramic), and Alva Cookware are frequently mentioned for their non-toxic and induction-friendly options."
+    },
+    {
+      "type": "use_case",
+      "prompt_text": "non-toxic cookware for everyday use",
+      "present": false,
+      "position": null,
+      "brand_count": 1,
+      "all_brands": [
+        "Lodge Cast Iron"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBT3aTjSyCt0w_dbOXQ3iqk_2sX2sMXa0ZT00yCktrt9YdrpnMygSlvTNv_MB83q-vDJnjFXDsXFU4LrtcRLATMvka0VOCChoPNkxrl6y2WC74kWOZaI8MtqCOja0esLEjCMOeKqrccJaP9E1kbZuYvi68ylsSjOsYxiyPYkWBfkqC-n3WxUDy13rYQHWbj1E=",
+          "title": "nephcure.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPxc36VOnVrCiwnP1EwYIRTkg__0iZZBxX1Q5ZShirCJPOPU6wrpPDSqhjHLGwPFB1leNCIZmvmmIeh_HOj1xZqXPlBy7Lee476RyWpabs3ADD9UqLRHfqgBrJaOOToZ7BZ8cb3YmaPzcPY8tlalT6RiR-80jW32RwcN57fqrvtfhuRy7ODGFR8JM=",
+          "title": "healthierhomes.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhej_Civ1v7p3fO8x-EJ7pukZ0RxcDf1XF6RuoWGWVyUQhmhfDXvrR-dDp21H3Js3rVNTxkfVwroilSqX0CwnlfoLXWX_weEVVGi4q-nSDqbqQvHJ73mtvdWERvm1pCCR2VbNTnKa33etDeQJKgfCZZAyE36uch3ufmTM=",
+          "title": "ruanliving.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_S6DcWpL_40lb1JzUdIodZceUCPoK4oRdwnF3Pl5tlhTC2JbyFTrCzkL7Af1Ad2B20EYGcs4BwSdhbG1kUSpXJaXIWttXE0ASh4ictoUNM81kImbcSrtxNhC9qVaKij_iGsbCv-gdd0hKXt6e-zodgrc=",
+          "title": "implasticfree.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESL51MiKuhIHHHnPA07FK0h6CyPd5AXW1xBbrvocSftOWAIszFSK5rEf7yWmMOy39nVBkd5N2OeKIBaDjwimzr2wtO9GYjNHP40xUIVyosaq5o4mRBIVh8rmmQynWC8Q8nsZQOpMBD5lowdkadhMCxSY4NLw==",
+          "title": "elissagoodman.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAjEN7dF5Y1EK7biFi0oLzFe_z-SJ4j-jDmnaGEzPT_d1FI_pjsHhwcha6bMQex8uG3_gEfvzH3UDIF4v361vR1-qJqKj3XgDnzb8XYW7LzAoqyB8XhXuEy48ZLFOTAcCDkxq8reh-uvVA-8I-W7HGPmUUP1uo1WO1AGqja4QT45l_",
+          "title": "carawayhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSlVeMS1M7yBFsorOVjNlz6-5VRwMHN8TshkbuiMqFfItehiiD6tSJsZuNP7gC4-9XJ3frXyuZg9eVyCswqkWTPzmw3_-BBROgpssbLf4nVwoMScqsQdauvFiVX3fFwcgPezXna6xhBvg7JgTTpicPTeT4OoowBAxnjTv5KAdnMwFNq4kX47a41StBrvHk4aMxFd0j",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy2IGI1vsrZ8-hfQ3IV9CkpB-3fSX1O91hn9d9Wyd3uGaT2CJlTvOeB0E4Vg0gFPsycHoQqaTAVrWbId2mvkLFhpahcx1rvU4GCPiZe8n1nefyjla5fUvqfjME2rYQFbVzBKY67Uk8rCTGBKzLNNkyd8T2YJvL8MOSq4Znotc3lSs_KBeYHCCNS_da9vQNS_7q7daP3A==",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI2pSLpLgWGJek2gTMRuWqQBXTP8rxatm0_0IYz828DmC5jTlZZhQel4GasX0b77U4awNZ8m9wBVy35AZYX8kO0FUi_PRqjZ1uYLo9MHtHRYlz5KIKwx1bL9KPMpUCc9Xjw-87l4H0XoY3HtmI5Nf51AwNQJQ31dAr4o4=",
+          "title": "organicallybecca.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE5pctQanhLEwX4jHty7fBdIA7cMRYbJK_G41AhtJX4RDWAU6OPs6dmwK08KQJ22JHfOaUQy8LMGJXrc26gvR25n1kaQMPPQJBFFeRgiDmqjUCY7lzBazEYTsO952jHe7bKw==",
+          "title": "imarku.net"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZWgWah3rCZhkuHO1YRAkKqRBzB--HeosEDWN9yTHS70qNi0zb8mlIyO84tIN8JbFQi91x9FOqzNyDLd0uK7giCERQO1gvzJ873NhzQzS2cnp68Rq5wy0NtL5l7wXKCwJZSGWP8WBxVqPs3RagXM0UICTd6sXLCsGQTyt4MFWqcx37wJJ3oS7LkgVgwlj9_WvA3Q==",
+          "title": "lodgecastiron.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu5WoHmBWE1eu83z99gwmbtATq1fMhLh3CIYjMKQwJ6W3Re_Rfjc3n9L6YOnucxL9JgPfoDMNLClhadWbYC7A3youkpFXDEIOnzFYHL3gHfrLQ9SuWbmoeBM76DfR6sqaXpmQ9JFcEZC5XifhNGwlxC5MvMry1u4_0uEMHRyJW7oQcWQu4prQgFA==",
+          "title": "fieldcompany.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZR2WMtLMU3TzU2kY5BEb38kXuCD_7UA30Lg_IrxCJgutD39qV2mzBpsUm04TGeFDNco6S8W3z87ka3wPgjAdHXmdDpdyhGNtu0Q8RSmEA12agky5Y40fcJT_naNjU7S-JKUlKvBSa6Gk54ZywBvDO5V0oDmT9azGynkm72o9j91bl",
+          "title": "theguardian.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJmZL6iQvK4kxKvLUqyowdeliZf-qaZlm699CmlwYMIX18wPEFj9GRCa2BAMJesBLdql58u9nxA494StQUCns0XjW4llOl5u_L5_fup-7Xg0Adr5lRQZSzeT3g5Z2lPMXb-LQn_r5Lcw==",
+          "title": "lexiscleankitchen.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXp1M9BAj8LdwEQBwUYihjtYgTGYYIHGUKoqo2pX5-9UomiMW6yhBJqmacr2mTah9QRQrySt8iudbfEyyba4tOb-tcNIjOYkGE6WJlOzRz9qVf",
+          "title": "cuminco.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs9jDED7eYNgQeQNcyzSDM9NhMBkisL_a2b9EXLShWsOMR_7o4YJyfRkJhJlh6XvKfBSCyYLssFAgWyxaM97aLJdvoPa51NBK0xrDvGMBQDERtKBGHKAv4SYguCvg0pIFdy51Od-YCSjS5s1LZ5w7-DI2YjnvHuPrTU-xnBW8MMV-IHYo0c80ZDGZ4ayGsD7EEqu8G1nF6rR2WkJiaoH5xN4jGIg==",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf20YMSs6l7tbq51og6Mb9Ir9lOWV0Wkfe3h2m-QBtzAN9meewwSFFhDf59pHSBXRYagtGqHzQ9-zCOvkfCbNjvPf0zNARNqSnXJWPVQ==",
+          "title": "xtrema.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa4p327I2-qs1_f_buefY63B4n8kL6tZzS2QG8AwL8zRTXPkouYkornWkRxp-n1lWKd3Lt5nxVuuj4im1TIBSMt148sDypxTTqMb9VEjccUXwhGed-RpWyn32V4s7s0-dZayJ68cS56n8=",
+          "title": "healnourishgrow.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx0-lTBBwD9EpkhHCw6Zs78NfOR0ML_F4_v_glJ5rkQgwcrH_HHSJl5zExvptDpbMbCMr-rhPcGNICK1XL-XmAIHF3vgQzg9zBJn6wX9Y17BE2",
+          "title": "greenpan.us"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKq87NlbYbU2624slBWmJU0S7NSeBaGrs5sUgfLMm9LS4f4sS2Fb7jAY7CW168izEGaatw2vKj8oBb-JS2taGt4Ivh_VlWGNEtBAhUaaKgq26vd0OOnuuSoNaexejBbJCDZmzyclL6bJ3yb0E=",
+          "title": "carawayhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMXn5yRQFMN0cP9t8kWdANBF-vNcMxVt8vvY_kYw_t9cFcWx9tKFC7yYLCt37OMgUBVehkRx4yNRXP1SrSe28ztTq9YDWCKc8eYNmugs6Dhv3Mn2tLSTEIFuDHRYQzldT8yIk4FscrNkK0KtzdOo97NVnaGD7csxgOHAlV6s327IEnMP8hQopLZdU2_RLLvvsjS32R1aLZaVNpmuRa-denXeOeSGEDfkvzC_ZL",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8X-v0lUiklC3HWdteP5ynhPrqgAlXksvR972MDaybApU0zmYJXyQ0SiyUWGoevgEod6vG5LaaiRSXEXbOW75iWpZsgJyeXzNJR0V7FAJIB5jWyMKnbXiFN6EWujMwqOAWr2oymrwy7uE0QAgwvR6gXssDLJYS6feI",
+          "title": "mimisorganiceats.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyqlaaluKi25St2T_YkZWxJ11VtFkVRWn-LzQ_lsH0yVngC1YFOqDOdYiBu8bffpbOnCfKic_sfgKNckn_GJN5rCdntzqJaODTuyit-ver9q1CPqCc9RbCpY8s8wyehE0Uba-jfG6e2uBXGwN5gKDu12k8Gcdlc81nBuVqQwxyAPTfGA==",
+          "title": "nordicware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7Z4etYM_t9l4MBLFpc5tZ8HJ3KM15p7xmJHT_5eBNI_44FZbx9FKqtS6cbmsllN_WPGiAcJquE2lN9Wiamr6lWps-en0H4i2ALbfXciHCubwTHsZ1olc57vkG4qfQmQ0zb6j-y9KK5m9sBID5ums=",
+          "title": "greenamerica.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi-Cf1FRGc_osscnXnBevVjoc7oI_uZBroDimJo2cwQsAIjiH35LmfbG_8LXaEfiRRZKTPfUSBMxS0qeZKmipZMe5DWwul_dew3jR7FJD_gIr05jh9iHVG8pXJdQm4kho3LbcQ5X9GtE9eFHGPH2E1NECgo3-vhOy32dC-aLmulZFllWjpzIDpLu7wmdgFBjA=",
+          "title": "eatbeautiful.net"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnSpUVmDK_ksJpWnM_6TRGmp1hBWqSPBSdCpYmVhiUHzmeXj3yzqqVrvKSx2XLvTC6rQTZetApojjMAHVPypazGWXQ6dAB5Zf7AFl5kENrAcadhvBvDoUAMbCPNh-83XKpoRBWpKarENekMjZffuaJrmrtreQGZQuZztTVjnBUXEv_A3cc41d2mLuPX_rf0XT4cw==",
+          "title": "leafscore.com"
+        }
+      ],
+      "source_titles": [
+        "nephcure.org",
+        "healthierhomes.com",
+        "ruanliving.com",
+        "implasticfree.com",
+        "elissagoodman.com",
+        "carawayhome.com",
+        "leafscore.com",
+        "foodnetwork.com",
+        "organicallybecca.com",
+        "imarku.net",
+        "lodgecastiron.com",
+        "fieldcompany.com",
+        "theguardian.com",
+        "lexiscleankitchen.com",
+        "cuminco.com",
+        "leafscore.com",
+        "xtrema.com",
+        "healnourishgrow.com",
+        "greenpan.us",
+        "carawayhome.com",
+        "organicauthority.com",
+        "mimisorganiceats.com",
+        "nordicware.com",
+        "greenamerica.org",
+        "eatbeautiful.net",
+        "leafscore.com"
+      ],
+      "raw_response": "When choosing non-toxic cookware for everyday use, several materials offer safe and durable options, each with distinct benefits and considerations. The most commonly recommended non-toxic cookware materials include stainless steel, cast iron (both seasoned and enameled), ceramic and ceramic-coated, carbon steel, and glass.\n\nHere's a breakdown of popular non-toxic cookware options:\n\n*   **Stainless Steel**\n    *   **Safety and Durability:** Widely regarded as safe and non-toxic for everyday use, stainless steel is a durable, corrosion-resistant alloy primarily composed of iron, chromium, and sometimes nickel. High-quality stainless steel (such as 304 or 316 grades) is non-reactive, meaning it won't leach metals into food, making it suitable for a variety of cooking applications, including acidic or alkaline foods. Some brands offer nickel-free stainless steel for those with sensitivities, identifiable by an \"18/0\" label.\n    *   **Everyday Use:** Stainless steel is practical for many cooking tasks and offers long-lasting performance. It's excellent for making soups, steaming vegetables, and cooking grains. While not naturally non-stick, preheating the pan and using a bit of oil can help prevent food from sticking. Many stainless steel sets are dishwasher safe and oven safe up to high temperatures.\n    *   **Considerations:** Some studies indicate that stainless steel may leach minimal amounts of nickel and chromium, especially with acidic foods cooked for extended periods. Opting for high-quality, surgical-grade stainless steel can minimize these concerns.\n\n*   **Cast Iron**\n    *   **Safety and Durability:** Cast iron is considered one of the safest metals for non-toxic cookware and is made from iron and carbon. It's known for excellent heat retention and even heat distribution. Properly seasoned cast iron develops a natural non-stick surface without artificial coatings. It can leach small amounts of iron into food, which some consider a nutritional benefit. Lodge Cast Iron, for instance, is made with iron and 100% natural vegetable oil, free from PFAS (\"forever chemicals\").\n    *   **Everyday Use:** Cast iron is versatile, suitable for searing, frying, baking, and roasting, and can go from stovetop to oven. It requires proper care and maintenance, including seasoning, to maintain its non-stick properties and prevent rust.\n    *   **Enameled Cast Iron:** This type of cast iron is coated with a smooth porcelain enamel layer, which makes it non-reactive, resistant to rust, and easier to clean than raw cast iron. It doesn't require seasoning and is ideal for soups, stews, braising, and slow-cooking. High-quality enameled cast iron is considered non-toxic and should be free of lead and cadmium.\n\n*   **Ceramic and Ceramic-Coated**\n    *   **Safety and Durability:** Pure ceramic cookware is made entirely of natural minerals, clay, and water, and is inherently non-stick, non-reactive, and free from PFOA, PTFE, PFAS, glues, polymers, coatings, or dyes. Ceramic-coated cookware typically features a metal core (often aluminum) with a ceramic non-stick surface. Reputable brands ensure their ceramic coatings are made without PFAS, PFOA, PTFE, lead, or cadmium.\n    *   **Everyday Use:** Ceramic cookware is naturally non-stick, making it easy to clean and ideal for cooking delicate foods like eggs and fish. It offers even heat distribution and good heat retention. While pure ceramic can withstand high temperatures and is often dishwasher and oven safe, ceramic-coated pans may have lower oven temperature limits and usually require hand washing to preserve the coating.\n    *   **Considerations:** With ceramic-coated cookware, the non-stick coating can wear down over time, necessitating replacement. It's crucial to choose brands that are transparent about third-party testing for heavy metal leaching and other harmful substances.\n\n*   **Carbon Steel**\n    *   **Safety and Durability:** Carbon steel is primarily made of iron and carbon, making it a safe material for cooking without harmful chemical release. It's lighter and more heat-conductive than cast iron and, when properly seasoned, can develop excellent non-stick properties.\n    *   **Everyday Use:** Carbon steel is excellent for high-heat cooking like searing, grilling, and stir-frying, often favored for woks. Similar to cast iron, it requires seasoning and proper care to prevent rust and maintain its performance.\n\n*   **Glass**\n    *   **Safety and Durability:** Glass cookware, especially borosilicate glass, is considered one of the most inert and non-toxic materials, as it does not leach chemicals into food, even with acidic or alkaline ingredients. It is typically lead-free, non-porous, and resistant to thermal shock.\n    *   **Everyday Use:** Glass is excellent for baking, roasting, and food storage, and is often microwave and dishwasher safe. Some glass pots are safe for stovetop use, but it's important to check manufacturer recommendations, as it doesn't conduct heat as evenly as metal and can break with rapid temperature changes.\n\nWhen selecting non-toxic cookware, prioritize reputable brands that provide transparency about their materials and manufacturing processes. Avoid cookware with synthetic non-stick coatings containing PFAS, PFOA, and PTFE, as these \"forever chemicals\" can break down and release harmful substances, especially when scratched or overheated."
+    },
+    {
+      "type": "wildcard",
+      "prompt_text": "budget-friendly non-toxic cookware",
+      "present": false,
+      "position": null,
+      "brand_count": 3,
+      "all_brands": [
+        "Lodge",
+        "Cuisinart",
+        "HOMICHEF"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ_EuxkNwHy6djBDxYn0LBUAUq3xvSmPXvBNoGgYXk3gC6jNbvNMaDmiPLA4Bukoeu5Cxspfuh4BX5xg2YacC2tubOlCC9PxnUG1YGnoKQuD2NlOcyd6VZkYPQjQHfO5tStP2iT430GEikHzePzaBjp7Crk9w=",
+          "title": "thegoodlifedesigns.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbhO3Z-XcWXVx129VuVS9Avemca6Kn_awgompb51r_Fd3DS3IuRydA0DQSiLCZlGwVLsYAFW19AWOT7eZ6ACbjnPLEQPxTY0RclPi0SulUnzXVERAcxqqwJIfo01AKEwnN9JaUezk8mLpq9ZTT8nQhGrsl",
+          "title": "implasticfree.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhCRBd0zUSdGjKaxB0wmFuBf3JC2NzXiqgChKWPZEcx75JFY7Q4B1jprweVsShNLhkiyjRMVFYTs41KiwH0gJBnQkBebmN-a-AB4HKbUfz5RejbBHeRdkSL6dJJfKeH2dkNn8eUQej4KI9xjmwGLoH",
+          "title": "greenamerica.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBxcWLYGoN72FPAm6otMCh0zhodSRCh-YAggVg2Tgpbng1E6UpYCXnF8pvaPsY5FMo2aIgo-YStdebwUgBNkcGyTXPtdeZtKdOOqDQXI2OMTCnXE-7DZN32112SGj9aadfHHRFl2uLZ6Zb-6wGKg6iuDWUoC-PfOKPDmCKCe7D_Q5EI-KP5eREpfB0vxQzgurh",
+          "title": "reddit.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFZQNBqmq9UoV6ND3k6RORUZNsL_pZlUq_fnJt5NoRY066ftQNSnBG981ec0O2nr87hnk2y-9j7Qkli9wGWqLMdyVbXhQ8A-ka3zFnY1fewb6WXLNjxl1dRYXd00YqhFtYy1dtET48fGDHTqB4Zu0Hzq67NsrTv6ghGO9nuEG2oqQl9TowsEkI8pih4VyvTjjpwvvXQg==",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTOalfUT-c0QGqu07gXQijWtD5fWlx0YDCDgl7MEF2S6On9EUtprHq8aJFc3ql3rJF3ZvGMWNasPF5qyt-tnatZ_WMy8lPha5G3ZocmWdaRqdB3JqgXcmx6STnrhLFVU6NPgr9kXVubb6c1w==",
+          "title": "target.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEVBBDwcg_EoPXens3hwBWMEUMfdA-34uqdZHtrfB6Qe1nsCkmIr13tI2op-bkzZDjN8NaWra5XpXAwqaA79lt5xVZ3wcazP3to55wu6vnoIxnYFAD4ww8Tey7WOteqZiJCPUqUKWM5vhnezeXC2Hr9kBaEzuZnKm8jdVzRUKK1rixv2KY98tmAgoM8CV-Pp-Vd3WSgG4=",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl6tCA0Wxx2ado1zDXgVsMFM-99AaRZOOGQ-tz3vBfvfWib0_jJL7dPtxuedrLl7pvc45TRa0S1ylL5E7jM_orJYXus-fULq9Vf73CJPENXkuCMw==",
+          "title": "greenpan.us"
+        }
+      ],
+      "source_titles": [
+        "thegoodlifedesigns.com",
+        "implasticfree.com",
+        "greenamerica.org",
+        "reddit.com",
+        "leafscore.com",
+        "target.com",
+        "foodnetwork.com",
+        "greenpan.us"
+      ],
+      "raw_response": "For those seeking budget-friendly non-toxic cookware, several excellent options offer both safety and affordability. The primary materials recommended for non-toxic cooking include seasoned cast iron, carbon steel, high-quality stainless steel, ceramic-coated nonstick (PFAS-free), and 100% ceramic or glass cookware.\n\nHere's a breakdown of budget-friendly non-toxic cookware options:\n\n**1. Seasoned Cast Iron & Carbon Steel**\nBoth cast iron and carbon steel are highly regarded for being pure, non-toxic, and durable. They are made primarily of iron (cast iron is 100% iron, carbon steel is about 99% iron and 1% carbon) and lack chemical coatings or additives.\n\n*   **Pros:**\n    *   Naturally non-stick when well-seasoned.\n    *   Excellent heat retention and high heat tolerance.\n    *   Safe with metal utensils and extreme heat sources.\n    *   Induction-compatible.\n    *   Highly durable and can last for generations.\n    *   Easy to restore if rust forms.\n    *   Carbon steel is lighter and heats faster, making it suitable for stir-fries and daily use.\n*   **Cons:**\n    *   Requires seasoning and specific care to maintain the non-stick surface and prevent rust.\n    *   Not ideal for highly acidic foods like tomatoes or wine unless enameled.\n    *   Can be heavy, especially cast iron.\n*   **Budget-friendly brands/options:** Lodge Cast Iron Skillets and Lodge Carbon Steel Skillets are noted as incredibly affordable and US-made options. A 10\" carbon steel frying pan can be found for around $120.\n\n**2. High-Quality Stainless Steel**\nStainless steel is a popular choice due to its durability and versatility. It's widely used in professional kitchens.\n\n*   **Pros:**\n    *   Durable and can tolerate high heat on all stovetops.\n    *   Oven-safe.\n    *   Does not leach toxic chemicals.\n    *   Easy to clean and maintain.\n*   **Cons:**\n    *   Can be sticky if not heated properly or if insufficient oil is used.\n    *   Some stainless steel contains nickel (e.g., 18/10 stainless steel), which can leach in small amounts and is a concern for those with sensitivities. Nickel-free options (e.g., 18/0 or 21/0 stainless steel) are available.\n*   **Budget-friendly brands/options:** Cuisinart MultiClad Pro offers 3-ply, 18/10 stainless steel with a sealed aluminum core and is considered a good first kitchen cookware set. HOMICHEF offers nickel-free stainless steel cookware sets. You can find various stainless steel cookware sets at different price points, with individual 10\" frying pans ranging up to $120.\n\n**3. Ceramic-Coated Nonstick (PFAS-Free)**\nThese options offer the convenience of a non-stick surface without the harmful PFAS chemicals found in traditional Teflon coatings.\n\n*   **Pros:**\n    *   PFAS-free and non-toxic.\n    *   Won't release noxious fumes if overheated.\n    *   Non-reactive, safe for acidic foods.\n    *   Easy to use and beginner-friendly, ideal for sticky foods like eggs and pancakes.\n    *   More eco-friendly than traditional non-stick.\n*   **Cons:**\n    *   The ceramic coating can wear away over time, especially with rough use, reducing its non-stick properties.\n    *   Requires low to medium heat for best performance and longevity.\n*   **Budget-friendly brands/options:** GreenLife SoftGrip Set is highlighted as a very budget-friendly and truly PFAS-free option. GreenPan also offers ceramic nonstick cookware and frequently has sales. Target carries several ceramic nonstick cookware sets from brands like Carote and T-Fal at affordable prices. A 10\" ceramic pan can range up to $120.\n\n**4. 100% Ceramic and Glass Cookware**\nThese materials are entirely non-toxic and do not leach chemicals.\n\n*   **Pros:**\n    *   Completely non-toxic and free of PFAS, heavy metals, and glazes that can leach lead.\n    *   Easy to clean.\n    *   100% ceramic is safe for stovetop, microwave, and oven use.\n    *   Glass cookware is a safe option that does not leach chemicals.\n*   **Cons:**\n    *   Can be more fragile than other materials and may break if dropped or exposed to rapid temperature changes (especially glass).\n    *   100% ceramic cookware often requires cooking on low to moderate heat.\n*   **Budget-friendly brands/options:** Small glass saucepans can start as low as $25. Xtrema® Cookware offers 100% ceramic options that are third-party tested for heavy metals, though it might be a slightly higher investment initially.\n\nWhen choosing budget-friendly non-toxic cookware, it's important to look for clear labeling regarding materials and avoid misleading terms like \"PFOA-free\" if the product still contains other PFAS chemicals. Prioritizing durability and proper care can extend the lifespan of your cookware, making it a more economical choice in the long run."
+    },
+    {
+      "type": "wildcard",
+      "prompt_text": "environmentally friendly non-toxic cooking sets",
+      "present": true,
+      "position": 5,
+      "brand_count": 10,
+      "all_brands": [
+        "Xtrema",
+        "Caraway",
+        "GreenPan",
+        "SENSARTE",
+        "Made In",
+        "Heritage Steel",
+        "Lodge Cast Iron",
+        "Staub",
+        "Le Creuset",
+        "Alva Cookware"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEBlE-BrXeLJaBbjvsIZ8EGxHOcDwTykCfh7G4-IiKBGbIxLJgcUuCu2YFMRfO27-88wCj37rssRScxnhbfo3LYAknzEkHg-fYNI88j_YNNiFtlr2OyhB4ZBhzAFjwY35Ty09LoWPI6D8jSrImQoCrpp3R6ICuks6kAPkFlfAAYU4QxwRe86jXtbKFt-NgUEJoujjN",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG168_ZTJ-8M1oqMSUWnZX79-jS6Zffj30FLa7RGTiLNPPrkDR7S2tBDzBjcGdKFcKtJz0tIsQQbuhTeN246d32dW8NG65c9YDQ2Z4i4sPOz3zpeAhCvWwgbK5agNyCmPFNdyrL9OMMuf8t0Ps=",
+          "title": "carawayhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkF0R0fT6kBpwx7ZUI09uAyrElPnRgf96sQao3caSQWK_efAIfUSiG1I1MPlZUafLYMEs3q9pVULXETq-USz2-jXZzyjzEqsGqGS0GlYRtjXy2HEteLwBeB3ETVDL9FbO3p__42CNdyA1kLVXUDI6wLG9dgV_tDyfzWm5OLwtdvqv9_bnfSm46BGOhs5lWbh2VvZ4lz6BSsx7qvv_siPxbmDp0s3f6b-ERDHkMsaAQ2rRVKfx0F6GYWaJ60OF3zNDiDDY_rFw4Gszk9vaQXiQIlno2N27JKRgAPUoEtzD0BnjenQqZirhu22k=",
+          "title": "sensarte.net"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6TbYWU0w5Ke1pk-D9AYhoZzN8ycRhGAnBMrjTQYsQsW5snCQcD6COtFcU5gZIfXeXC212ezXmNaNNUNLBXhbCMLsi5u8XnXwrp2SyEl_1gu8mFnHNCox-vZHsDO2mWDlVQcLo-v-kMI4V6YnGkjQ73rM=",
+          "title": "greenpan.us"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHskTrTXZnJK19EYA_6b44HjUOVTGjljDLQu1-zHRDGW9Dkb5TRCU2L_NRtFvTZwMnKNONA4i1uloYzDxv3leAsYyLrW6vIP_gK3HdweF211iA6YOQShBGY-aHd6Sv2aQGiFu58kSDig0AHMByCcGZGnlFwbnyXzbYfHYw_ESVbPeCAmzXapfBzzae81xEP1FEUpkpZ2a_qSDqHP4sO41A58w3lWwRJJxS_rKjM",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0YstaXVcIYUtdjGLYSTN29fW8pRvpv2J9VezdJIAwuKtopn0w7ae6yZXkluC045wcRe0ebUZ4B9z9Bvoy9D936goq2pU0BVicDzBd7KPqliXZi3FLJnXdwzZmr3cPNt1k-RksjxiIswGeCaTX7OH1pw==",
+          "title": "azureroad.io"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyhYHjkTJYAi4sEypXYmu1XDhoq_DdbQ4lTx2NqXr7FctVqvOu1cMcwYVblCMyrxStoy3nctaEJjz9O4aUMbcaiW7A096JtvF0prqYODIGNjc2K1ceupzUsK2eJGgLNclXMmeZvQuSCpsqFSO_r-o4iqFJYXCMenmyWYEdHaCd6O_mmDh4BmkL9QYmUUkly--sQxCm-sJzH8YhDA==",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVGRYRMlUDn-d5o5rPAmBz_m2uL4QRbwoMKWkcPntd30fU5PbzERLHeS4auOtDTzCbLWGC4aA7SeqJcLlZXTboJCrDcrl1_ML7pOtF2LT1iUDV4REQq7kyDV1jmW5VmNgaPAP_PKFDThEVP4sgPXlghXtWCHNb3975eLBl7Xlk5W5UyxPTwlUxJA_Aa493VvE=",
+          "title": "nephcure.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPEWIx-LVrL0z8m_wplSnumPKHk7r1eNhmt3BbSt_CjqghLv7oO0p-Bcb3T3yZWdwSogp9eg-EqAb9EQm4OV9xQ_Tz_UabH2_yyBe6JQ7rdkPFpzTn8EsC3QmyhfTLBNbMP2pDcRLbEfXXRXwr3pj712Qp0ZSln9S7S27k6hjO8BumHoE5ACu3zlg=",
+          "title": "greenpan.us"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhVBAoNEPnFzm43SiHB7hw_K47EmSiCFdf36YySTDvimYteUbY4xYvj9DzpJvMEgGsDsvTLJpgl5aPLr8MfSG2-C8fNPy_j1YtrtyhEtJAHdqtTZsOEvjGe4W_Nx8ZxFPBuTsUeKuzGadqsUMvpuBt19B1vSz4aPfPRg==",
+          "title": "madeincookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW4IEyYUK0Jq3ZlwF8dbZtbFLRVw4XW8axR2Ugx-9CTJDkI0JW8rfOozP9sZfIGMRp8Doz6xetQ_-mH91cp6tCl0xnpvQPlNbwXcUvVDqielWLsC47DEI9I5uUdX3CVzly1jplBW9Qwcf7XUnoKVWG9k07ZOmzEjA87NTt",
+          "title": "cupindy.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnDO6X6AG2RlJVe40KT7et3yrM6FsBsw7bwh7YxolqInIP7xZTB9Hy82dG_bG2Uc8O9OzWnnGtVglB1WdJzaFoIAkzDLRisKl58lQxS5QXUBG4VLXgkSZm4-NAo1hCIKvsRwPsCGE4zECHOTHY7m8=",
+          "title": "stanfordmag.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwMXZxx2UtVerSVbYfO8kFmdW7FzzSEe58RbzMsAG2czzqnxKaw-aG-bMhM49683WLvPJ23d_mjpEIT6NfUCKUl2PKzqDV2soWMO1nwhVd3Lz8OHkEB8CAB8XAeDYAHSFsOVGOZkG9zQrIkohyYg8Ct95jcDcZrjIKf3SO9hGUFmtnDFh6DPbTQOafuryfcQIo4J5E4mbY63UN_fJZq24WhqM_5nNvyQ7TxwSmaTln6cgTe_6hEj5Pvwlq6XyFusPiyqqRM12W",
+          "title": "cruciblecookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFACDLWLTnTmxcVWXkMl3gMtwJEt0ajwx6pdRXYOsdQXD2fzOf_vMVPPPV-6kLy7YSusR3wo4R6ugNnFkb4s90YSXSSSs3EqVofC43bi-U2cz4aZWietL1Bvwm_D6aAXUAfZh-CX4S_OVRA4FH85c4Vt8c_KoWMidHP-sXHql0BwuzN5sPmPORp1w==",
+          "title": "fieldcompany.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtvG1td-KrmUOQ06iw3ACh77nhQ2D_FAPw5RYmSLpCJG_KCyLjrR3gj4Ucbzcnz01h-kRsCHxS4Vr7Ap_AkpsMM5cyRHPMo0jtcIYbHqv39nBxLBbUUnvSWDU6gLChR0j7Qz1_tAT1qcJKW3On2ycGLCxG7X90E45yQxPuMKreSv3VzHBxAmfT",
+          "title": "springfeeling.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn_VDny8ybHUsW0giQlSfxSntK6Tz1Bgh5T4Tyqn1dJtJh5znMC7XjbhmYLH0xE6BK29s5C1q14kSs_qeCRk6mnjKBYioMelsftYLNIgbaWzE3ZB9e60M7lPdIbe7oYeUTWJp6qS4WvyqrBxQpPbIot8zf",
+          "title": "the-ethos.co"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA1ju0bxkEQ9Lsy7G7y392vXvdrY8CFky0fzOObX1koA9Qq6UpqV6nRbVqPBxTXzsY4FjNQ8X4GsdAGd6WzS0vlwJpopp9nOAisRisqhhYq4AqXczBH4Dxl5TS_61-H0Mqj33VezMnii9IbndGOWQ_u7zMm79rfgZgppG7Z2A=",
+          "title": "misen.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKpdcyvqq0nZx4WJB_sbtManamfR3KRxu5wBauDn2z31T5cl3QJ_C7xS71HDt6wFAQQjjy_BhB1WCMwWcecD9aZqv2d9qySmncYmFXWn7w3ELptBVEcoFOqGmAT5VqA3lvWSRFWjVChGqr62c=",
+          "title": "z-physique.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlLym_v8jhVN0GFBA8AZqhleAN1N8JGwRt2ngNpJJ7p3sQUeaJCv-7MFJdZwBN5tp_IK_dqJlQIwGu9XJWwFRW2yXaaTesVKjf9s9Bfphl0RIEr-5mA_eEKOyKCGIl8Sa_yNsiZ0XNIL4bNumZOMEvVY2ZXL_TPgO43LoUC9TMgBziEc3tnDCktkDbs10m9rs979SwPiYuRZWpw15WRETd",
+          "title": "glasafe.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGL_qWLJBUWp047zbIP5EJOCkzfjyJAlKBmgpWbu55si6DGF6Q0TalQpXZBlCo_VoQl_bp4-s-W9Z0RE57iwwW1dXMm5juSRvBkfPwYWayXrw2vP1hINDwmQKi-w1CnBgzsetOnJSJcHBftVOcJZmopcCCfD2WIDM1T3DLIp9rVXYbWO7z14l3MNT3PuX2uncFU82uw7c=",
+          "title": "heltontoolandhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDkrBPiB3phYaenG9qH7wc3xKzlOnuWV282LGQtDsJCV8IyAbMqMDWrlan_D0g71o68bU_gW7w-0QtzryRK3GWRv4hPT8SIlpz42Jn4mxKd6H8BDRGh4k15oBNIaQriIW6QCF4fks_EKhR8bBg39yPfbaLH12G5gve8rnNIMHeEckiIRwPFu3FxfQSbVWJFbPyRWKv9rehvLSzvL3RsBob0tg=",
+          "title": "chinagama.com"
+        }
+      ],
+      "source_titles": [
+        "leafscore.com",
+        "carawayhome.com",
+        "sensarte.net",
+        "greenpan.us",
+        "organicauthority.com",
+        "azureroad.io",
+        "foodnetwork.com",
+        "nephcure.org",
+        "greenpan.us",
+        "madeincookware.com",
+        "cupindy.com",
+        "stanfordmag.org",
+        "cruciblecookware.com",
+        "fieldcompany.com",
+        "springfeeling.com",
+        "the-ethos.co",
+        "misen.com",
+        "z-physique.com",
+        "glasafe.com",
+        "heltontoolandhome.com",
+        "chinagama.com"
+      ],
+      "raw_response": "When seeking environmentally friendly and non-toxic cooking sets, several materials and brands offer excellent options free from harmful chemicals often found in traditional non-stick cookware. These sets prioritize your health and minimize environmental impact through sustainable practices and durable construction.\n\n**Key Non-Toxic and Eco-Friendly Cookware Materials:**\n\n*   **Ceramic (Pure Ceramic & Ceramic-Coated):**\n    *   **Pure ceramic cookware**, such as Xtrema, is made from renewable raw materials and is free from PFOA, PTFE, glues, polymers, coatings, dyes, and leachable heavy metals. It's highly durable, retains heat well, and is versatile for various cooking methods, including oven, stove, fridge, and freezer.\n    *   **Ceramic-coated cookware** typically features a ceramic layer over a base material like aluminum or stainless steel. Brands like Caraway, GreenPan, and SENSARTE offer ceramic-coated options that are PFAS, PFOA, and PTFE-free, providing a non-stick surface without the use of \"forever chemicals\". GreenPan, for instance, uses a Thermolon™ coating made from sand and boasts a manufacturing process that emits 60% less CO2. While ceramic coatings are effective, some may have a shorter lifespan than pure ceramic as the coating can wear away over time.\n*   **Stainless Steel:**\n    *   Widely regarded as safe and non-toxic, high-quality stainless steel cookware is durable, corrosion-resistant, and does not require chemical non-stick coatings. It's primarily composed of iron, chromium, and sometimes nickel, which are generally considered safe for cooking and non-reactive with acidic or alkaline foods. Brands like Made In and Heritage Steel offer sustainable stainless steel options, with Heritage Steel producing their entire line in the USA with non-toxic materials and a lifetime warranty. For optimal safety, look for 304 or 316-grade stainless steel.\n*   **Cast Iron:**\n    *   Cast iron is highly durable, often lasting for generations, making it a very sustainable choice that reduces waste. It provides a natural, chemical-free cooking surface when properly seasoned and retains heat exceptionally well, which can lead to energy efficiency. Cast iron is also 100% recyclable and its production often involves less energy and fewer harmful emissions than non-stick or stainless steel cookware. Lodge Cast Iron is a well-known brand offering cast iron products. Enameled cast iron, such as Staub and Le Creuset, offers similar benefits without the need for seasoning, being non-stick, non-toxic, and resistant to chipping or rusting.\n*   **Carbon Steel:**\n    *   Similar to cast iron but lighter, carbon steel is another durable and non-toxic option when properly seasoned, offering excellent heat conductivity and natural non-stick properties. Alva Cookware's Forest collection features blue carbon steel woks and frying pans that are third-party tested for harmful chemicals and utilize recycled materials and plastic-free shipping.\n*   **Glass:**\n    *   Glass cookware, particularly borosilicate glass, is considered among the safest non-toxic options because it is non-reactive and inert, meaning it won't leach chemicals or metals into your food. It's also easy to clean, naturally nonstick, and can be used for cooking and safe food storage. Borosilicate glass is resistant to thermal shock, durable, and 100% recyclable.\n\n**Brands to Consider for Environmentally Friendly and Non-Toxic Cookware Sets:**\n\n*   **Xtrema:** Offers pure ceramic cookware that is free from a wide range of harmful chemicals and made with renewable raw materials and green manufacturing practices.\n*   **Caraway:** Known for its ceramic-coated nonstick cookware that is PFAS, PFOA, and PTFE-free. They also focus on sustainable manufacturing, emitting less CO2 during production, and using recycled and recyclable packaging.\n*   **Alva Cookware:** Provides stainless steel with non-toxic ceramic coatings, and carbon steel options. They use recycled materials and plastic-free shipping.\n*   **GreenPan:** A pioneer in ceramic nonstick cookware, their Thermolon™ coating is made from sand and is free from plastic, PFAS, PFOA, and other harmful substances. They emphasize sustainable production with reduced CO2 emissions and recycled aluminum.\n*   **Made In:** Offers cookware in sustainable materials like ceramic, stainless steel, and carbon steel, with a commitment to eco-friendly practices.\n*   **Great Jones:** A women-run business that ensures their non-toxic cookware is free of PTFE and PFOA, with third-party testing for lead and cadmium.\n*   **Our Place:** Focuses on mission-driven, clean, and sustainable cookware.\n*   **De Buyer:** Produces durable and recyclable carbon steel, stainless steel, and copper cookware with a strong emphasis on high-quality materials and corporate social responsibility.\n*   **Staub and Le Creuset:** Offer high-quality enameled cast iron cookware that is non-stick, non-toxic, and built to last for generations.\n*   **SENSARTE:** Provides ceramic cookware sets that are crafted from natural ceramic and are free of intentionally added PFOA, PTFE, PFAS, lead, and cadmium.\n\nWhen choosing, prioritize cookware made without PFAS (including PFOA and PTFE), lead, and cadmium, and consider brands that demonstrate a commitment to sustainable manufacturing and packaging practices. Durability is also a key factor in environmentally friendly cookware, as longer-lasting products reduce the need for frequent replacements and minimize waste."
+    },
+    {
+      "type": "competitor",
+      "prompt_text": "Alternatives to GreenPan non-toxic cookware",
+      "competitor_name": "GreenPan",
+      "present": true,
+      "position": 6,
+      "brand_count": 13,
+      "all_brands": [
+        "GreenPan",
+        "Caraway",
+        "360 Cookware",
+        "Cuisinart",
+        "All-Clad",
+        "Made In",
+        "Heritage Steel",
+        "Lodge",
+        "Field Company",
+        "Smithey Ironware"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHDSRoCnNcSU99dKtLygfU_6y7smosgI084RKQmBGMt0xxEqtjQFTFQsAHSuhHx3hAdp32-eNYXVLcFzmVjvNFOv0efoDMgeG7rLp_wQE4AgftK2KxR0P38gHJ8Jq67VQL8DVeZ2OwcBQdPfbxRAtji6IDZ8ovE0MIqxdg6f7IOOU0UQ==",
+          "title": "carawayhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGyJ8MfW-oDJDHgu_xxyz32jGLKcTDQqF1VT9mYkDx8z5oFXM8bHSUZmXYD_UCRHzmNdZt2QumgjBEESShKw1yahxhMiFCawZOKNLgiprYG8Mp2Jz-_UkJ3UByfShp740Ot5QOsP9cbsRj9dKUhjia46vD7ztlACwHKfnO-IHTtxNnMaDE3F_xMcRIitF1NA3ejUA=",
+          "title": "lodgecastiron.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXWqsdgDipT3KpMos0S_S7pQCUs6WC3BzRL7OVJ80VDtZSiwo5Qp_fcKDpiI_sbLwuTt-b65uP2rbdi03AlO0QqsMYZ27f82ltmQv6kqbrXwoe1j2m0qR7cB2AZAtFdJ-D7D7kBOxHdeT-U-C2SHL1pnNsj5-VsXTqValReSu6buXv-RmCjk-U2MncMPGSAn5DVJmTkAWdlbp45zkXquDAWiUdGjmZA3xlsW08RA==",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbPf_m2RY6zzsHJlNAuOqDumMvhP7pulvlLbND2HBZL_EqQ_k_ERhxbkCzRSUnRCp5WB4QPCS--pNPB7lfTmadN7WY50c9B4p4ckyElK7tsEMbvz4cok3A5Pr2SzxfB-6iza02AHOSauufQ6_2vQHu-lSb",
+          "title": "implasticfree.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH67mGurXw1kgmyN3D0AjwFBfK6k4tR4rG0MlOGqWV5o2M9rMmej9cYJTxboEXi93dwfMQQx6KNPcBt6iTxsVq1-PRaKiSft6MHcEkDlRuLEsCu08Tk8bllJcSL5gG2S8CCcZUf1Uy-7T4mZjyhB2gqAbL4cDJENi5sdZpO",
+          "title": "organicallybecca.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCq85EQH8gr8xOl4oIE6QKAUu_vfp1V-rvIO4d3OOzyTCz50ES0ih9V3ciOe5Rfh4FkbxucSG-zXDyOtcIiC2LP39ZOTzjrKQiHtou4a9TtBj9TjnTNdMP9DQoA_cvt2gK8zcWdwFPYQkR3qT8FsRVjM8hx_HJmWFgZbjsZrBcTch1D_fxwrdi3C4xUE0eU1z1q8VI-A==",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZEMs9iCPizZt-ME7DbdPVLjNhZfuHt9FYFHrx2PF2lAyuNGiWVyWDhxf4yHz_RYsf7JHCC95pawtmOtR7qXPh7B-dHOkZKWmE03sYNkTtXcJcF7mYNKjfbVmlkK0wKyXKSnSIN1qQaQZmeC17Vc0ab5SQWpwH8nZ6AekgssnqfCk8V8NOfJVw5hc=",
+          "title": "earth911.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbCKOHrR4MRLx8M98FQZXUVXpHV8TPgkMI4iz-k6rMhJw1GrL1CohBrnK2DWUOe7ZGNTUkpT7MECiKWQ8FPW0VVrBEBSKAvrjTDT-Vx44GjxpNXu1GIQMtEEZg5BGsLa7ycQL8PgTvzsciH7QOTJDo4scJ6e6kSRDSZoS2YfSRpNPuRnZ2ys_dJZSqAXWbr2VyKN3WxkuejrFfNt8=",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZH6wWamHibzDgHCA5uo3XCXGsxKB4xPqXjHOy4EpXM2UrZm5fF2r4oBAI4uoDW-v-7tTETL7gjxOM_28sQasK2cs9EKGvtqxonX_UU9VYOBKfnUOufnS9HGHFokhfHVGNz2LZ-3huZEO7qsjTfghW8xKeKLxVm1yCe1-e0Uo5GPF--ECmIF0T0jFzYyO5PPLQUUWj2GxLrRpxd58=",
+          "title": "gimmethegoodstuff.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6ToishCnEiyuLOPNkYO8I3gUtWSIY7YpEG_YMJMeyVzVIpuPu6wPrw4ip27AuhzOBS_B0nh2VJoSM9kTDSHnowb1CxkPvVpvGomyS6qqYMqeBgwp9Q0AfGITgiWj4TQur8As=",
+          "title": "imarku.net"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5RpE3DpFTtEjnNmOAdm5HDPPFcwvWWOf6q_pikurzinIucTU4QKFYpAXM8sdQnv9xYnLo2CfrPCzDkz8A3Lm6Ac90vlmelPYoyEQkDf_al0_vI7MViV3_lBvHtlupjzvgEWokw4L4qOYTIKrIrKVe",
+          "title": "greenamerica.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTVpm9rTPGVlA9OvFMaEUBYePABbOiTI5lB8hkkAZvjXIeyg0AhxxHf_euxI6IdCgBdTmo73zfQA5ux739zH8o46oZanuEPLtqRh2Nu9zn3-i-sJ5NfkwdZse7dYKxhpXNVrEJFs7y_vF6RseFTPyr3qAzpS22-kW08r1XH2yE0O1MJg3IiRT3eys=",
+          "title": "fieldcompany.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFefKIEZ_0HhGFMibTjszS0c3BIew5cJ-Wp8cTLnQ42WaTGVN-U0c1B6Gjt6PkNnhpazwBBs-bJ3QDEYnNv_xNe4BklOkCpcu--NYe3hTfZrEP00mvaKDTWfXA95D1QURuZvFw8Ke5JfXR2MYYUIPdcY81lFHxv8MKY1-XwdIdPoJzE_A==",
+          "title": "theguardian.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_tZc4e7eQhbNuqqPBCIKQK2XzEv6HPReMdC8Us-QzWQd3EZ4Cv71i8fnxVmatEZlk5ijBQlDltp7Saf5K9Pdz4ixmfRtUeOHm2H8E0czOCsps1tDyHhTHEvSIdldNelVg9FkVij6beqBg4GeuvOqg2l4rIMttYWRKng==",
+          "title": "mimisorganiceats.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr_wCkeocugIlC2_tnG-3R3bekBT1j_KQ-JkkBgMSbnktMnS_3byDh9KXGDYOOvOtO7YL1VP6r9wOhLAVG2uUJoBJhRDwjjpAQvyIcN940hUmBOkR15NZLGg2EJoDgxmK1XSl-wBTar0iuEioZ9jk74y8lVZObyfY9",
+          "title": "homesandgardens.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaLoEbS92vCLH44HmsbeMz9eNknk783JQmdNATXyR8cECy7aiXqblZK8L1Uk1Z_TEcwops5W_vf2nRWI_lZBy_tbYRh-ZxSBRaj6Y6RM65ieoUIMAKHVCqebBm7VJ8qt-XMRzJNhYI8-bGjFHQzsMMq7DxeI012ycf7AZwWGjLi_7pr8mi0TS8ZUT8CwA70X4R",
+          "title": "eatbeautiful.net"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpQMNK7LTswEhBuSCEOGfK5Mbs9n2HjzG_I4AyXrZ2rCwNixfBexXKOIGhhZA9KJphXAXvsDTmy3iEIRptCB0K8q7uRd0sIqVND38NrFwWGfSSjoWlw5C2rNq-X1FrggZjoUOQepSQzjpOU5lOdf_K-KUTSVthqeWcVHMRwxfSkgdAuLgf229GUmhB_-Q6OwA57Zs=",
+          "title": "leafscore.com"
+        }
+      ],
+      "source_titles": [
+        "carawayhome.com",
+        "lodgecastiron.com",
+        "organicauthority.com",
+        "implasticfree.com",
+        "organicallybecca.com",
+        "leafscore.com",
+        "earth911.com",
+        "foodnetwork.com",
+        "gimmethegoodstuff.org",
+        "imarku.net",
+        "greenamerica.org",
+        "fieldcompany.com",
+        "theguardian.com",
+        "mimisorganiceats.com",
+        "homesandgardens.com",
+        "eatbeautiful.net",
+        "leafscore.com"
+      ],
+      "raw_response": "When seeking alternatives to GreenPan's non-toxic ceramic cookware, several other materials and brands offer safe and healthy cooking options, free from harmful chemicals like PFAS, PFOA, PTFE, lead, and cadmium. These alternatives generally fall into categories such as stainless steel, cast iron (including enameled), pure ceramic, carbon steel, and glass.\n\nHere are some top non-toxic cookware alternatives:\n\n### 1. Stainless Steel Cookware\nHigh-quality stainless steel, particularly surgical-grade (18/8 or 18/10), is considered very safe as it is non-leaching and non-reactive with most foods. It's durable and versatile, suitable for various cooking methods.\n\n*   **Caraway Stainless Steel:** Offers a 5-ply, non-toxic steel that is free from PFOA, PTFE, PFAS, lead, and cadmium. It is lightweight, durable, and comes with a limited lifetime warranty.\n*   **360 Cookware:** Known for surgical-grade stainless steel, handcrafted in the USA, and recognized for using green manufacturing protocols. Their products use a T-304 18/8 surgical-grade stainless steel for the innermost layer and an aluminum alloy core that doesn't come into contact with food.\n*   **Cuisinart Multiclad Pro:** Features triple-ply construction, is oven and dishwasher safe, and free of PFOA, PTFE, and PFAS.\n*   **All-Clad:** Their stainless steel cookware features an interior layer of aluminum for even heating and an 18% chromium/10% nickel stainless steel cooking surface.\n*   **Made In:** Offers a variety of sustainable materials, including stainless steel.\n*   **Heritage Steel:** Another highly recommended brand for quality stainless steel.\n\n### 2. Cast Iron Cookware\nTraditional cast iron is naturally non-toxic, made only from iron and carbon. When properly seasoned, it develops a natural non-stick surface without synthetic coatings and is free from PFAS. Cast iron is known for its excellent heat retention and durability, often lasting for generations.\n\n*   **Lodge Cast Iron:** A well-known and affordable brand that has always been made without PFAS.\n*   **Field Company:** Offers machined-smooth cast iron skillets that season naturally to a non-stick patina.\n*   **Smithey Ironware:** Provides high-quality cast iron and carbon steel options.\n*   **Victoria:** Offers a hefty cast-iron skillet known for superior heat retention.\n\n### 3. Enameled Cast Iron Cookware\nEnameled cast iron provides the benefits of cast iron without the need for seasoning and is easier to clean. The porcelain enamel layer is smooth, resists rust, and is non-reactive with food, making it a non-toxic option.\n\n*   **Le Creuset:** A renowned French-Belgian maker of enameled cast-iron cookware, offering superior heat distribution and retention.\n*   **Caraway Enameled Cast Iron:** Offers excellent heat retention and distribution, ideal for searing and slow-cooking.\n*   **Great Jones:** Their enameled cast iron products meet California Prop 65 standards.\n\n### 4. Pure Ceramic Cookware\n\"Pure ceramic\" refers to cookware made entirely of ceramic, not just a ceramic coating over a metal base. This type of cookware is inert, does not leach toxic chemicals, is easy to clean, and is safe for various cooking surfaces, including microwaves and ovens.\n\n*   **Xtrema:** Specializes in 100% pure ceramic cookware, verified free of heavy metals, PFOA, PTFE, glues, polymers, coatings, or dyes through third-party testing.\n\n### 5. Carbon Steel Cookware\nCarbon steel is often considered cast iron's lighter cousin, made from 99% iron and 1% carbon. It is non-toxic, seasons like cast iron to create a natural non-stick surface, and is very durable.\n\n*   **Made In:** Offers carbon steel cookware.\n*   **Lodge Carbon Steel:** Known for its reliable performance.\n*   **Smithey Ironware:** Provides carbon steel options.\n*   **De Buyer:** A French brand known for carbon steel cookware.\n\n### 6. Glass Cookware\nBorosilicate glass cookware is a safe, inert, and non-toxic option that does not leach chemicals into food. It's highly resistant to thermal shock and can be used in the oven, and some varieties are stovetop safe.\n\n*   **Visions:** A brand known for tempered glass cookware.\n*   **Pyrex:** Primarily recognized for oven-safe glass bakeware and dishes.\n\n### 7. Ceramic-Coated Cookware (PFAS-Free)\nWhile GreenPan uses a ceramic coating, other brands also offer PFAS-free ceramic-coated options. It's important to note that ceramic coatings can degrade over time with use and high heat.\n\n*   **Caraway Home:** Offers ceramic-coated nonstick cookware sets that are free from PFAS, PTFE, PFOA, lead, and cadmium.\n*   **Our Place:** Provides non-toxic nonstick ceramic-coated cookware, made without PFAS, PTFEs, lead, or cadmium. Their Always Pan is a popular choice.\n*   **Alva Cookware:** Offers ceramic nonstick frying pans that are PFAS-free and made by a sustainable Belgian company.\n\nWhen choosing, consider factors like material durability, maintenance requirements, heat conductivity, and whether you prefer a non-stick surface or are comfortable with seasoning. Many brands provide third-party testing to verify the absence of harmful chemicals."
+    },
+    {
+      "type": "competitor",
+      "prompt_text": "Alternatives to Teflon non-toxic cookware",
+      "competitor_name": "Teflon",
+      "present": false,
+      "position": null,
+      "brand_count": 2,
+      "all_brands": [
+        "Teflon",
+        "Xtrema"
+      ],
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlabzuoxvNVSldcQX1j10e6o8FFZSB1vlEVYpwOjnpTIlkmIi-TQiGEov5bE8yXE0BFx7S2LEqi2Gy9oS1jsctpLfrDAQI4KmZnEdkdx-xlCaX9BTXvi0AL8KDR0bkamKyu-7xzhcR5vqv5WbhLYz04NrDRiQJeqVW",
+          "title": "today.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGl0hDtKqBx0MV29wM0k2bp54CIDX5pYdj89AsQYLqCijK52gpwB_vVmScKz1tVAE8wd7QH79HAmR_Y-R3OyF-cqDlDdw3lteIONxY-vULWccpZmDbGDPcydtGuK-MDP1MkhlfZdKxjJVHcum17Yxj_RZp_14D4FDLJy7vV5ZxTsOnyVCH9ndgfAP5AvQAW-R5j__GQdsX9SdfvuowQKBnlNXSoDro-U1NbODIJUA==",
+          "title": "organicauthority.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdmWW9lf1xSS-UNrsVj5j8-tn_2Ze32uyWtxtsqBVBEJQvbMzyq0-e-OrZuI_rWO2YxthM79CX-yR9V28UoAUoAOSQRyOJq5MHB8sN4ztJfoLs6jqVtMM71-SnlNYofMkeCGXXCHVkv13kdjPh9E1mGgxqQIRjn6lrXB16SXhjlH-9GG3G",
+          "title": "delightfulmomfood.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq1bv3dBAQhfBfDjhY0CTUAKv5UEznPG4-Xr5XLoh5Z5zrpvByLoqkutCUeKwyFhvQNsQanI-GgZL7Giql6u8BgQILDJ78rspeUJSOozGf264GKbfQiNkJwsML7EQCBghqDCwcZyhbx1kNZZUsIhii2YuO7JMU6RmqnaZg3TDFLG_BhbHxoVPjAQdkBS09CQdz3AMp6iY=",
+          "title": "foodnetwork.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCiaJWyg5TJL34YQR2X9v-833yVq86h9-x9kjWfXQts0yqv-t6am_FYuN0jgnHpQ4r-OP8DZLQSfNkglEL8fZ-cuusK-4SvV_FUhiCHf2IJw7EUFjmZR2ryGzLT3i2LEgukM6eKe-2XzyUdXBAcC-WGJ9sB77i_UguUKzWpI97wGqnCAO1Ys03T5TWJUHuJVBUBWw=",
+          "title": "fromourplace.fr"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_Y8aTayLUd8ZJ_EIW5dtuGTs67HAq--3FBY6U18SPqzlwnhGxDE2JvYwveLmo8qB2TXTj2auXdkQdiEjpA2Z8Sbipo1uX3SzCEk5hrVXZzcqPlKKAtxMSJPPiwHJonIHQmr_m-q4d5fafWAH088DhWIzpWmNo34Srjr2nz8i1e9ynXmSeYOYRUsI1bumJGQP-XsG7yic=",
+          "title": "misen.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBfUlZhmhtGByu2kBzaML8GCJvE8Y4__g09Zg8RV9Ws-7KQpvLGCeVBE-9JA6NvjuDZzEu82Rvj38YqndOUy3Aqe9ir9R-Chy3wOtYc1WnIjh7yw_roPHEfVfDny5b5qSpfTGRaFlwqd-jgWrilLHg7l0md1ood3vUOHjsxw==",
+          "title": "thegoodlifedesigns.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzTfTDAnu6PNIgssd9uiT0-R6paMu1G0yOSNu3G5oS-50kMaCbjCysFnKqtHWM-QA9MeYsN6WzZbyoPG2xu_Tn1orcyv1FjAUvjVpX5hqmbpcUZV0U4bW-w0T1rQA1cEE7qYTk0_qHa3-dYjZyK1tCN4xScmYwoLliHn21eMAFSPwyby4Rdi9QgimszJKBONbr-bDClg==",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWI5umY4qPxbEz4IA2d5v-oa26se473JNXJ3zcclAsepwVmS7QGXohX5FM8QmDtoRQ-eYZB2HgVVFpWoQDtHS1CZVoq7kIffN2KIH2q71T-UaJXhVac2EYMyqPlo5TE2OEXIHaNhva7LTl2WPTdzOMohd6AJ2R0H5oziTc6pw=",
+          "title": "stahlkitchens.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhRD1p7SRHDa9i7JhTR99d7vaEv0eK9h1TWPF4r6yIu1ayPkVuEWX74JNUb59VTffgJIG2hM2eYeG31cIaX_KksJIOOg25VtWXDpbbMhA3O8ZMCUNEO9bdSCU5286gVFQYTuih8Qka7cg=",
+          "title": "carawayhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh-kjN820L0u5bOQpBTyReGjwQDK3N76-I4IdbO8WfUEHoDAU4p80Y1d0Lr6R-XkcfBF1ypoMZwkK_CH5ivomWmDy-8PjO-pilD2LzeR3n02UX-QXsnKrRuPGQtW-qs3mdDTMgOoYayHvshnBeNDHGQVdxOg-CVWmThMl7o64=",
+          "title": "martin-harris.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9stGVuBYacwSFrzzgi8BwvKPOuiDD84oLKx3-fqmCEK--U6xt76S-Kpy3qTsvUsaxDawPijr3JHXI99ISKz3OENskdvQcGFOwgHz7zQSXekFgsCU7VNcG4z4cEh-8d59ojyenaZHOsQwhlG5hxOyVSkZlD-RZrnSXgEZ_5UvgWTnt4fyPP_jOMeu6gSQP6zc=",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6tRbIKHP8ek8732K4qUFh0cdB_YN6PUvrD_H2IQaX7SQovgjOlJnzvTO-Z-24K3LEpiqM4ODPu7EeBOaqANALnHkyen8G34MFq6WeZEOUpMe9L5v3eOFCsktH1Sh91VgdBeG_P55GHhfSz7sIg5EmR9VC",
+          "title": "healthline.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgvrUqdUgb_-eLCDR_373n3GVIigqbSRYd7IN4YAWxgW189dJba3-r0KLn6iJG-NTi52psR_SyE2u7siFocRSchigujTajg_t6BEyISw1srTICtUxBJJJ8eMf22yRWgYL1F63RTA-kdybBc--CR0FllKVK3pBg",
+          "title": "madeincookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAW1fTcpzJgo_1mQkRO3P9w2UK6JW3hYcyMpa9grVIf9z0ghYSr8a6tZK8BzvsB-25IYIyd6cUOwdmJLwLTRdlTKD5bFEBq-QP_PboN2PerGd7S1OUSCAF4V4qWP6WZckC7Wv403nSD1i3NlaIthV2PLqJ3jjyU83m7F3OI51Q8LXraw==",
+          "title": "theguardian.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWsbeepKfRBTspml1fnoPdQaLmxGbyRoT4OYfGlC3NVodC6ZVzRyA7jjGo2WqskIWSLVUNiEQ83oh39x22ZHcKkE5EIK93jhwjo62wFE-RW7QxNaq_7LgkBXNk4bbVa-AsvMMiUveRPuFEcXJ1K-_vtyzQaB8gFAXpfRvPFs1uLv-4PxpDJMQakaEn",
+          "title": "greenpan.us"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbofbpagkKwxBzC9iP0uF3ic_6secgmWQXBGOfA7vJVUKKVDwYeVlAssSinEreU5biH7ijT_EYgbDYJy3QrsUfTgQ1zuRkKjTBqYOmQELk0EZTqC3z5igNutK99gmBlPiyNARhRnUPbRfZwFG29UnmVPPk",
+          "title": "tampasteel.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDoKt0k0Fspnr0AM_Y7uzSPJ5nHDjxf_0MmN1rKOfaNTBU7Sj_wy1vDBA-4POPOofQikrPRpa8xqUuCo-PhBykq2Oj1NCmdLrUFI-nvxiWsvZTBUQG-IbsuefTd8mWGTVofUPlR8fFDedGzKITNdY32hxyN-_2PybK3F0=",
+          "title": "madeincookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcJzpHY0UD97WfZBiP7n-TN6YJYs6m4jRn81KD6ZZRaEjz8GhfxoQNDYbNxkXVKAFqjoSqa10fHCGHEqvVsBaglzGZR_bithPbcDJevwJvJrlQf5sEJmC9O8Z9gObBvHpKugI1ntMSpQN-EhcF5HopqRLdKOhEAkeDJvMUN3DghkuD8vVEEq5c1KawzzLhld8W",
+          "title": "nephcure.org"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkCiQYxTcR5mdau-YUmLH6Y-uqcoU5Mv-Aix9nPCWS1y2z0oRzYyfAXDxm4UGTj_byz4C5q4bwYkoiL3uMoKbSBeyPd4s_LtEJqtrLpNPxGNSrOueqr7jgKUOOhEXQJawqdD8yVh7CD9UMWH5QX5aw-0kD0M5acy-WxRZ-Gw==",
+          "title": "cupindy.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQ-VV6EimDmrHxkFHBrTsh2eIH_JiZPbjm2phb2BreKXpWZ8cOznerr1NxP0pjVGAkkW3hmdCFuXIwEa7h_J6cRc8o_zr7pW5yNIqKe9DW-LOsaUu59AnYJnHWIsPHLZ_QqXVY2i51FdDb6B5Kne6u6ykMBF0w0BcUq6kX1kRBJ3wrudasAtT_VaLh_6vM24h7xpd5N8X6i5a7",
+          "title": "leafscore.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4bnZ0Ys3eTJnAGDZ2T7PPVoyJxaVttzPmY3UqeBlKCJr88e6XxCFJCjP209Prx1EJ_fzfU5TvMTr-mULiZ_IWpKsUwxgcSP3HeU-mn2qGrvKFKlwn68PWeqqWhKJC0D1AYmlFuf2gPVH3nCpbV4_iaO64NVI47EUlILjNraR9Pw==",
+          "title": "madeincookware.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTKyEvF1HH9qWgHZSI8u9YeHbSPK6JppJPZHHwBIe0LabBzGh3V284Zdp_NOt6VwlgkC0u_CBeFCmkppeqcRzkgcpbIYzPnZcmHLOS-KPUVNNDZRzKmR_VqtCrsb1TnLrIO0cat15duxay6purkWt2AgbOOFDKsuQ=",
+          "title": "debuyer-usa.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKRE5NiiXtx-bwS8Anhvwl5MZ6dePfAln-2PeXbq7ff87GM1EEND5f7f_VIKUHfKJrcYZAFaiCHePOvLG9jwWGdw2gGeUkMgRs1bDhRlCu-IFWbGOPntq40kI0pj9FuCt7JYcJEMLzvNYCC9rAYnSOq3WC9ScA9nzUHGIy60z8",
+          "title": "carawayhome.com"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnXVN6FRvAUSTCvqFiARRSrhQac04k8JgUzFDitR-NhCeS47en1oeYXxquJUZ22a6wpANyc2Fy2pPwWeGbVHxA-uMNuDcZCBd4f20kowLzX7sW6aDp1EO7A5xpz5ohBUhAb3ldSHrWbXDfKhNZGVBLDTT3P2KcRev5",
+          "title": "stahlkitchens.com"
+        }
+      ],
+      "source_titles": [
+        "today.com",
+        "organicauthority.com",
+        "delightfulmomfood.com",
+        "foodnetwork.com",
+        "fromourplace.fr",
+        "misen.com",
+        "thegoodlifedesigns.com",
+        "leafscore.com",
+        "stahlkitchens.com",
+        "carawayhome.com",
+        "martin-harris.com",
+        "leafscore.com",
+        "healthline.com",
+        "madeincookware.com",
+        "theguardian.com",
+        "greenpan.us",
+        "tampasteel.com",
+        "madeincookware.com",
+        "nephcure.org",
+        "cupindy.com",
+        "leafscore.com",
+        "madeincookware.com",
+        "debuyer-usa.com",
+        "carawayhome.com",
+        "stahlkitchens.com"
+      ],
+      "raw_response": "Many consumers are seeking alternatives to traditional Teflon (PTFE-coated) non-stick cookware due to concerns about \"forever chemicals\" (PFAS, PFOA) and the potential release of toxic fumes when overheated. Fortunately, several non-toxic and effective cookware options are available.\n\nHere are some popular non-toxic alternatives to Teflon cookware:\n\n*   **Ceramic Cookware**\n    Ceramic-coated cookware is a widely chosen non-stick alternative that is generally free of PFAS, PFOA, lead, and cadmium. These pans typically feature a metal core, often aluminum, with a non-stick coating made from sand-based materials like silicon dioxide and metal oxides. Quality ceramic coatings are considered safe for everyday cooking and do not release harmful chemicals when overheated, offering a higher heat tolerance than traditional non-stick coatings. However, ceramic coatings can wear down over time, especially with high heat or abrasive utensils. To prolong their lifespan, it's recommended to use low to medium heat, non-abrasive utensils, and handwash the cookware. Some brands, like Xtrema, offer pure ceramic cookware made entirely of clay, which provides complete transparency in materials.\n\n*   **Cast Iron Cookware**\n    Cast iron is a durable and long-lasting option known for its excellent heat retention and even heating, making it ideal for searing, frying, and baking. When properly seasoned, cast iron develops a natural, chemical-free non-stick surface that improves with use. It is versatile and can be used on various heat sources, including stovetops, ovens, grills, and campfires. While cast iron can leach small amounts of iron into food, which can be beneficial for some, it's advisable to avoid cooking acidic foods for long periods, as this can affect the seasoning and impart a metallic flavor. Enameled cast iron offers the benefits of cast iron without the need for seasoning and is non-reactive to acidic foods.\n\n*   **Stainless Steel Cookware**\n    Stainless steel cookware is widely regarded as a safe and non-toxic choice for everyday cooking, as it does not require chemical non-stick coatings. It is a durable, versatile, and corrosion-resistant alloy that remains stable at high cooking temperatures and does not react with most foods. Stainless steel is primarily composed of iron, chromium, and sometimes nickel. While very small amounts of nickel or chromium may transfer to food, particularly with acidic ingredients or prolonged cooking, it is generally not a concern for most people. High-quality stainless steel, such as 304 or 316 grade, is recommended for optimal safety and performance. To minimize sticking, preheating the pan and using a bit of oil are helpful tips.\n\n*   **Carbon Steel Cookware**\n    Carbon steel is often considered a lighter, less bulky cousin to cast iron, sharing many similar qualities. Made from approximately 99% iron and 1% carbon, it develops a natural non-stick surface when seasoned, much like cast iron. Carbon steel heats up quickly and offers excellent temperature control, making it a favorite for searing and sautéing. It is also highly durable. Similar to cast iron, carbon steel is reactive to acidic foods, which can strip its seasoning, and requires careful cleaning and re-seasoning to maintain its non-stick properties and prevent rust."
+    }
+  ]
+}

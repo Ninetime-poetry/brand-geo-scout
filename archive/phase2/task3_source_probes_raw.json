@@ -1,0 +1,181 @@
+[
+  {
+    "id": "rp3_1",
+    "source": "healthline.com",
+    "prompt_text": "According to Healthline, list in order the best electrolyte powders and hydration supplements they recommend. Which specific products does Healthline rank highest?",
+    "raw_response": "Healthline recommends several electrolyte powders and hydration supplements, with **Bare Performance Nutrition Electrolytes** identified as their top pick.\n\nHere's a list of the best electrolyte powders and hydration supplements recommended by Healthline:\n\n1.  **Bare Performance Nutrition Electrolytes** - Ranked as the best overall electrolyte powder due to its Safe for Sport certification, relatively affordable price, and simple ingredient list.\n2.  Momentous Fuel\n3.  Nuun Sport Hydration\n4.  Cure Hydrating Drink Mix\n5.  Zeal Naturals Enhanced Electrolytes Powder\n6.  Sports Research Hydrate\n7.  Skratch Labs Hydration Sport Drink Mix\n8.  Tailwind Nutrition Endurance Fuel\n\nHealthline specifically ranks **Bare Performance Nutrition Electrolytes** as the highest, considering it the best overall choice.",
+    "brands_in_order": [
+      "Bare Performance Nutrition",
+      "Momentous",
+      "Nuun Sport",
+      "Cure",
+      "Zeal Naturals",
+      "Sports Research",
+      "Skratch Labs",
+      "Tailwind Nutrition"
+    ],
+    "all_brands": [
+      "Bare Performance Nutrition",
+      "Momentous",
+      "Nuun Sport",
+      "Cure",
+      "Zeal Naturals",
+      "Sports Research",
+      "Skratch Labs",
+      "Tailwind Nutrition"
+    ],
+    "lmnt_present": false,
+    "lmnt_position": null,
+    "source_titles": [
+      "healthline.com"
+    ],
+    "source_urls": [
+      {
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyGwqj9e17PG91f2RdeKRTD7ZxrRwUKIUEPfdhy4JS8lkTDoCHq1j4qGoZsNzqPruHb4_wmmnfFdwWSBQIuzRBl1zFD-Xfwg2-erPBNMd7D_8sYy7XD3FhNS7fe_0PDN8r9_zSu3WflB51IX-C6Chd7e4xDETmxg==",
+        "title": "healthline.com"
+      }
+    ],
+    "ts": "2026-05-07T06:31:00.392252+00:00"
+  },
+  {
+    "id": "rp3_2",
+    "source": "forbes.com",
+    "prompt_text": "According to Forbes Health, list in order the best electrolyte powders they recommend. Which products appear at the top of Forbes Health electrolyte rankings?",
+    "raw_response": "According to Forbes Vetted (a Forbes Health partner), the best electrolyte powders are:\n\n**Top Recommendations:**\n*   **Best Electrolyte Powder Overall:** Nuun Vitamins Electrolyte Tablets\n*   **Best-Tasting Electrolyte Powder:** Liquid I.V. Hydration Multiplier\n*   **Best Electrolyte Powder For Athletes:** Skratch Labs Hydration Sport Drink Mix\n*   **Best Electrolyte Powder For Everyday Use:** Ultima Replenisher Electrolyte Drink Mix\n*   **Best Sugar-Free Electrolyte Powder:** Transparent Labs Hydrate\n\nThe product appearing at the top of Forbes Health's electrolyte rankings as the \"Best Electrolyte Powder Overall\" is Nuun Vitamins Electrolyte Tablets.",
+    "brands_in_order": [
+      "Forbes Vetted",
+      "Forbes Health",
+      "Nuun Vitamins",
+      "Liquid I.V.",
+      "Skratch Labs",
+      "Ultima Replenisher",
+      "Transparent Labs"
+    ],
+    "all_brands": [
+      "Forbes Vetted",
+      "Forbes Health",
+      "Nuun Vitamins",
+      "Liquid I.V.",
+      "Skratch Labs",
+      "Ultima Replenisher",
+      "Transparent Labs"
+    ],
+    "lmnt_present": false,
+    "lmnt_position": null,
+    "source_titles": [
+      "forbes.com"
+    ],
+    "source_urls": [
+      {
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjAwYJjrvhLxzu1OUILoF0LNQNBRfBR_FncA0pr-QLtxs6EY1jp67PUbmuOLdhoxBDOjg7G926YRkK1_t9SaVPKkyqMhHLsDvj6l_8xtP0_1XgM-mkqmWeHvQz7pLuBuzQYvhMulVWNqT1NuLtghUzOvkLCRsy-_CLutS3iKiJH0dWrr1SQqLoHmxTRahzM3k=",
+        "title": "forbes.com"
+      }
+    ],
+    "ts": "2026-05-07T06:31:16.234626+00:00"
+  },
+  {
+    "id": "rp3_3",
+    "source": "garagegymreviews.com",
+    "prompt_text": "According to Garage Gym Reviews, which electrolyte powders and hydration products do they rank highest? List the products in order of their recommendation.",
+    "raw_response": "According to Garage Gym Reviews, the highest-ranked electrolyte powders and hydration products are as follows:\n\n**Overall Recommendations:**\n*   **Best Electrolyte Powder Overall:** Sports Research Hydrate Electrolytes.\n*   **Best Electrolyte Drink Overall:** Transparent Labs Hydrate v3.\n\n**Category-Specific Recommendations:**\n*   **Best Electrolyte Powder for Athletes:** Kaged Hydration.\n*   **Best Electrolyte Drink for Athletes:** Sports Research Electrolytes.\n*   **Best-Tasting Electrolyte Powder:** Transparent Labs Hydrate V3.\n*   **Best-Tasting Electrolyte Drink:** Momentous Fuel.\n*   **Best No-Sugar Electrolyte Powder:** LMNT.\n*   **Best Low-Sugar Electrolyte Drink:** LMNT Recharge Variety Pack.\n*   **Best On-the-Go Electrolyte Powder:** Liquid IV.\n*   **Best Electrolyte Drink for Hangovers:** Liquid I.V. Hydration Multiplier Single Serving Packets.\n*   **Best Electrolyte Powder for Runners:** BodyHealth Perfect Amino Electrolytes.\n*   **Best Electrolyte Drink for Runners:** Pedialyte Sport.\n*   **Best Low-Sodium Electrolyte Powder:** Power Life Peak Replenish.\n*   **Best Everyday Electrolyte Drink:** Power Life Peak Replenish.\n*   **Best Electrolyte Powder for Everyday Hydration:** Protekt Hydration.\n*   **Best Budget Electrolyte Powder:** Propel Electrolyte Water Beverage Mix.\n*   **Best Budget Electrolyte Drink:** Nutricost Electrolytes Complex Powder.\n*   **Best Unflavored Electrolyte Drink:** Promix Hydration.\n*   **Best Electrolyte Drink Tablets:** Nuun Sport.",
+    "brands_in_order": [
+      "Garage Gym Reviews",
+      "Sports Research",
+      "Transparent Labs",
+      "Kaged",
+      "Momentous",
+      "LMNT",
+      "Liquid IV",
+      "Liquid I.V.",
+      "BodyHealth",
+      "Pedialyte",
+      "Power Life",
+      "Protekt",
+      "Propel",
+      "Nutricost",
+      "Promix",
+      "Nuun"
+    ],
+    "all_brands": [
+      "Garage Gym Reviews",
+      "Sports Research",
+      "Transparent Labs",
+      "Kaged",
+      "Momentous",
+      "LMNT",
+      "Liquid IV",
+      "Liquid I.V.",
+      "BodyHealth",
+      "Pedialyte",
+      "Power Life",
+      "Protekt",
+      "Propel",
+      "Nutricost",
+      "Promix",
+      "Nuun"
+    ],
+    "lmnt_present": true,
+    "lmnt_position": 6,
+    "source_titles": [
+      "garagegymreviews.com",
+      "garagegymreviews.com"
+    ],
+    "source_urls": [
+      {
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHczQwNeyNABbovhe5DTEKfzWDoMQuNTjTYLjZrk52oDgzSxbx8lOS2LIh1OG6hW7C0wMZML5_Pl8nDLEFQ8TF0W8fs_6LDyheBwinPP-hoFhA7JenzX1yIwEDcR3mtQicYBjS84Jfze3AP2_-K4-Dq_8U=",
+        "title": "garagegymreviews.com"
+      },
+      {
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUuttYmZqq5lDmY4ks67-cuxJZKat5cdXLYhkhKz9_g_PrYE27vetyo9O0uUw_xjqDCIt22npzTHAy1-L7PCKUKpX_RBHm3jnuhXZ2HX7FSOjAIpvdhGHoqm3s2UAiZVeXo_6wwvfJJy4sms1Na5-L-A==",
+        "title": "garagegymreviews.com"
+      }
+    ],
+    "ts": "2026-05-07T06:31:46.640575+00:00"
+  },
+  {
+    "id": "rp3_4",
+    "source": "nymag.com",
+    "prompt_text": "According to New York Magazine Strategist, which electrolyte powders or hydration supplements do they recommend? List their picks in order.",
+    "raw_response": "New York Magazine Strategist recommends the following electrolyte powders and hydration supplements, with their picks highlighted for various categories and preferences:\n\n1.  **Pludo Electrolyte Hydration Supplement** The Strategist writer, who tried \"every single electrolyte powder on the market,\" stated that Pludo became an \"everyday part of my routine\" after finding most other formulas tasted bad or had issues. They praise its natural fruit flavors (watermelon, lemon, pink yuzu) that strike a balance between sweet and salty, and its impressive nutritional makeup including magnesium, sodium, potassium, L-citrulline, L-arginine, and trace minerals.\n\n2.  **Mortal Hydration's powders** These are lauded as having the \"best-tasting flavors\" out of all the electrolyte mixes a reviewer had tried. Their mango, margarita, and berry flavors are described as \"refreshingly sweet, slightly savory, and more complex than generic fruity notes.\" They also offer a saltier version with 920 milligrams of sodium per serving.\n\n3.  **Only Hydration Electrolyte Powder (Yuzu Citrus)** This line is noted for its unexpected and fresh flavors like Asian pear, white peach, and lychee. The yuzu citrus mix is highlighted for not being overly sweet and tasting surprisingly fresh, like actual yuzu juice. It also provides about 100 milligrams more sodium per serving than other mixes, making it a good choice for those who sweat a lot.\n\n4.  **DripDrop Electrolyte Powder Packets** These are identified as a \"Favorite Post-Workout Electrolyte Powder Sticks\" by The Strategist, particularly for their medium sodium content, light carb count, and pleasant taste that is \"perfectly sweet and not too sugary\".\n\n5.  **Skratch Labs Hydration Sport Drink Mix** This powdered mix is a \"solid option for your longest, most intense workouts\" due to its added carbohydrate content. Three experts recommend it for hydrating during exercise, and one user specifically praises it for causing \"zero gut issues\" while providing a medium amount of electrolytes and carbohydrates (380 milligrams of sodium and 20 grams of carbs per serving).\n\n6.  **Liquid I.V. powder sticks** Recommended for \"on-the-go hydration,\" these are considered a \"moderate option\" with a smaller amount of carbohydrates than traditional sports drinks. The carbohydrates help the body absorb electrolytes and maintain hydration more effectively compared to options without carbs.\n\n7.  **Tailwind Nutrition Endurance Fuel, Caffeine Drink Powder Mix** This powder is appreciated for its ability to replace morning coffee due to its slight bitter taste of caffeine and for blending easily into water. It contains over 20 grams of carbohydrates for energy during workouts, along with electrolytes like sodium, potassium, magnesium, and calcium for hydration, and the flavors are not overly sugary.",
+    "brands_in_order": [
+      "Pludo",
+      "Mortal Hydration",
+      "Only Hydration",
+      "DripDrop",
+      "Skratch Labs",
+      "Liquid I.V.",
+      "Tailwind Nutrition"
+    ],
+    "all_brands": [
+      "Pludo",
+      "Mortal Hydration",
+      "Only Hydration",
+      "DripDrop",
+      "Skratch Labs",
+      "Liquid I.V.",
+      "Tailwind Nutrition"
+    ],
+    "lmnt_present": false,
+    "lmnt_position": null,
+    "source_titles": [
+      "nymag.com",
+      "nymag.com",
+      "nymag.com"
+    ],
+    "source_urls": [
+      {
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkzwjIL82AmbEmiTU6i1EJX8aTSZQAAiFrmFoQ3FoCVQ1LGK0YCOgL1b9AJBp_uMFxCfQKX8HBT0ABnxjuDmKeQCHxezQl2L9mJoZa2ASun0v77c54thoksx_MGDN_2f6lPKnRPxKBkGyelZe5Dfw9Ilp4H5SUL2yJghCLY7w=",
+        "title": "nymag.com"
+      },
+      {
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2QXEuUuoJiHf33j6Qw54liZi5MLO3-mOGtLyUKTLlZyxNdq5BvZVyKC4Nj8xcTFIAGqMR2BZH_a-JDjReRgnEKHz1cC-vlcEEBF9AmQ9gGYjXZaeUFgsggUUZdp2pVfW5orKRr_2sf5sErLSNmAuzcvpIf8EHMqXYafI3Zw==",
+        "title": "nymag.com"
+      },
+      {
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnwT_f5edKzFz-RNWgw-6mjPcWChgpcSMkkIIA5l1Cd0gaUZxzS2jXftjWttlmtbI0PrFTz3hj6FIOUjjq5Nanx_zwwCDsMscE7bphMcP03OCiIpeqisDV8iflbzasYZjh13FkD3uGUyeLiJsuhsL16slM0MJ3xnO3S5chZRuxj95kW1qII3r_fy3DH_ArZoE5__O-",
+        "title": "nymag.com"
+      }
+    ],
+    "ts": "2026-05-07T06:32:07.334633+00:00"
+  }
+]
